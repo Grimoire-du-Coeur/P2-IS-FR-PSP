@@ -33,7 +33,7 @@ jobs:
         run: python -m p2is.outils.update_contributors
 
       - name: PR des statistiques (si modifications)
-        uses: peter-evans/create-pull-request@v7
+        uses: peter-evans/create-pull-request@v8
         with:
           branch: bot/credits
           delete-branch: true
