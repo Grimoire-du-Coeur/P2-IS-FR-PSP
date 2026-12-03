@@ -57,3 +57,5 @@ ignore = [
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-q"
+# La racine du dépôt dans le chemin : les tests importent aussi labs/ (non installé)
+pythonpath = ["."]
