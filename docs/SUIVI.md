@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Version_Actuelle-BÊTA_v0.3.3-e0391a?style=for-the-badge" alt="Version actuelle" />
+<img src="https://img.shields.io/badge/Version_Actuelle-BÊTA_v0.3.4-e0391a?style=for-the-badge" alt="Version actuelle" />
 <img src="https://img.shields.io/badge/Statut-Relecture_en_cours-e0391a?style=for-the-badge" alt="Statut" />
 
 </div>
@@ -39,7 +39,7 @@
 | `TM_EVE.BNP` | Réponses des démons (Contacts) | **~85 %** (format complexe pour le reste) |
 | `EBOOT.BIN` | Menus, noms, descriptions (6 574 entrées) | **~100 %** |
 | Images natives (ISO) | Menus, combat, boutiques | **31 images** |
-| Cinématiques (`.pmf`) | Fin du jeu doublée (F0157) | **sous-titrée** |
+| Cinématiques (`.pmf`) | La seule cinématique doublée (F0157) | **sous-titrée** |
 | Pack HD (PPSSPP) | Interface haute définition | **beta 0.3** |
 | `q00.bin` | Climax Theater (mode Quête) | **Prévu avec les quêtes DLC** |
 
@@ -75,6 +75,9 @@ timeline
 ---
 
 ## Historique des Versions
+
+### BÊTA v0.3.4 - *Décembre 2026*
+La seule cinématique doublée du jeu est sous-titrée en français (sous-titres incrustés, visibles sur PSP). 75 descriptions de démons et de Personae restées à moitié en anglais sont retraduites. Outils de vérification réparés.
 
 ### BÊTA v0.3.3 - *Décembre 2026*
 Plantage au chargement en sortant du Ramen Shiraishi corrigé (citation jamais refermée dans `MMAP01`). Nom du héros rendu à 7 répliques, structure d'une réplique de Mitsugi restaurée. Un test empêche désormais qu'une traduction perde ces balises.

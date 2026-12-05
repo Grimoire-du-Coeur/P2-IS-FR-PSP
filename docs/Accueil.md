@@ -42,7 +42,7 @@ dans Obsidian comme sur GitHub, et la vue graphe relie toutes les notes. Le doss
   de lettres accentuées. Il faut les dessiner dans des codes libres de la police, puis
   les déclarer dans la table de caractères et les tables de largeurs de l'EBOOT, pour
   se passer du Pack HD.
-- **Cinématiques** : la fin doublée (F0157) est sous-titrée avec
+- **Cinématiques** : la seule cinématique doublée (F0157) est sous-titrée avec
   `p2is.outils.soustitrer_cinematique`. Restent le poème en anglais de F0142 (joué aussi
   sur l'écran-titre) et le générique de l'ouverture F0141, qui demandent d'effacer
   le texte anglais avant d'écrire le français.
