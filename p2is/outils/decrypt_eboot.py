@@ -95,7 +95,7 @@ def decrypt_prx_type2(prx: bytes) -> bytes:
     computed_sha1 = sha_ctx.digest()
     stored_sha1   = bytes(type2[0x06C:0x080])
     if computed_sha1 != stored_sha1:
-        print(f"[!] SHA-1 mismatch – computed: {computed_sha1.hex()} / stored: {stored_sha1.hex()}")
+        print(f"[!] SHA-1 mismatch: computed: {computed_sha1.hex()} / stored: {stored_sha1.hex()}")
         print("[!] Poursuite malgré la divergence…")
     else:
         print("[+] SHA-1 verifie OK")
@@ -143,7 +143,7 @@ if __name__ == "__main__":
         print("[*] Fichier déjà en clair (ELF), copie directe.")
         elf = data
     else:
-        print(f"[!] Magic inconnu : {magic.hex()} – tentative de déchiffrement PRXType2…")
+        print(f"[!] Magic inconnu : {magic.hex()}, tentative de déchiffrement PRXType2…")
         elf = decrypt_prx_type2(data)
     with open(out_path, "wb") as f:
         f.write(elf)

@@ -10,7 +10,7 @@ format binaire propre différent de l'event.bin :
 
   - Format conteneur : MIG.00.1PSP (format propriétaire Atlus)
   - Terminateur de dialogue MMAP : [0x1106][0x1102][0x1103][0x1431][0x0000][0x0000]
-    (12 octets) — différent de l'event.bin qui utilise [E1][E2][E3][E4]
+    (12 octets), différent de l'event.bin qui utilise [E1][E2][E3][E4]
   - Pas de zéros de padding entre dialogues : slot_size == data_size
   - Les dialogues sont contigus dans la zone de données du BNP
 

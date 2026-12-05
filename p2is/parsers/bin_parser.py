@@ -467,7 +467,7 @@ def migrate_choices_in_json(entries: list) -> list:
             if c_tag:
                 e["count_tag"] = c_tag
         elif opts_fr is not None:
-            # Nombre d'options différent — on met quand même ce qu'on a
+            # Nombre d'options différent : on met quand même ce qu'on a
             e["question_fr"] = q_fr
             e["choix_fr"] = opts_fr + [""] * max(0, len(e["choix_orig"]) - len(opts_fr))
             if c_tag:

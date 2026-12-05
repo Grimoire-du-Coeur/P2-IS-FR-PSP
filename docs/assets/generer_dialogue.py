@@ -21,7 +21,7 @@ from pathlib import Path
 
 ICI = Path(__file__).resolve().parent
 
-# (locuteur, replique, fichier d'origine) — verifiables dans le depot.
+# (locuteur, replique, fichier d'origine), verifiables dans le depot.
 REPLIQUES = [
     ("Lycéenne", "Ça s'appelle le jeu Persona, et...", "script_107"),
     ("Maya", "Ouuaaah! Trop cool, Yukki! Regarde ça!", "script_009"),

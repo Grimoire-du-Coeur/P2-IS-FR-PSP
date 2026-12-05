@@ -1,4 +1,4 @@
-﻿from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel
 from pathlib import Path
 from labs.audio.server.core.audio_format import parse_bin_toc, extract_entry, inject_wav_into_bin

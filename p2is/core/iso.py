@@ -869,7 +869,7 @@ def rebuild_iso(
         else:
             if log_fn:
                 log_fn(
-                    "  ⚠ BNP introuvables dans l'ISO — MMAP/F_BE non injectés", "warn"
+                    "  ⚠ BNP introuvables dans l'ISO : MMAP/F_BE non injectés", "warn"
                 )
         if enc_dir and bnp_offsets:
             enc = Path(enc_dir)

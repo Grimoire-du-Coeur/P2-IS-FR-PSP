@@ -1,8 +1,8 @@
-# Analyse du dépôt — 27 octobre 2026
+# Analyse du dépôt (27 octobre 2026)
 
 > ## État au 31 octobre 2026
 >
-> **§1 Rangement — fait**, sauf un point. Le paquet `p2is/` existe, les trois
+> **§1 Rangement : fait**, sauf un point. Le paquet `p2is/` existe, les trois
 > copies de l'outil CPK sont ramenées à une (les deux `p2is_cpk_tool.py`
 > étaient identiques à 100 % hors CLI), `config.py` est coupé en `p2is/tables.py`
 > et `labs/tool/ui_config.py`, les `dist/` sont sortis de Git. **Reste**
@@ -15,10 +15,10 @@
 > `iso_audio.py`), et l'`index.html` de la racine est la redirection GitHub
 > Pages, pas une copie du patcher.
 >
-> **§2 Ce qu'il reste à traduire — périmé.** Plus aucune entrée vide : 19 772
+> **§2 Ce qu'il reste à traduire : périmé.** Plus aucune entrée vide : 19 772
 > entrées, 92,7 % traduites, 7,3 % identiques à l'anglais (dont les noms propres).
 >
-> **§3 Bugs — toujours ouvert**, et plus large que décrit : 667 entrées de
+> **§3 Bugs : toujours ouvert**, et plus large que décrit : 667 entrées de
 > `EBOOT_decoupe/` sur 6 574 perdent une balise, terminateurs `<0004>` et
 > `<FF03>` compris, depuis la traduction intégrale du 28/10.
 
@@ -46,8 +46,8 @@ fait foi.
 
 Autres doublons du même genre :
 
-- `iso_builder.py` — dans `labs/audio/server/core/` **et** `labs/image/server/core/`
-- `logger.py` — idem
+- `iso_builder.py` : dans `labs/audio/server/core/` **et** `labs/image/server/core/`
+- `logger.py` : idem
 - `check_overflows.py` (31 lignes) vs `p2is/outils/check_real_overflows.py` (39 lignes)
 - `index.html` à la racine **et** `patcher/index.html`
 
@@ -74,8 +74,8 @@ Cause : `.gitignore` couvre `node_modules/` et `__pycache__/` mais **pas `dist/`
 
 ### 1.4 `.gitignore` partiellement périmé
 
-Il ignore `AutreScript/prompts_gemini/`, `json_verify/` et `p2is/outils/harmonize_*.py` —
-aucun n'existe plus. Et il ignore `*.bin` et `*.dat` largement : si un fichier de
+Il ignore `AutreScript/prompts_gemini/`, `json_verify/` et `p2is/outils/harmonize_*.py`,
+alors qu'aucun n'existe plus. Et il ignore `*.bin` et `*.dat` largement : si un fichier de
 données légitime doit un jour être versionné, il sera silencieusement ignoré.
 
 ### 1.5 Rangement proposé
@@ -86,7 +86,7 @@ labos qui s'appuient dessus au lieu de se recopier.
 ```text
 P2-IS-FR-PSP/
 ├── docs/                  README, DEVELOPER, CONTRIBUTING, Dictionnaire, CREDITS, SUIVI
-├── traduction/            inchangé — c'est la partie saine du dépôt
+├── traduction/            inchangé : c'est la partie saine du dépôt
 │   ├── event_scripts/     399 fichiers
 │   └── EBOOT_decoupe/     7 fichiers
 ├── p2is/                  LE paquet Python, une seule fois
@@ -143,7 +143,7 @@ texte système qui ne l'est pas.
 | `EBOOT_Part1.json` | 287 |
 
 L'EBOOT, ce sont les menus, noms d'objets, descriptions de compétences et de Personas.
-C'est répétitif et très contraint en longueur — donc fastidieux, mais beaucoup plus
+C'est répétitif et très contraint en longueur, donc fastidieux, mais beaucoup plus
 mécanique qu'un dialogue.
 
 ---
@@ -152,9 +152,9 @@ mécanique qu'un dialogue.
 
 Règle de `DEVELOPER.md` : *« Ces balises ne doivent jamais être supprimées du texte
 traduit. »* 1 007 entrées en perdent au moins une. Mais toutes les balises n'ont pas le
-même poids — classées par gravité réelle d'après la table des opcodes :
+même poids. Classement par gravité réelle d'après la table des opcodes :
 
-### 🔴 56 entrées, 17 fichiers — peut casser le jeu
+### 56 entrées, 17 fichiers : peut casser le jeu
 
 | Balise perdue | Occurrences | Ce que ça fait |
 |---|---:|---|
@@ -164,18 +164,18 @@ même poids — classées par gravité réelle d'après la table des opcodes :
 | `[0014]` | 16 | fin de chaîne d'une option de choix |
 | `[E4]` | 5 | terminateur de dialogue |
 
-### 🟠 4 entrées — visible à l'écran
+### 4 entrées : visible à l'écran
 
 `[1113]` manquant : **le prénom du héros ne s'affiche pas**. Exemple dans
 `script_007.json` #16.
 
-### ⚪ 947 entrées — cosmétique
+### 947 entrées : cosmétique
 
 `[1205]`, `[000F]`, `[000A]`, `[001E]` : des pauses de mise en scène. Leur absence
 accélère le dialogue, elle ne casse rien. 94 % du total : **à ne pas traiter en
 priorité**, et sans doute à accepter tel quel.
 
-### 🔴 Un cas à part : `script_123.json` #12
+### Un cas à part : `script_123.json` #12
 
 Le texte français n'a aucun rapport avec l'anglais :
 
@@ -193,12 +193,12 @@ fausse doublée d'un menu cassé.
 
 ## 4. Ordre de travail suggéré
 
-1. **`script_123.json` #12** — un seul correctif, effet immédiat.
-2. **Les 56 entrées critiques** (17 fichiers) — liste reproductible, chacune se règle en
+1. **`script_123.json` #12** : un seul correctif, effet immédiat.
+2. **Les 56 entrées critiques** (17 fichiers) : liste reproductible, chacune se règle en
    remettant les balises manquantes.
-3. **Les 4 `[1113]`** — le prénom du héros.
-4. **Le rangement**, étapes 1 à 3 (CPK unique, `dist/` sortis de Git) — sans risque.
-5. **L'EBOOT**, 5 274 entrées — le gros morceau, à étaler.
+3. **Les 4 `[1113]`** : le prénom du héros.
+4. **Le rangement**, étapes 1 à 3 (CPK unique, `dist/` sortis de Git) : sans risque.
+5. **L'EBOOT**, 5 274 entrées : le gros morceau, à étaler.
 6. Le rangement, étapes 4 à 6 (imports), quand le reste est stabilisé.
 
 Les 947 pauses cosmétiques ne figurent volontairement pas dans cette liste.

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/banniere.svg" alt="Persona 2: Innocent Sin — traduction française (PSP)" width="100%">
+  <img src="docs/assets/banniere.svg" alt="Persona 2: Innocent Sin, traduction française (PSP)" width="100%">
 </p>
 
 <p align="center">
@@ -40,8 +40,8 @@ de l'histoire jusqu'à 100 %, harmonisé la terminologie et bâti la
 [plateforme de relecture](https://codebyhaamza.github.io/p2is-relecture/) ;
 **[Garloulou](https://github.com/Garloulou)** a intégré les premières
 contributions. Il est porté par la communauté du
-**[Grimoire du Cœur](https://github.com/Grimoire-du-Coeur)**
-— tous les noms sont dans les [crédits](docs/CREDITS.md).
+**[Grimoire du Cœur](https://github.com/Grimoire-du-Coeur)**.
+Tous les noms sont dans les [crédits](docs/CREDITS.md).
 
 <br clear="right">
 
@@ -193,7 +193,7 @@ pip install -e .                   # le noyau p2is seul
 ```
 
 <details>
-<summary><b>labs/tool</b> — l'atelier de traduction &nbsp;·&nbsp; <code>FastAPI · React</code></summary>
+<summary><b>labs/tool</b> : l'atelier de traduction &nbsp;·&nbsp; <code>FastAPI · React</code></summary>
 
 <br>
 
@@ -208,7 +208,7 @@ python -m labs.tool.server.server
 </details>
 
 <details>
-<summary><b>labs/image</b> — l'atelier d'images &nbsp;·&nbsp; <code>FastAPI · React</code></summary>
+<summary><b>labs/image</b> : l'atelier d'images &nbsp;·&nbsp; <code>FastAPI · React</code></summary>
 
 <br>
 
@@ -223,12 +223,13 @@ python -m labs.image.server.server_image
 </details>
 
 <details>
-<summary><b>labs/audio</b> — l'atelier audio &nbsp;·&nbsp; <code>Python</code></summary>
+<summary><b>labs/audio</b> : l'atelier audio &nbsp;·&nbsp; <code>FastAPI · React</code></summary>
 
 <br>
 
-Extraction et conversion des pistes ATRAC3 (AT3), en pilotant
-ATRACTool-Reloaded en ligne de commande.
+Écoute, notes et remplacement des pistes de `BGMALL.BIN` et `VOICEALL.BIN`
+(conversion avec FFmpeg et ATRACTool-Reloaded), puis reconstruction de l'ISO.
+L'interface est dans `labs/audio/web/` (`npm install`, puis `npm run build`).
 
 ```bash
 python -m labs.audio.server.server_audio
@@ -237,7 +238,7 @@ python -m labs.audio.server.server_audio
 </details>
 
 <details>
-<summary><b>patcher</b> — le patcher web &nbsp;·&nbsp; <code>WebAssembly</code></summary>
+<summary><b>patcher</b> : le patcher web &nbsp;·&nbsp; <code>WebAssembly</code></summary>
 
 <br>
 
@@ -247,7 +248,7 @@ rien à installer, et l'ISO ne quitte jamais la machine.
 </details>
 
 <details>
-<summary><b>p2is/outils</b> — les vérifications en ligne de commande</summary>
+<summary><b>p2is/outils</b> : les vérifications en ligne de commande</summary>
 
 <br>
 
@@ -258,6 +259,7 @@ rien à installer, et l'ISO ne quitte jamais la machine.
 | `python -m p2is.outils.audit_eboot` | audit des entrées de l'EBOOT |
 | `python -m p2is.outils.auto_wrap` | recoupe les retours à la ligne selon les contraintes du jeu |
 | `python -m p2is.outils.verify_integrity` | contrôle d'intégrité des fichiers de traduction |
+| `python -m p2is.outils.soustitrer_cinematique <json> <entrée.pmf> <sortie.pmf>` | incruste les sous-titres de `traduction/cinematiques/` dans une cinématique (FFmpeg requis) |
 
 </details>
 
@@ -300,6 +302,7 @@ Twitch) peuvent utiliser ce patch et monétiser leurs vidéos normalement.**
 |:---|:---|:---|
 | [`pycdlib`](https://github.com/clalancette/pycdlib) | lecture ISO 9660, importée à la demande | LGPL-2.1 |
 | [`ATRACTool-Reloaded`](https://github.com/XyLe-GBP/ATRACTool-Reloaded) | conversion audio AT3, appelé en externe | voir le dépôt |
+| [`FFmpeg`](https://ffmpeg.org) (avec libx264 et libass) | audio de l'Audio Lab, sous-titres des cinématiques, appelé en externe | LGPL / GPL |
 | `xdelta3` (WebAssembly) | application du patch dans le navigateur | GPL-2.0 |
 
 <br>

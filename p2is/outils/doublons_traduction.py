@@ -8,8 +8,8 @@ tient, `verify_json` est content. En jeu, trois personnages disent la meme
 phrase.
 
 Ce controle attrape precisement ce cas : un meme `texte_fr` (balises retirees)
-pose sur des `texte_orig` differents. Les vrais doublons du jeu — une phrase
-anglaise identique reprise dans deux scripts — ne sont pas signales, puisque
+pose sur des `texte_orig` differents. Les vrais doublons du jeu (une phrase
+anglaise identique reprise dans deux scripts) ne sont pas signales, puisque
 leur original est le meme.
 
 Restait un bruit genant : deux formules de boutique quasi identiques en

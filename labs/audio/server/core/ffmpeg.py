@@ -84,7 +84,7 @@ def find_at3tool(user_path: str = None) -> str:
             candidates.append(p)
             
     candidates.extend([
-        Path(r"C:\Users\nolan\Downloads\ATRACTool-Rel-Release\release\res\psp_at3tool.exe"),
+        Path.home() / "Downloads" / "ATRACTool-Rel-Release" / "release" / "res" / "psp_at3tool.exe",
         Path(r"C:\ATRACTool\release\res\psp_at3tool.exe"),
     ])
     for c in candidates:

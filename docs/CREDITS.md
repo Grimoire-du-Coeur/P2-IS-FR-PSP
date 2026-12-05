@@ -46,7 +46,7 @@ Merci à toutes les personnes qui ont contribué à la traduction, à la relectu
 
 ### Statistiques Globales du Code
 
-| Contributeur | 💾 Commits | ➕ Lignes Ajoutées | ➖ Lignes Supprimées |
+| Contributeur | Commits | Lignes ajoutées | Lignes supprimées |
 |:---|:---:|:---:|:---:|
 | **[@CodeByHaamza](https://github.com/CodeByHaamza)** | 441 | +299135 | -75812 |
 | **[@chenetulipe](https://github.com/chenetulipe)** | 414 | +2485042 | -2396450 |

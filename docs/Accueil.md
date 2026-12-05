@@ -34,6 +34,7 @@ dans Obsidian comme sur GitHub, et la vue graphe relie toutes les notes. Le doss
 | `CD_SHOP.BNP` | Boutique de CD | `CD_SHOP.json` |
 | `EBOOT.BIN` | Menus, noms, descriptions | `EBOOT_decoupe/` |
 | `q00.bin` | Climax Theater | `climax_theater/` *(prévu avec les DLC)* |
+| `movie/*.pmf` | Cinématiques (19 vidéos) | `cinematiques/` (sous-titres incrustés) |
 
 ## Pistes ouvertes
 
@@ -41,10 +42,21 @@ dans Obsidian comme sur GitHub, et la vue graphe relie toutes les notes. Le doss
   de lettres accentuées. Il faut les dessiner dans des codes libres de la police, puis
   les déclarer dans la table de caractères et les tables de largeurs de l'EBOOT, pour
   se passer du Pack HD.
-- **Cinématiques** : les `.pmf` ne sont pas encore sous-titrées.
+- **Cinématiques** : la fin doublée (F0157) est sous-titrée avec
+  `p2is.outils.soustitrer_cinematique`. Restent le poème en anglais de F0142 (joué aussi
+  sur l'écran-titre) et le générique de l'ouverture F0141, qui demandent d'effacer
+  le texte anglais avant d'écrire le français.
 - **Musique** : certaines pistes de `BGMALL.BIN` existent en double (une copie par
   mode Musique Original / Remix). L'Audio Lab remplace les copies identiques ensemble ;
   l'ouverture a deux versions différentes (pistes 3 et 147), à remplacer toutes les deux.
+
+## Projets qui peuvent servir
+
+- [Saumayd/Persona2-PSP-Recomp](https://github.com/Saumayd/Persona2-PSP-Recomp) :
+  recompilation PC des deux jeux PSP. Elle reconnaît l'ISO européenne `ULES-01557`
+  et les textures HD, donc notre patch y fonctionne.
+- [dcherednik/atracdenc](https://github.com/dcherednik/atracdenc) : encodeur ATRAC3+
+  libre (LGPL). Il pourrait remplacer `psp_at3tool`, propriétaire, dans l'Audio Lab.
 
 ## Règles à ne jamais oublier
 
