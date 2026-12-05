@@ -198,7 +198,7 @@ def _align_menu_text(nom_orig: str, texte_orig: str, nom_fr: str, t_fr: str) -> 
     Pour les slots qui contiennent un menu de choix [1208], insère du padding SP
     AVANT [1208] dans t_fr pour que les options restent aux mêmes offsets relatifs
     que dans l'original. Le moteur PSP Atlus stocke des pointeurs absolus vers
-    les options de menu — si les options bougent, le jeu lit les mauvaises données
+    les options de menu : si les options bougent, le jeu lit les mauvaises données
     et n'affiche qu'une seule option (ou aucune).
 
     Retourne t_fr avec padding ajusté. Si la question FR est trop longue,

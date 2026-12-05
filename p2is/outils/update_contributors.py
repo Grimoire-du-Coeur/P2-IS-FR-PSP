@@ -45,7 +45,7 @@ def main():
     data.sort(key=lambda x: x['total'], reverse=True)
 
     stats_md = "### Statistiques Globales du Code\n\n"
-    stats_md += "| Contributeur | 💾 Commits | ➕ Lignes Ajoutées | ➖ Lignes Supprimées |\n"
+    stats_md += "| Contributeur | Commits | Lignes ajoutées | Lignes supprimées |\n"
     stats_md += "|:---|:---:|:---:|:---:|\n"
 
     top_10_commits = data[:10]

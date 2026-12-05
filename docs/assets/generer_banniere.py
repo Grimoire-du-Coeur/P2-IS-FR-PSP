@@ -175,8 +175,8 @@ def banniere() -> str:
     ondes = "".join(f'<circle class="onde" style="animation-delay:{k * 2}s" cx="{CX}" cy="200" r="70" '
                     f'fill="none" stroke="{VERMILLON}" stroke-width="2"/>' for k in range(3))
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Persona 2: Innocent Sin — traduction française (PSP)">
-<title>Persona 2: Innocent Sin — traduction française</title>
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Persona 2: Innocent Sin, traduction française (PSP)">
+<title>Persona 2: Innocent Sin, traduction française</title>
 <defs>
   <linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="#0d0302"/><stop offset=".55" stop-color="#2a0905"/>

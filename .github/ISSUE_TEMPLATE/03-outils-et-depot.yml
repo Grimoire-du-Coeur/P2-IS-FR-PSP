@@ -9,9 +9,9 @@ body:
       label: "Composant"
       options:
         - "p2is (noyau)"
-        - "labs/tool — atelier de traduction"
-        - "labs/image — atelier d'images"
-        - "labs/audio — atelier audio"
+        - "labs/tool: atelier de traduction"
+        - "labs/image: atelier d'images"
+        - "labs/audio: atelier audio"
         - "patcher web"
         - "Intégration continue / tests"
         - "Documentation"

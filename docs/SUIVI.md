@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Version_Actuelle-BÊTA_v0.3.5-e0391a?style=for-the-badge" alt="Version actuelle" />
+<img src="https://img.shields.io/badge/Version_Actuelle-BÊTA_v0.3.3-e0391a?style=for-the-badge" alt="Version actuelle" />
 <img src="https://img.shields.io/badge/Statut-Relecture_en_cours-e0391a?style=for-the-badge" alt="Statut" />
 
 </div>
@@ -20,7 +20,7 @@
 
 > [!IMPORTANT]
 > **Prenez toujours la dernière version.** Les v0.3.1 et antérieures ont des
-> plantages connus (chargement infini au parc d'Aoba, PC de Baofu) corrigés depuis la v0.3.3.
+> plantages connus (chargement infini au parc d'Aoba, PC de Baofu) corrigés depuis la v0.3.2.
 
 <br/>
 
@@ -39,6 +39,7 @@
 | `TM_EVE.BNP` | Réponses des démons (Contacts) | **~85 %** (format complexe pour le reste) |
 | `EBOOT.BIN` | Menus, noms, descriptions (6 574 entrées) | **~100 %** |
 | Images natives (ISO) | Menus, combat, boutiques | **31 images** |
+| Cinématiques (`.pmf`) | Fin du jeu doublée (F0157) | **sous-titrée** |
 | Pack HD (PPSSPP) | Interface haute définition | **beta 0.3** |
 | `q00.bin` | Climax Theater (mode Quête) | **Prévu avec les quêtes DLC** |
 
@@ -65,7 +66,8 @@ timeline
     Septembre 2026 : v0.2.5 à v0.2.7 (histoire débloquée, menus système)
     Octobre 2026 : v0.2.8 (0 dépassement mémoire)
     Novembre 2026 : v0.3.0 (images natives, combats, Contacts)
-                  : v0.3.1 à v0.3.5 (PNJ des donjons, correctifs de plantage)
+                  : v0.3.1 (PNJ des donjons) et v0.3.2 (correctifs de plantage)
+    Décembre 2026 : v0.3.3 (plantage au Ramen Shiraishi)
 ```
 
 <br/>
@@ -74,20 +76,14 @@ timeline
 
 ## Historique des Versions
 
-### BÊTA v0.3.5 - *Novembre 2026*
-Correctifs des issues GitHub (noms de démons harmonisés, accents), robot des crédits réparé, documentation remise à jour.
-
-### BÊTA v0.3.4 - *Novembre 2026*
-Plus aucune réplique de l'histoire coupée (13 réécrites), menu de la boutique de vêtements raccourci, 21 réponses de démons de plus en français (94), une réplique de combat de plus (159/160).
-
-### BÊTA v0.3.3 - *Novembre 2026*
-**Correctif critique.** L'outil des menus écrasait des données du jeu juste après certains textes : chargement infini au parc d'Aoba, sauvegardes qui ne se rechargent pas, plantage après Igor. Corrigé et vérifié par un test. Plantage du **PC de Baofu** corrigé, menus du PC traduits.
+### BÊTA v0.3.3 - *Décembre 2026*
+Plantage au chargement en sortant du Ramen Shiraishi corrigé (citation jamais refermée dans `MMAP01`). Nom du héros rendu à 7 répliques, structure d'une réplique de Mitsugi restaurée. Un test empêche désormais qu'une traduction perde ces balises.
 
 ### BÊTA v0.3.2 - *Novembre 2026*
-Version de test interne, remplacée par la v0.3.3.
+**Correctif critique, regroupe les versions de test 0.3.2 à 0.3.5.** L'outil des menus écrasait des données du jeu juste après certains textes : chargement infini au parc d'Aoba, sauvegardes qui ne se rechargent pas, plantage après Igor. Plantage du **PC de Baofu** corrigé, menus du PC traduits. Plus aucune réplique de l'histoire coupée, 94 réponses de démons en français, 159 répliques de combat sur 160.
 
 ### BÊTA v0.3.1 - *7 Novembre 2026*
-PNJ du lycée et des donjons traduits (`DNGSCN.BNP`), énigme de la forêt des divinités gardiennes jouable en français, Personae et profils. *Contient les plantages corrigés en v0.3.3.*
+PNJ du lycée et des donjons traduits (`DNGSCN.BNP`), énigme de la forêt des divinités gardiennes jouable en français, Personae et profils. *Contient les plantages corrigés en v0.3.2.*
 
 ### BÊTA v0.3.0 + Pack HD beta 0.3 - *6 Novembre 2026*
 31 images traduites directement dans l'ISO (visibles sur vraie PSP), nouveau Pack HD, 95 répliques de combat (`F_BE`) traduites avec un encodeur réécrit, Contacts (`TM_EVE`) et CD Shop traduits.

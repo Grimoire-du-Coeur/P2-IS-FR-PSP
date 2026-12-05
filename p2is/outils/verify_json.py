@@ -15,6 +15,7 @@ Code de sortie :
 import glob
 import json
 import os
+import re
 import subprocess
 import sys
 
@@ -55,6 +56,26 @@ def get_base_data(nom_fichier_relatif):
     return None
 
 
+def verifier_sous_titres(nom_rel, data):
+    """traduction/cinematiques/*.json : sous-titres incrustés dans une vidéo."""
+    if not isinstance(data, dict) or not data.get("fichier") or not isinstance(data.get("sous_titres"), list):
+        return [f"{nom_rel}: attendu un objet avec 'fichier' et une liste 'sous_titres'."]
+    erreurs, fin_prec = [], 0.0
+    for k, s in enumerate(data["sous_titres"]):
+        debut, fin, fr = s.get("debut"), s.get("fin"), s.get("fr")
+        if not isinstance(debut, (int, float)) or not isinstance(fin, (int, float)) or debut >= fin:
+            erreurs.append(f"{nom_rel}: sous-titre {k} : 'debut' et 'fin' invalides.")
+        elif debut < fin_prec:
+            erreurs.append(f"{nom_rel}: sous-titre {k} chevauche le précédent.")
+        else:
+            fin_prec = fin
+        if not fr or not isinstance(fr, str):
+            erreurs.append(f"{nom_rel}: sous-titre {k} sans texte 'fr'.")
+        elif any(len(ligne) > 40 for ligne in fr.split("\n")) or fr.count("\n") > 1:
+            erreurs.append(f"{nom_rel}: sous-titre {k} : 2 lignes de 40 caractères au plus.")
+    return erreurs
+
+
 def verifier_fichier(chemin_fichier):
     nom_rel = os.path.relpath(chemin_fichier, RACINE).replace("\\", "/")
     erreurs_bloquantes = []
@@ -73,6 +94,9 @@ def verifier_fichier(chemin_fichier):
     except Exception as e:
         erreurs_bloquantes.append(f"{nom_rel}: Impossible d'ouvrir le fichier : {e}")
         return erreurs_bloquantes, avertissements
+
+    if "/cinematiques/" in nom_rel:
+        return verifier_sous_titres(nom_rel, data), avertissements
 
     if not isinstance(data, list):
         erreurs_bloquantes.append(f"{nom_rel}: La racine du JSON doit être une liste.")
@@ -128,7 +152,13 @@ def verifier_fichier(chemin_fichier):
                 )
                 champs.append((f"choix_fr[{c_i}]", c_val, reference))
 
+        eboot = "EBOOT_decoupe" in nom_rel
+
         def ecart(texte, ouvrant, fermant):
+            if eboot and ouvrant == "<":
+                # Police des menus décalée : un « < » hors balise <XXXX> est un
+                # trait d'union (« Walkie<talkie »), pas une balise ouverte.
+                texte = re.sub(r"<(?!S?[0-9A-F]{4})", "", texte)  # balises toujours en majuscules
             return texte.count(ouvrant) - texte.count(fermant)
 
         for champ, val, original in champs:

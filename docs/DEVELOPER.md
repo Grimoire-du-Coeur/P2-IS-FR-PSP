@@ -46,7 +46,7 @@ les formats du jeu, des **labos** qui lui posent une interface, et les
 
 ```text
 p2is/                   le paquet : aucune dépendance à une interface
-├── tables.py           opcodes, accents, magics — n'importe rien, pas même la stdlib
+├── tables.py           opcodes, accents, magics ; n'importe rien, pas même la stdlib
 ├── core/               cpk, compression, iso, text, logger
 ├── parsers/            bin, eboot, fbe
 ├── encoders/           bin, fbe, mmap, pipeline
@@ -189,7 +189,7 @@ Le décodeur convertit chaque opcode en balise textuelle. **Ces balises ne doive
 | `11 08` | `[1108]` | Visuel | Gestion de la fenêtre lors de l'apparition d'un Bust-up |
 | `11 12` | `[1112]` | Variable | Injection du nom de famille du héros (défini par le joueur) |
 | `11 13` | `[1113]` | Variable | Injection du prénom du héros (défini par le joueur) |
-| `12 0C–0F` | `[120C]`... | Visuel | Effets de couleur ou de style sur la police |
+| `12 0C` à `12 0F` | `[120C]`... | Visuel | Effets de couleur ou de style sur la police |
 | `12 10` | `[1210]` | Visuel | Restauration de la couleur de police par défaut |
 | `12 1E` | `[121E]` | Interaction | Forçage d'une attente de pression de touche |
 | `XXXX` | `[U+XXXX]` | Secours | Opcode inconnu - stocké pour garantir l'intégrité au rebuild |
@@ -210,7 +210,7 @@ Le décodeur convertit chaque opcode en balise textuelle. **Ces balises ne doive
 
 - **Format** : ENGBIN custom. Contient ~6 574 entrées de texte pour l'interface, les noms de personnages, les descriptions d'objets et de compétences
 - **Contrainte police** : Les développeurs de Ghostlight ont altéré la police originale. Le parser (`eboot_parser.py`) effectue un mappage hexadécimal vers `0x00E0`, `0x0101` et `0x00CF` pour aligner les lettres latines françaises avec cette police modifiée
-- **Organisation** : Le fichier est découpé en 7 parties (Part 1–7, ~1000 entrées chacune) dans le dossier `EBOOT_decoupe/` pour éviter les limitations GitHub
+- **Organisation** : Le fichier est découpé en 7 parties (Part 1 à 7, ~1000 entrées chacune) dans le dossier `EBOOT_decoupe/` pour éviter les limitations GitHub
 
 ### F_BE.BNP - Combats et Interface
 
@@ -218,7 +218,7 @@ Le décodeur convertit chaque opcode en balise textuelle. **Ces balises ne doive
 - **Contrainte** : L'ajout de padding classique entre les entrées provoque un crash (le moteur tente d'exécuter les octets nuls `0x00` comme du code)
 - **Solution** : L'Algorithme du Delta - voir section dédiée
 
-### MMAP01–06.BNP - Dialogues PNJ
+### MMAP01 à 06.BNP - Dialogues PNJ
 
 - **Format** : BNP séquentiel avec index interne par secteur de carte
 - **Contrainte** : La longueur en octets de chaque entrée doit rester identique à l'original, sinon les pointeurs de la carte se décalent

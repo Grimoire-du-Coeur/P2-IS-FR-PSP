@@ -47,6 +47,7 @@
 | `P_DEMO.BNP` | Textes de démonstration | 100% | ![](https://img.shields.io/badge/-Terminé-2ea043?style=flat-square) |
 | `F_BE.BNP` | Répliques de combat | 159/160 | ![](https://img.shields.io/badge/-En%20cours-0366d6?style=flat-square) |
 | `TM_EVE.BNP` | Réponses des démons (Contacts) | ~85% | ![](https://img.shields.io/badge/-En%20cours-0366d6?style=flat-square) |
+| Cinématiques (`.pmf`) | Fin du jeu doublée (F0157) sous-titrée ; poème de F0142 et générique de F0141 à faire | 1/3 | ![](https://img.shields.io/badge/-En%20cours-0366d6?style=flat-square) |
 | `q00.bin` | Climax Theater (mode Quête) | 0% | ![](https://img.shields.io/badge/-Prévu%20avec%20les%20DLC-lightgrey?style=flat-square) |
 
 ### EBOOT.BIN - Textes Système

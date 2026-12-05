@@ -45,7 +45,8 @@ def encode_string(text):
     return bytes(out_bytes)
 
 def audit():
-    repo_dir = r"c:\Users\tasda\Documents\Projets\Perso\Grimoire du Coeur\P2-IS-FR-PSP"
+    # Racine du dépôt (le chemin était écrit en dur pour la machine d'un contributeur)
+    repo_dir = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     pattern = os.path.join(repo_dir, "traduction", "EBOOT_decoupe", "EBOOT_Part*.json")
     files = sorted(glob.glob(pattern))
     

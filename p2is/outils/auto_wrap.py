@@ -101,6 +101,10 @@ def process_all_jsons(folder_path):
     return count
 
 if __name__ == "__main__":
-    folder = r"C:\Users\nolan\Desktop\github_repo_temp\traduction"
+    import sys
+
+    # Dossier traduction/ du dépôt, ou celui passé en argument
+    racine = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    folder = sys.argv[1] if len(sys.argv) > 1 else os.path.join(racine, "traduction")
     c = process_all_jsons(folder)
     print(f"Modifie {c} fichiers JSON.")

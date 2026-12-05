@@ -88,3 +88,27 @@ def test_chevrons_juges_pareil(tmp_path):
 
     assert verifier_fichier(garde)[0] == []
     assert len(verifier_fichier(perdu)[0]) == 1
+
+
+def test_eboot_trait_d_union_n_est_pas_un_chevron(tmp_path):
+    """Dans l'EBOOT, la police des menus est décalée : « Walkie<talkie » est
+    « Walkie-talkie ». Le traduire sans trait d'union n'enlève aucune balise."""
+    (tmp_path / "EBOOT_decoupe").mkdir()
+    chemin = _ecrire(tmp_path, [
+        {"id": 1, "texte_orig": "Walkie<talkie", "texte_fr": "Talkie-walkie"},
+        {"id": 2, "texte_orig": "Part<timer", "texte_fr": "Intérim"},
+        {"id": 3, "texte_orig": "1<5[SP]minutes<0004>", "texte_fr": "1-5 minutes<0004>"},
+        # « face » ressemble à 4 chiffres hexadécimaux : seules les majuscules comptent
+        {"id": 4, "texte_orig": "A[SP]red<faced<0003>[SP]youkai", "texte_fr": "Yokai au visage rouge<0003>"},
+    ], nom="EBOOT_decoupe/EBOOT_Part9.json")
+    erreurs, avertissements = verifier_fichier(chemin)
+    assert erreurs == [] and avertissements == []
+
+
+def test_eboot_balise_perdue_reste_signalee(tmp_path):
+    (tmp_path / "EBOOT_decoupe").mkdir()
+    chemin = _ecrire(tmp_path, [
+        {"id": 1, "texte_orig": "Yes<FF03>No", "texte_fr": "OK<FF03Non"},
+    ], nom="EBOOT_decoupe/EBOOT_Part9.json")
+    erreurs, avertissements = verifier_fichier(chemin)
+    assert erreurs or avertissements

@@ -2,7 +2,11 @@ import json
 import glob
 import os
 
-repo = r"c:\Users\tasda\Documents\Projets\Perso\Grimoire du Coeur\P2-IS-FR-PSP"
+"""Contrôle rapide des balises < > et [ ] dans l'EBOOT traduit."""
+
+# Racine du dépôt, d'où que l'outil soit lancé (le chemin était écrit en dur pour
+# la machine d'un contributeur : ailleurs, l'outil n'inspectait rien).
+repo = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 files = sorted(glob.glob(os.path.join(repo, "traduction", "EBOOT_decoupe", "EBOOT_Part*.json")))
 
 total_entries = 0
@@ -25,13 +29,18 @@ for fpath in files:
         orig = e['texte_orig']
         fr = e['texte_fr']
 
-        # Check for broken tags like <FF03 or <0004 without closing >
-        if ('<' in fr and '>' not in fr) or fr.count('<') != fr.count('>'):
+        # Une balise <FF03> ou [SP] cassée déséquilibre le texte par rapport à
+        # l'original. « > » seul est aussi le glyphe du bouton : on compare donc
+        # l'écart du français à celui de l'original, pas à zéro.
+        def ecart(t, o, f):
+            return t.count(o) - t.count(f)
+
+        if fr and ecart(fr, '<', '>') not in (0, ecart(orig, '<', '>')):
             print(f"[{fname}] ID {e['id']}: Unbalanced angle brackets in FR: {fr!r}")
             unclosed_tags += 1
 
         # Check for broken square brackets [SP
-        if ('[' in fr and ']' not in fr) or fr.count('[') != fr.count(']'):
+        if fr and ecart(fr, '[', ']') not in (0, ecart(orig, '[', ']')):
             print(f"[{fname}] ID {e['id']}: Unbalanced square brackets in FR: {fr!r}")
             unclosed_tags += 1
 

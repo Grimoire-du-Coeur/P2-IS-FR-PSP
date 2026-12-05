@@ -6,8 +6,11 @@ requires-python = ">=3.10"
 dependencies = [
     "pycdlib",
 ]
+# FFmpeg (libx264, libass) doit être dans le PATH pour sous-titrer les cinématiques.
 
 [project.optional-dependencies]
+# Déchiffrement de l'EBOOT (p2is/outils/decrypt_eboot.py)
+eboot = ["cryptography"]
 # Les trois labos servent une interface web : ils ne sont pas necessaires pour
 # decoder, encoder ou verifier la traduction.
 labs = [
@@ -22,6 +25,7 @@ dev = [
     "pytest",
     "ruff",
     "pre-commit",
+    "fonttools",  # docs/assets : génération de la bannière
 ]
 
 [build-system]

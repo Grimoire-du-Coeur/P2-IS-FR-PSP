@@ -12,12 +12,16 @@ customtkinter. Aucun verificateur ne pouvait tourner en integration continue.
 
 import subprocess
 import sys
+from pathlib import Path
+
+RACINE = Path(__file__).resolve().parents[1]
 
 MODULES_NOYAU = [
     "p2is.tables",
     "p2is.core.text",
     "p2is.core.cpk",
     "p2is.core.compression",
+    "p2is.core.pmf",
     "p2is.parsers.bin_parser",
     "p2is.parsers.fbe_parser",
     "p2is.encoders.bin_encoder",
@@ -36,7 +40,7 @@ def test_aucun_module_du_noyau_ne_charge_une_bibliotheque_de_fenetres():
             f"print(','.join(n for n in {INTERDITS!r} if n in sys.modules))"
         )
         res = subprocess.run(
-            [sys.executable, "-c", code], capture_output=True, text=True, timeout=120
+            [sys.executable, "-c", code], capture_output=True, text=True, timeout=120, cwd=RACINE
         )
         assert res.returncode == 0, f"{module} ne s'importe pas :\n{res.stderr}"
         charges = res.stdout.strip()

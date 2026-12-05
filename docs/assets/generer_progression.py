@@ -26,11 +26,11 @@ RACINE = ICI.parent.parent
 # (libelle, motif glob, precision affichee a droite)
 SECTIONS = [
     ("Scripts d'évènement", "traduction/event_scripts/*.json", "399 fichiers"),
-    ("EBOOT — menus & système", "traduction/EBOOT_decoupe/*.json", "7 parties"),
-    ("MMAP — dialogues de carte", "traduction/MMAP*.json", "6 cartes"),
-    ("TM_EVE — cinématiques", "traduction/TM_EVE.json", ""),
-    ("F_BE — répliques de combat", "traduction/F_BE.json", ""),
-    ("CD_SHOP — boutique de CD", "traduction/CD_SHOP.json", ""),
+    ("EBOOT : menus & système", "traduction/EBOOT_decoupe/*.json", "7 parties"),
+    ("MMAP : dialogues de carte", "traduction/MMAP*.json", "6 cartes"),
+    ("TM_EVE : cinématiques", "traduction/TM_EVE.json", ""),
+    ("F_BE : répliques de combat", "traduction/F_BE.json", ""),
+    ("CD_SHOP : boutique de CD", "traduction/CD_SHOP.json", ""),
 ]
 
 PALETTES = {
