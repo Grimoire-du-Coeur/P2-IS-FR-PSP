@@ -49,7 +49,7 @@ Merci à toutes les personnes qui ont contribué à la traduction, à la relectu
 | Contributeur | Commits | Lignes ajoutées | Lignes supprimées |
 |:---|:---:|:---:|:---:|
 | **[@CodeByHaamza](https://github.com/CodeByHaamza)** | 441 | +299135 | -75812 |
-| **[@chenetulipe](https://github.com/chenetulipe)** | 414 | +2485042 | -2396450 |
+| **[@chenetulipe](https://github.com/chenetulipe)** | 423 | +2512872 | -2420309 |
 | **[@Garloulou](https://github.com/Garloulou)** | 50 | +769 | -517 |
 | **[@Bicyclarv](https://github.com/Bicyclarv)** | 46 | +3311 | -3311 |
 | **[@gc-ultimate117](https://github.com/gc-ultimate117)** | 26 | +1503 | -1503 |
@@ -64,40 +64,40 @@ Merci à toutes les personnes qui ont contribué à la traduction, à la relectu
 | **[@FrankoPaulo](https://github.com/FrankoPaulo)** | 9 | +117 | -117 |
 | **[@IssaPagi](https://github.com/IssaPagi)** | 9 | +85 | -85 |
 | **[@vkt2rii](https://github.com/vkt2rii)** | 9 | +308 | -309 |
-| **[@Ethan-LDS](https://github.com/Ethan-LDS)** | 7 | +169 | -169 |
 | **[@Overlowd](https://github.com/Overlowd)** | 7 | +7 | -7 |
+| **[@Ethan-LDS](https://github.com/Ethan-LDS)** | 7 | +169 | -169 |
 | **[@All4nRL](https://github.com/All4nRL)** | 6 | +61 | -61 |
-| **[@chaytheninja](https://github.com/chaytheninja)** | 5 | +100 | -99 |
 | **[@IovWLordWarth](https://github.com/IovWLordWarth)** | 5 | +334 | -334 |
-| **[@Kain-Highwind](https://github.com/Kain-Highwind)** | 4 | +281 | -281 |
-| **[@aurelien30](https://github.com/aurelien30)** | 4 | +132 | -132 |
-| **[@Acanoff](https://github.com/Acanoff)** | 4 | +139 | -139 |
+| **[@chaytheninja](https://github.com/chaytheninja)** | 5 | +100 | -99 |
 | **[@MBG-May](https://github.com/MBG-May)** | 4 | +185 | -184 |
+| **[@Kain-Highwind](https://github.com/Kain-Highwind)** | 4 | +281 | -281 |
+| **[@Acanoff](https://github.com/Acanoff)** | 4 | +139 | -139 |
+| **[@aurelien30](https://github.com/aurelien30)** | 4 | +132 | -132 |
+| **[@Astakoune](https://github.com/Astakoune)** | 3 | +78 | -78 |
 | **[@Shrenpai](https://github.com/Shrenpai)** | 3 | +123 | -123 |
 | **[@ZeldarioGitHub](https://github.com/ZeldarioGitHub)** | 3 | +53 | -53 |
-| **[@Astakoune](https://github.com/Astakoune)** | 3 | +78 | -78 |
 | **[@driftbyte4767](https://github.com/driftbyte4767)** | 3 | +284 | -284 |
-| **[@Aniy22](https://github.com/Aniy22)** | 2 | +25 | -25 |
-| **[@Sammmu-L](https://github.com/Sammmu-L)** | 2 | +22 | -22 |
-| **[@LykeSama](https://github.com/LykeSama)** | 2 | +33 | -33 |
-| **[@Neth6767](https://github.com/Neth6767)** | 2 | +85 | -85 |
 | **[@Diamondssb](https://github.com/Diamondssb)** | 2 | +45 | -45 |
+| **[@LykeSama](https://github.com/LykeSama)** | 2 | +33 | -33 |
+| **[@Sammmu-L](https://github.com/Sammmu-L)** | 2 | +22 | -22 |
+| **[@Aniy22](https://github.com/Aniy22)** | 2 | +25 | -25 |
+| **[@Neth6767](https://github.com/Neth6767)** | 2 | +85 | -85 |
+| **[@Door-dono](https://github.com/Door-dono)** | 2 | +39 | -39 |
 | **[@Xeriam](https://github.com/Xeriam)** | 2 | +56 | -56 |
 | **[@zelldinchtsl](https://github.com/zelldinchtsl)** | 2 | +185 | -185 |
 | **[@chenetulipe2](https://github.com/chenetulipe2)** | 2 | +6 | -6 |
 | **[@claude](https://github.com/claude)** | 2 | +406 | -406 |
-| **[@Door-dono](https://github.com/Door-dono)** | 2 | +39 | -39 |
 | **[@nekorighthere](https://github.com/nekorighthere)** | 2 | +86 | -86 |
-| **[@Adwara](https://github.com/Adwara)** | 1 | +130 | -130 |
-| **[@mae7interludes](https://github.com/mae7interludes)** | 1 | +109 | -109 |
-| **[@Goulyz](https://github.com/Goulyz)** | 1 | +27 | -27 |
-| **[@renaclerican](https://github.com/renaclerican)** | 1 | +29 | -29 |
-| **[@k6suha](https://github.com/k6suha)** | 1 | +1 | -1 |
+| **[@Lomac29](https://github.com/Lomac29)** | 1 | +20 | -20 |
+| **[@MaelMinhAnh](https://github.com/MaelMinhAnh)** | 1 | +77 | -77 |
+| **[@aud6](https://github.com/aud6)** | 1 | +59 | -59 |
 | **[@Desseday](https://github.com/Desseday)** | 1 | +123 | -123 |
 | **[@Muse-haut](https://github.com/Muse-haut)** | 1 | +666 | -666 |
-| **[@aud6](https://github.com/aud6)** | 1 | +59 | -59 |
-| **[@MaelMinhAnh](https://github.com/MaelMinhAnh)** | 1 | +77 | -77 |
-| **[@Lomac29](https://github.com/Lomac29)** | 1 | +20 | -20 |
+| **[@k6suha](https://github.com/k6suha)** | 1 | +1 | -1 |
+| **[@Goulyz](https://github.com/Goulyz)** | 1 | +27 | -27 |
+| **[@renaclerican](https://github.com/renaclerican)** | 1 | +29 | -29 |
+| **[@mae7interludes](https://github.com/mae7interludes)** | 1 | +109 | -109 |
+| **[@Adwara](https://github.com/Adwara)** | 1 | +130 | -130 |
 
 ### Répartition des Contributions (Top 10)
 
@@ -105,7 +105,7 @@ Merci à toutes les personnes qui ont contribué à la traduction, à la relectu
 ```mermaid
 pie title Top 10 - Commits
     "CodeByHaamza" : 441
-    "chenetulipe" : 414
+    "chenetulipe" : 423
     "Garloulou" : 50
     "Bicyclarv" : 46
     "gc-ultimate117" : 26
@@ -119,7 +119,7 @@ pie title Top 10 - Commits
 #### Lignes Ajoutées
 ```mermaid
 pie title Top 10 - Lignes Ajoutées
-    "chenetulipe" : 2485042
+    "chenetulipe" : 2512872
     "CodeByHaamza" : 299135
     "ArsenetheIV" : 10059
     "Bicyclarv" : 3311
@@ -134,7 +134,7 @@ pie title Top 10 - Lignes Ajoutées
 #### Lignes Supprimées
 ```mermaid
 pie title Top 10 - Lignes Supprimées
-    "chenetulipe" : 2396450
+    "chenetulipe" : 2420309
     "CodeByHaamza" : 75812
     "ArsenetheIV" : 11358
     "Bicyclarv" : 3311
