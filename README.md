@@ -93,7 +93,12 @@ Tous les noms sont dans les [crédits](docs/CREDITS.md).
    installer, et ton ISO ne quitte jamais ton ordinateur.
 3. Dépose ton ISO et le `.xdelta`, puis télécharge l'ISO traduite.
 
-**2. Installer les textures** (indispensables pour les accents, sur [PPSSPP](https://www.ppsspp.org/))
+**2. Jouer**
+
+L'ISO patchée se joue telle quelle sur [PPSSPP](https://www.ppsspp.org/), sur PSP et sur
+PS Vita (Adrenaline) : les lettres accentuées et les menus traduits sont dans le jeu.
+
+**3. Le pack HD** (facultatif, PPSSPP seulement) : une interface plus nette sur grand écran.
 
 1. Télécharge le pack HD de base : [HD UI for Persona 2](https://gamebanana.com/mods/308752).
 2. Place-le dans `TEXTURES/ULES01557/` de ton dossier PPSSPP.
@@ -101,11 +106,10 @@ Tous les noms sont dans les [crédits](docs/CREDITS.md).
 4. Active *Remplacer les textures* dans les paramètres de PPSSPP.
 
 > [!WARNING]
-> **Sur une vraie PSP**, le pack de textures ne peut pas être installé : les
-> accents s'affichent alors comme des caractères japonais. C'est une limite de
-> la console, pas un bug du patch (voir [#569](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP/issues/569)).
-> Et lancer *Install Data* depuis le menu du jeu réinstalle les fichiers
-> d'origine : le jeu repasse en anglais.
+> Un caractère japonais à la place d'une lettre accentuée est un bug :
+> [ouvre une issue](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP/issues/new/choose)
+> avec une capture et l'endroit où tu étais. Et lancer *Install Data* depuis le
+> menu du jeu réinstalle les fichiers d'origine : le jeu repasse en anglais.
 
 <img src="docs/assets/separateur.svg" width="100%" alt="">
 
