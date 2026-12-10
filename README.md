@@ -71,7 +71,7 @@ Tous les noms sont dans les [crédits](docs/CREDITS.md).
 
 <p align="center">
   <a href="https://youtu.be/rGHRMPw-bbo"><img src="https://img.youtube.com/vi/rGHRMPw-bbo/mqdefault.jpg" alt="Persona 2 Innocent Sin traduit en français" width="380"></a>
-  <a href="https://youtu.be/vuuCnP3waik"><img src="https://img.youtube.com/vi/vuuCnP3waik/mqdefault.jpg" alt="Tutoriel d'installation complet : patch français et pack HD sur PPSSPP" width="380"></a>
+  <a href="https://youtu.be/_MAqA4xnxDQ"><img src="https://img.youtube.com/vi/_MAqA4xnxDQ/mqdefault.jpg" alt="Tutoriel : installer le patch FR sur PPSSPP (patch FR + pack HD)" width="380"></a>
   <br>
   <sub>À gauche, le jeu en français ; à droite, le tutoriel d'installation. Plus de captures sur
   <a href="https://personalegrimoireducoeur.fr/">le site du Grimoire</a>.</sub>
