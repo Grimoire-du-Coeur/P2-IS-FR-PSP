@@ -1,4 +1,5 @@
 
+import fnmatch
 import gzip
 import io
 import shutil
@@ -58,30 +59,56 @@ def extract_cpk_from_iso(iso_path: str, out_dir: Path, log_fn, pspdecrypt_path: 
     else:
         if log_fn:
             log_fn("Lecture de l'ISO...", "info")
-        iso = open(iso_path, "rb").read()
         if log_fn:
-            log_fn(f"  Taille globale : {len(iso)//1024//1024} MB", "info")
-            
-        # 1. Extraction du CPK (Methode historique)
-        pos = iso.find(b"CPK ")
-        if pos == -1:
-            raise Exception(
-                "Fichier CPK introuvable dans l'ISO.\nVérifie qu'il s'agit bien d'une ISO ULES01557."
-            )
+            log_fn(f"  Taille globale : {iso_p.stat().st_size//1024//1024} MB", "info")
+
+        # 1. Extraction du CPK : position et taille lues dans la table de l'ISO.
+        # (L'ancienne méthode chargeait toute l'ISO en mémoire et copiait tout ce
+        # qui suit le premier « CPK » : faux sur une ISO dont le CPK a été déplacé.)
+        pos = size = None
+        try:
+            cd = pycdlib.PyCdlib()
+            cd.open(iso_path)
+            for nom in ("/PSP_GAME/USRDIR/PACK/P2PT_ALL.CPK;1", "/PSP_GAME/USRDIR/pack/P2PT_ALL.cpk"):
+                try:
+                    rec = cd.get_record(iso_path=nom)
+                    pos, size = rec.extent_location() * 2048, rec.get_data_length()
+                    break
+                except Exception:
+                    continue
+            cd.close()
+        except Exception:
+            pass
+        if pos is None:
+            iso = open(iso_path, "rb").read()
+            pos = iso.find(b"CPK ")
+            if pos == -1:
+                raise Exception(
+                    "Fichier CPK introuvable dans l'ISO.\nVérifie qu'il s'agit bien d'une ISO ULES01557."
+                )
+            size = len(iso) - pos
+            del iso
         if log_fn:
             log_fn(f"  CPK trouvé à l'offset 0x{pos:08X}", "info")
-            
+
         offs = load_offsets()
         offs["iso_path"] = iso_path
         offs["cpk_offset_in_iso"] = pos
         save_offsets(offs)
-        
+
         out_dir.mkdir(parents=True, exist_ok=True)
         out_cpk = out_dir / "P2PT_ALL.cpk"
-        with open(out_cpk, "wb") as f:
-            f.write(iso[pos:])
+        with open(iso_path, "rb") as src, open(out_cpk, "wb") as f:
+            src.seek(pos)
+            reste = size
+            while reste > 0:
+                bloc = src.read(min(reste, 16 * 1024 * 1024))
+                if not bloc:
+                    break
+                f.write(bloc)
+                reste -= len(bloc)
         if log_fn:
-            log_fn(f"  P2PT_ALL.cpk sauvegardé ({len(iso[pos:])//1024//1024} MB)", "ok")
+            log_fn(f"  P2PT_ALL.cpk sauvegardé ({size//1024//1024} MB)", "ok")
             
         # 2. Extraction de l'EBOOT avec pycdlib
         try:
@@ -609,7 +636,7 @@ def _find_bnp_offsets_in_cpk(
         result = {}
         for row in toc_rows:
             fname = (row.get("FileName") or "").lower()
-            if fname in targets:
+            if any(fnmatch.fnmatch(fname, pat) for pat in targets):
                 file_off = row.get("FileOffset")
                 file_size = row.get("FileSize")
                 ext_size = row.get("ExtractSize")
@@ -877,6 +904,8 @@ def rebuild_iso(
                 ("CD_SHOP.BIN", "cd_shop.bin"),
                 ("F_BE.BNP", "f_be.bnp"),
                 ("TM_EVE.BNP", "tm_eve.bnp"),
+                ("DNGSCN.BNP", "dngscn.bnp"),
+                ("P_DEMO.BNP", "p_demo.bnp"),
                 ("MMAP01.BNP", "mmap01.bnp"),
                 ("MMAP02.BNP", "mmap02.bnp"),
                 ("MMAP03.BNP", "mmap03.bnp"),
