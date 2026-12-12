@@ -449,7 +449,7 @@ def api_import_traduction(req: GenericRequest):
     dest.mkdir(parents=True, exist_ok=True)
     log = get_logger(req.work_dir)
     n = 0
-    for src in REPO_TRADUCTION.rglob("*.json"):
+    for src in [*REPO_TRADUCTION.rglob("*.json"), *REPO_TRADUCTION.glob("EBOOT_images/*.gim")]:
         rel = src.relative_to(REPO_TRADUCTION)
         if rel.parts[0] == "EBOOT_decoupe":
             continue

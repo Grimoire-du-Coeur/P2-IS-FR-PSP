@@ -26,3 +26,31 @@ def test_rien_n_est_ecrit_apres_le_texte(tmp_path):
     assert out[:off] == bytes(data[:off])
     assert out[fin:] == bytes(data[fin:])  # terminateur et champs intacts
     assert len(out) == len(data)
+
+
+def _gim(octet, taille=48):
+    g = bytearray(b"MIG.00.1PSP\x00" + bytes(taille - 12))
+    struct.pack_into("<I", g, 0x14, taille - 0x10)
+    g[32:] = bytes([octet]) * (taille - 32)
+    return bytes(g)
+
+
+def test_image_gim_de_l_eboot_remplacee_a_sa_place(tmp_path):
+    data = bytes(64) + _gim(1) + bytes(16)
+    (tmp_path / "eboot.bin").write_bytes(data)
+    (tmp_path / "e.json").write_text("[]", encoding="utf-8")
+    (tmp_path / "EBOOT_images").mkdir()
+    (tmp_path / "EBOOT_images" / "40.gim").write_bytes(_gim(2))
+    (tmp_path / "EBOOT_images" / "10.gim").write_bytes(_gim(3))  # pas d'image à 0x10 : ignorée
+    inject_eboot(str(tmp_path / "eboot.bin"), str(tmp_path / "e.json"), str(tmp_path / "out.bin"), lambda m: None)
+    assert (tmp_path / "out.bin").read_bytes() == bytes(64) + _gim(2) + bytes(16)
+
+
+def test_image_gim_de_mauvaise_taille_ignoree(tmp_path):
+    data = bytes(64) + _gim(1) + bytes(16)
+    (tmp_path / "eboot.bin").write_bytes(data)
+    (tmp_path / "e.json").write_text("[]", encoding="utf-8")
+    (tmp_path / "EBOOT_images").mkdir()
+    (tmp_path / "EBOOT_images" / "40.gim").write_bytes(_gim(2, taille=64))
+    inject_eboot(str(tmp_path / "eboot.bin"), str(tmp_path / "e.json"), str(tmp_path / "out.bin"), lambda m: None)
+    assert (tmp_path / "out.bin").read_bytes() == data

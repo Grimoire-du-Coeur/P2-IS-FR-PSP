@@ -5,6 +5,7 @@ Universal tool to extract and inject ENGBIN-encoded text in Persona 2 Innocent S
 """
 
 import struct
+from pathlib import Path
 import json
 import re
 
@@ -241,6 +242,36 @@ def raison_de_ne_pas_injecter(entry, data):
     return None
 
 
+GIM_MAGIC = b"MIG.00.1PSP"
+
+
+def injecter_images_eboot(data, dossier, logger=print):
+    """Remplace les images GIM rangées dans l'EBOOT (ex. « LOADING » des chargements).
+
+    Chaque fichier du dossier s'appelle <offset hexa>.gim et doit avoir exactement la
+    taille de l'image d'origine : rien d'autre ne bouge dans l'EBOOT.
+    """
+    dossier = Path(dossier)
+    if not dossier.is_dir():
+        return 0
+    n = 0
+    for gim in sorted(dossier.glob("*.gim")):
+        off = int(gim.stem, 16)
+        neuf = gim.read_bytes()
+        if not neuf.startswith(GIM_MAGIC) or data[off:off + len(GIM_MAGIC)] != GIM_MAGIC:
+            logger(f"WARNING: {gim.name} : pas d'image GIM à 0x{off:X}, ignorée.")
+            continue
+        taille = 0x10 + struct.unpack_from("<I", data, off + 0x14)[0]  # en-tête + bloc racine
+        if len(neuf) != taille:
+            logger(f"WARNING: {gim.name} fait {len(neuf)} octets au lieu de {taille}, ignorée.")
+            continue
+        data[off:off + len(neuf)] = neuf
+        n += 1
+    if n:
+        logger(f"Images EBOOT remplacées : {n}")
+    return n
+
+
 def inject_eboot(eboot_path, json_path, out_path, logger=print):
     logger(f"Injecting translations from {json_path} into {eboot_path}...")
     with open(eboot_path, 'rb') as f:
@@ -291,6 +322,8 @@ def inject_eboot(eboot_path, json_path, out_path, logger=print):
         
         injected_count += 1
         
+    injecter_images_eboot(data, Path(json_path).parent / "EBOOT_images", logger)
+
     with open(out_path, 'wb') as f:
         f.write(data)
         
