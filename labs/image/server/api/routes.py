@@ -47,7 +47,8 @@ async def project_init(req: InitProjectRequest):
         logger.error(f"Erreur init_project: {e}")
         raise HTTPException(500, f"Erreur lors de l'initialisation du projet: {e}")
 
-STAGING_DIR = Path("staging")
+# Dossier de la file d'attente : fixe, quel que soit le dossier d'où le serveur est lancé.
+STAGING_DIR = Path(__file__).resolve().parents[1] / "staging"
 STAGING_DIR.mkdir(exist_ok=True)
 STAGING_JSON = STAGING_DIR / "queue.json"
 
@@ -338,9 +339,7 @@ async def image_inject(req: InjectRequest):
             
         inject_gim_into_bin(actual_bin_path, req.target_offset, req.target_size, new_gim_data, temp_out, req.is_archive, req.archive_type, req.chunk_index, req.chunk_offset, req.chunk_size, req.is_compressed, req.inner_offset, log_fn=log_fn)
         
-        if os.path.exists(req.out_bin_path):
-            os.remove(req.out_bin_path)
-        os.rename(temp_out, req.out_bin_path)
+        os.replace(temp_out, req.out_bin_path)
         
         return {"status": "ok", "msg": "Texture injectée avec succès !"}
     except Exception as e:
@@ -372,6 +371,7 @@ async def queue_add(
     chunk_size: int = Form(0),
     is_compressed: bool = Form(False),
     inner_offset: int = Form(0),
+    is_atlus: bool = Form(False),
     file: UploadFile = File(...)
 ):
     q = get_queue()
@@ -391,7 +391,17 @@ async def queue_add(
         "size": target_size,
         "index": index,
         "filename": new_filename,
-        "staging_path": str(dest_path.absolute())
+        "staging_path": str(dest_path.absolute()),
+        # Sans ces champs, /build/apply traitait toute image d'archive comme une
+        # image à plat et écrasait des octets au mauvais endroit.
+        "is_archive": is_archive,
+        "archive_type": archive_type,
+        "chunk_index": chunk_index,
+        "chunk_offset": chunk_offset,
+        "chunk_size": chunk_size,
+        "is_compressed": is_compressed,
+        "inner_offset": inner_offset,
+        "is_atlus": is_atlus,
     }
     
     q = [x for x in q if x["bin_path"] != bin_path or x["offset"] != target_offset]
@@ -419,7 +429,7 @@ async def build_apply():
             size = item["size"]
             
             # Read original GIM chunk
-            orig_chunk = extract_gim_entry(bin_path, offset, size, item.get("is_archive", False), item.get("archive_type", ""), item.get("chunk_index", -1), item.get("chunk_offset", 0), item.get("chunk_size", 0), item.get("is_compressed", False), item.get("inner_offset", 0))
+            orig_chunk = extract_gim_entry(bin_path, offset, size, item.get("is_archive", False), item.get("archive_type", ""), item.get("chunk_index", -1), item.get("chunk_offset", 0), item.get("chunk_size", 0), item.get("is_compressed", False), item.get("inner_offset", 0), item.get("is_atlus", False))
             
             # If user uploaded a PNG, encode it. If it's already a GIM, use it directly.
             if staging_path.lower().endswith('.png'):
@@ -434,11 +444,9 @@ async def build_apply():
                 
             # Inject into BIN
             temp_out = bin_path + ".tmp"
-            inject_gim_into_bin(bin_path, offset, size, new_chunk, temp_out, item.get("is_archive", False), item.get("archive_type", ""), item.get("chunk_index", -1), item.get("chunk_offset", 0), item.get("chunk_size", 0), item.get("is_compressed", False), item.get("inner_offset", 0))
+            inject_gim_into_bin(bin_path, offset, size, new_chunk, temp_out, item.get("is_archive", False), item.get("archive_type", ""), item.get("chunk_index", -1), item.get("chunk_offset", 0), item.get("chunk_size", 0), item.get("is_compressed", False), item.get("inner_offset", 0), item.get("is_atlus", False))
             
-            if os.path.exists(bin_path):
-                os.remove(bin_path)
-            os.rename(temp_out, bin_path)
+            os.replace(temp_out, bin_path)
             
             success += 1
         except Exception as e:
@@ -472,7 +480,7 @@ async def build_iso(req: IsoBuildRequest):
         if not iso_orig or not os.path.exists(iso_orig):
             raise HTTPException(400, "Le fichier ISO original specifie est introuvable.")
             
-        out_iso = os.path.join(base_folder, "..", "P2IS_MOD.iso")
+        out_iso = os.path.abspath(os.path.join(base_folder, "..", "P2IS_MOD.iso"))
         
         rebuild_iso_images(iso_orig, out_iso, base_folder)
         
@@ -480,3 +488,100 @@ async def build_iso(req: IsoBuildRequest):
     except Exception as e:
         logger.error(f"Erreur build iso: {e}")
         raise HTTPException(500, f"Erreur lors de la construction de l'ISO: {e}")
+
+
+_GIM_KEYS = [("is_archive", False), ("archive_type", ""), ("chunk_index", -1), ("chunk_offset", 0),
+             ("chunk_size", 0), ("is_compressed", False), ("inner_offset", 0)]
+
+
+def _gim_args(gim):
+    return [gim.get(k, d) for k, d in _GIM_KEYS]
+
+
+class InjectAllGlobalRequest(BaseModel):
+    folder_path: str
+    ignore_atlus: bool = True
+
+
+@router.post("/image/inject_all_global")
+async def inject_all_global(req: InjectAllGlobalRequest):
+    """Réinjecte les PNG retouchés de Export_All/ (créé par extract_all_global).
+
+    Chaque PNG est comparé à l'image actuellement dans le fichier : seuls ceux qui
+    ont changé sont réencodés et réinjectés. Les noms de fichier
+    « <fichier>_image_<index>_<offset>.png » indiquent où les remettre.
+    """
+    import re
+    from PIL import Image
+
+    folder = Path(req.folder_path)
+    export_dir = folder / "Export_All"
+    if not export_dir.is_dir():
+        raise HTTPException(404, "Dossier Export_All introuvable : lance d'abord « Tout extraire ».")
+
+    bins = {}
+    for root, _, files in os.walk(folder):
+        if "Export_All" in root:
+            continue
+        for f in files:
+            bins.setdefault(f, os.path.join(root, f))
+
+    pattern = re.compile(r"^(?P<file>.+)_image_(?P<index>\d+)_(?P<offset>[0-9a-f]+)\.png$", re.I)
+    by_file = {}
+    skipped = []
+    for png in sorted(export_dir.glob("*.png")):
+        m = pattern.match(png.name)
+        if not m or m["file"] not in bins:
+            skipped.append(png.name)
+            continue
+        by_file.setdefault(m["file"], []).append((int(m["index"]), png))
+
+    injected, unchanged, errors = [], 0, []
+    for fname, pngs in by_file.items():
+        bin_path = bins[fname]
+        gims = {g["index"]: g for g in scan_bin_for_gims(bin_path, req.ignore_atlus)}
+        for index, png in pngs:
+            gim = gims.get(index)
+            if gim is None:
+                errors.append(f"{png.name} : image {index} absente de {fname}")
+                continue
+            try:
+                current = extract_gim_entry(bin_path, gim["offset"], gim["size"], *_gim_args(gim))
+                imgs, pal, _ = parse_gim(current, 0)
+                shown = render_gim(current, imgs[0], pal).convert("RGBA")
+                edited = Image.open(png).convert("RGBA")
+                if edited.size == shown.size and edited.tobytes() == shown.tobytes():
+                    unchanged += 1
+                    continue
+                new_gim = encode_png_to_gim_in_place(str(png), current)
+                if len(new_gim) > gim["size"]:
+                    errors.append(f"{png.name} : GIM trop grand ({len(new_gim)} > {gim['size']})")
+                    continue
+                tmp = bin_path + ".tmp"
+                inject_gim_into_bin(bin_path, gim["offset"], gim["size"], new_gim, tmp, *_gim_args(gim),
+                                    log_fn=lambda *a: None)
+                os.replace(tmp, bin_path)
+                injected.append(png.name)
+            except Exception as e:
+                errors.append(f"{png.name} : {e}")
+                logger.error(f"Erreur inject_all_global {png.name}: {e}")
+
+    return {
+        "status": "ok",
+        "msg": f"{len(injected)} image(s) réinjectée(s), {unchanged} inchangée(s), {len(errors)} erreur(s).",
+        "injected": injected,
+        "errors": errors,
+        "skipped": skipped,
+    }
+
+
+class OpenFolderRequest(BaseModel):
+    path: str
+
+
+@router.post("/open-folder")
+async def open_folder(req: OpenFolderRequest):
+    if not os.path.isdir(req.path):
+        raise HTTPException(404, "Dossier introuvable.")
+    os.startfile(req.path)
+    return {"status": "ok"}

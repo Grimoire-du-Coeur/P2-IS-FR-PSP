@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>P2IS · Atelier images</title>
+  <link rel="stylesheet" href="/commun/commun.css">
+  <style>
+    .explorateur { display: grid; grid-template-columns: 260px 1fr; gap: 12px; }
+    #fichiers { max-height: 520px; overflow: auto; }
+    #fichiers button { display: block; width: 100%; text-align: left; margin-bottom: 4px; }
+    #fichiers button.actif { border-color: var(--accent-clair); }
+    #images { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 10px; max-height: 520px; overflow: auto; }
+    .vignette { background: var(--carte); border: 1px solid var(--bord); border-radius: 8px; padding: 8px; display: flex; flex-direction: column; gap: 6px; }
+    .vignette .apercu { background: repeating-conic-gradient(#2a2a3a 0 25%, #1f1f2c 0 50%) 0 0/16px 16px; display: flex; align-items: center; justify-content: center; height: 120px; border-radius: 4px; }
+    .vignette img { max-width: 100%; max-height: 120px; image-rendering: pixelated; }
+    .vignette .infos { font-size: 12px; color: var(--doux); }
+    .vignette .actions { display: flex; gap: 4px; }
+    .vignette .actions > * { flex: 1; font-size: 12px; padding: 4px; text-align: center; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Atelier images</h1>
+  <span class="sous-titre">Extraire, retoucher et réinjecter les textures GIM du jeu</span>
+</header>
+<main>
+  <section class="carte">
+    <h2>1. Projet</h2>
+    <p class="aide">Extrait l'archive P2PT_ALL.cpk de l'ISO européenne d'origine (ULES01557) dans le dossier de travail.
+      À faire une seule fois : les fichiers extraits sont ensuite modifiés sur place.</p>
+    <div class="ligne"><label>ISO d'origine</label><input type="text" id="iso"><button data-parcourir="iso" data-ext=".iso">Parcourir</button></div>
+    <div class="ligne"><label>Dossier de travail</label><input type="text" id="travail"><button data-parcourir="travail">Parcourir</button></div>
+    <div class="ligne"><label></label>
+      <button class="principal" id="init">Initialiser le projet</button>
+      <button id="ouvrir">Ouvrir le dossier</button>
+      <span class="muet" id="etat-projet"></span>
+    </div>
+  </section>
+
+  <section class="carte">
+    <h2>2. Tout extraire, retoucher, tout réinjecter</h2>
+    <p class="aide">« Tout extraire » écrit chaque image en PNG dans <code>extracted_cpk/Export_All</code>.
+      Retouche ceux que tu veux en gardant leur nom et leur taille, puis « Tout réinjecter » : seuls les PNG modifiés sont réencodés,
+      avec la palette d'origine de chaque image.</p>
+    <div class="ligne">
+      <button id="extraire-tout">Tout extraire en PNG</button>
+      <button id="ouvrir-export">Ouvrir Export_All</button>
+      <button class="principal" id="injecter-tout">Tout réinjecter</button>
+    </div>
+  </section>
+
+  <section class="carte">
+    <h2>3. Explorer et remplacer une image</h2>
+    <p class="aide">Choisis un fichier pour voir ses images. « Remplacer » ajoute un PNG à la file d'attente, appliquée au point 4.</p>
+    <div class="ligne"><button id="scanner">Lister les fichiers avec des images</button><span class="muet" id="etat-scan"></span></div>
+    <div class="explorateur">
+      <div id="fichiers"></div>
+      <div id="images" class="muet">Aucun fichier sélectionné.</div>
+    </div>
+  </section>
+
+  <section class="carte">
+    <h2>4. File d'attente</h2>
+    <table><thead><tr><th>Fichier</th><th>Image</th><th>Remplacement</th></tr></thead><tbody id="file"></tbody></table>
+    <div class="ligne" style="margin-top:8px">
+      <button class="principal" id="appliquer">Appliquer la file</button>
+      <button id="vider">Vider la file</button>
+    </div>
+  </section>
+
+  <section class="carte">
+    <h2>5. Construire l'ISO</h2>
+    <p class="aide">Ajoute à une ISO les fichiers que tu as modifiés ici. L'ISO de base peut être l'ISO d'origine ou celle produite par
+      l'atelier texte (les textes traduits sont conservés). Résultat : <code>P2IS_MOD.iso</code> dans le dossier de travail.</p>
+    <div class="ligne"><label>ISO de base</label><input type="text" id="iso-base"><button data-parcourir="iso-base" data-ext=".iso">Parcourir</button></div>
+    <div class="ligne"><label></label><button class="principal" id="construire">Construire l'ISO</button></div>
+  </section>
+
+  <section class="carte">
+    <h2>Journal</h2>
+    <div id="journal"></div>
+  </section>
+</main>
+
+<script type="module">
+import { api, journal, champMemorise, parcourir, action } from "/commun/commun.js";
+
+const iso = champMemorise("iso", "img.iso");
+const travail = champMemorise("travail", "img.travail");
+const isoBase = champMemorise("iso-base", "img.isoBase");
+const dossierCpk = () => travail.value.replace(/[\\/]+$/, "") + "\\extracted_cpk";
+const GIM_CLES = ["is_archive", "archive_type", "chunk_index", "chunk_offset", "chunk_size", "is_compressed", "inner_offset"];
+
+document.querySelectorAll("[data-parcourir]").forEach((b) =>
+  b.addEventListener("click", () => parcourir(document.getElementById(b.dataset.parcourir), b.dataset.ext ? "file" : "dir", b.dataset.ext || "")));
+
+const ouvrirDossier = (path) => api("/api/open-folder", { path }).catch((e) => journal(e.message, "error"));
+document.getElementById("ouvrir").onclick = () => ouvrirDossier(travail.value);
+document.getElementById("ouvrir-export").onclick = () => ouvrirDossier(dossierCpk() + "\\Export_All");
+
+document.getElementById("init").onclick = (ev) => action(ev.target, async () => {
+  journal("Extraction du CPK… (une à deux minutes)");
+  const r = await api("/api/project/init", { iso_path: iso.value, workspace_dir: travail.value });
+  journal(`Projet prêt : ${r.cpk_dir}`, "ok");
+  if (!isoBase.value) { isoBase.value = iso.value; isoBase.dispatchEvent(new Event("change")); }
+});
+
+document.getElementById("extraire-tout").onclick = (ev) => action(ev.target, async () => {
+  journal("Extraction de toutes les images…");
+  const r = await api("/api/image/extract_all_global", { folder_path: dossierCpk(), format: "png" });
+  journal(r.msg, "ok");
+});
+
+document.getElementById("injecter-tout").onclick = (ev) => action(ev.target, async () => {
+  journal("Comparaison des PNG et réinjection…");
+  const r = await api("/api/image/inject_all_global", { folder_path: dossierCpk() });
+  journal(r.msg, r.errors.length ? "warn" : "ok");
+  r.injected.forEach((n) => journal(`  réinjectée : ${n}`));
+  r.errors.forEach((n) => journal(`  ${n}`, "error"));
+  if (r.skipped.length) journal(`  ${r.skipped.length} PNG ignoré(s) (nom non reconnu)`, "warn");
+});
+
+// ── Explorateur ─────────────────────────────────────────────────────────────
+let fichierActif = null;
+
+document.getElementById("scanner").onclick = (ev) => action(ev.target, async () => {
+  const r = await api("/api/image/scan_folder", { folder_path: dossierCpk() });
+  const liste = document.getElementById("fichiers");
+  liste.innerHTML = "";
+  for (const f of r.files) {
+    const b = document.createElement("button");
+    b.textContent = f.rel_path;
+    b.onclick = () => ouvrirFichier(f, b);
+    liste.appendChild(b);
+  }
+  document.getElementById("etat-scan").textContent = `${r.files.length} fichier(s)`;
+});
+
+function paramsGim(g) {
+  const p = new URLSearchParams({ bin_path: fichierActif.full_path, offset: g.offset, size: g.size });
+  GIM_CLES.forEach((k) => g[k] !== undefined && p.set(k, g[k]));
+  return p;
+}
+
+async function ouvrirFichier(f, bouton) {
+  document.querySelectorAll("#fichiers button").forEach((b) => b.classList.toggle("actif", b === bouton));
+  fichierActif = f;
+  const zone = document.getElementById("images");
+  zone.textContent = "Chargement…";
+  try {
+    const r = await api("/api/image/info", { bin_path: f.full_path });
+    zone.innerHTML = "";
+    zone.classList.remove("muet");
+    for (const g of r.gims) zone.appendChild(vignette(g));
+  } catch (e) {
+    zone.textContent = e.message;
+  }
+}
+
+function vignette(g) {
+  const div = document.createElement("div");
+  div.className = "vignette";
+  const url = `/api/image/preview?${paramsGim(g)}`;
+  div.innerHTML = `<div class="apercu"><img loading="lazy" src="${url}"></div>
+    <div class="infos">#${g.index} · ${g.info}</div>
+    <div class="actions"><a download="${fichierActif.name}_image_${String(g.index).padStart(3, "0")}_${g.offset.toString(16)}.png" href="${url}"><button>PNG</button></a>
+    <label><button type="button">Remplacer</button><input type="file" accept=".png,.gim" hidden></label></div>`;
+  const entree = div.querySelector("input");
+  div.querySelector("label button").onclick = () => entree.click();
+  entree.onchange = async () => {
+    const fd = new FormData();
+    fd.set("bin_path", fichierActif.full_path);
+    fd.set("target_offset", g.offset);
+    fd.set("target_size", g.size);
+    fd.set("index", g.index);
+    GIM_CLES.forEach((k) => g[k] !== undefined && fd.set(k, g[k]));
+    fd.set("is_atlus", !!g.is_atlus);
+    fd.set("file", entree.files[0]);
+    const rep = await fetch("/api/queue/add", { method: "POST", body: fd });
+    journal(rep.ok ? `Ajoutée à la file : ${fichierActif.name} #${g.index}` : `Échec de l'ajout (${rep.status})`, rep.ok ? "ok" : "error");
+    chargerFile();
+  };
+  return div;
+}
+
+// ── File d'attente ──────────────────────────────────────────────────────────
+async function chargerFile() {
+  const { queue } = await api("/api/queue/list");
+  document.getElementById("file").innerHTML = queue.length
+    ? queue.map((q) => `<tr><td>${q.bin_name}</td><td>#${q.index}</td><td>${q.filename}</td></tr>`).join("")
+    : `<tr><td colspan="3" class="muet">File vide.</td></tr>`;
+}
+
+document.getElementById("appliquer").onclick = (ev) => action(ev.target, async () => {
+  const r = await api("/api/build/apply", {});
+  journal(`${r.success_count} image(s) appliquée(s)`, r.errors.length ? "warn" : "ok");
+  r.errors.forEach((e) => journal(e, "error"));
+  chargerFile();
+});
+document.getElementById("vider").onclick = (ev) => action(ev.target, async () => { await api("/api/queue/clear", {}); chargerFile(); });
+
+document.getElementById("construire").onclick = (ev) => action(ev.target, async () => {
+  journal("Construction de l'ISO… (quelques minutes)");
+  const r = await api("/api/build/iso", { base_folder: dossierCpk(), iso_orig: isoBase.value || iso.value });
+  journal(`ISO construite : ${r.out_iso}`, "ok");
+});
+
+chargerFile();
+</script>
+</body>
+</html>
