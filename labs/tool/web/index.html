@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>P2IS · Atelier texte</title>
+  <link rel="stylesheet" href="/commun/commun.css">
+</head>
+<body>
+<header>
+  <h1>Atelier texte</h1>
+  <span class="sous-titre">Extraire, traduire et réinjecter les textes · Persona 2 IS PSP · EUR ULES01557</span>
+</header>
+<main>
+  <section class="carte">
+    <h2>Réglages</h2>
+    <div class="ligne"><label>ISO d'origine (européenne)</label><input type="text" id="iso"><button data-parcourir="iso" data-ext=".iso">Parcourir</button></div>
+    <div class="ligne"><label>Dossier de travail</label><input type="text" id="travail"><button data-parcourir="travail">Parcourir</button><button id="ouvrir">Ouvrir</button></div>
+  </section>
+
+  <section class="carte">
+    <h2>1. Extraire le jeu</h2>
+    <p class="aide">Sort de l'ISO les fichiers qui contiennent du texte. À faire une fois par dossier de travail.</p>
+    <div class="etapes" id="etapes-extraction"></div>
+  </section>
+
+  <section class="carte">
+    <h2>2. Récupérer les textes</h2>
+    <p class="aide"><b>Continuer la traduction du projet</b> : importe le dossier <code>traduction/</code> du dépôt.
+      <b>Repartir de zéro</b> : décode les textes anglais du jeu (écrase les JSON du dossier de travail).
+      Les JSON se trouvent ensuite dans <code>traduction/</code> du dossier de travail : traduis le champ <code>texte_fr</code>.</p>
+    <div class="etapes" id="etapes-textes"></div>
+  </section>
+
+  <section class="carte">
+    <h2>3. Construire l'ISO traduite</h2>
+    <p class="aide">Encode les JSON traduits et produit <code>P2IS_FR.iso</code> dans le dossier de travail.
+      Pour les images, passe ensuite cette ISO dans l'atelier images (port 8002).</p>
+    <div class="etapes" id="etapes-construction"></div>
+    <div class="ligne" style="margin-top:10px">
+      <button class="principal" id="tout">Tout enchaîner (extraire → importer → encoder → ISO)</button>
+    </div>
+  </section>
+
+  <section class="carte">
+    <h2>4. Partager ses traductions</h2>
+    <p class="aide">Recopie dans <code>traduction/</code> du dépôt les fichiers que tu as modifiés (l'EBOOT est redécoupé en
+      <code>EBOOT_decoupe/</code>), prêts à être commités dans une pull request.</p>
+    <div class="etapes" id="etapes-partage"></div>
+  </section>
+
+  <section class="carte">
+    <h2>Journal</h2>
+    <div class="barre"><div id="progression"></div></div>
+    <div id="journal"></div>
+  </section>
+</main>
+
+<script type="module">
+import { api, journal, champMemorise, parcourir, action } from "/commun/commun.js";
+
+const iso = champMemorise("iso", "txt.iso");
+const travail = champMemorise("travail", "txt.travail");
+if (!travail.value) api("/api/default-paths").then((r) => { travail.value = r.work_dir; travail.dispatchEvent(new Event("change")); });
+
+document.querySelectorAll("[data-parcourir]").forEach((b) =>
+  b.addEventListener("click", () => parcourir(document.getElementById(b.dataset.parcourir), b.dataset.ext ? "file" : "dir", b.dataset.ext || "")));
+document.getElementById("ouvrir").onclick = () => api("/api/open-folder", { work_dir: travail.value }).catch((e) => journal(e.message, "error"));
+
+const corpsIso = () => ({ iso_path: iso.value, work_dir: travail.value });
+const corpsTravail = () => ({ work_dir: travail.value });
+
+const ETAPES = {
+  "etapes-extraction": [
+    ["extract", "A. CPK et EBOOT", "Extrait P2PT_ALL.cpk et l'EBOOT (déchiffré) de l'ISO.", "/api/extract-cpk", corpsIso],
+    ["files", "B. Fichiers du CPK", "Extrait les fichiers du CPK dans cpk_files/.", "/api/extract-cpk-files", corpsTravail],
+    ["event", "C. event.bin", "Extrait l'archive des dialogues.", "/api/extract-event", corpsTravail],
+    ["split", "D. Scripts", "Sépare event.bin en scripts.", "/api/split-scripts", corpsTravail],
+  ],
+  "etapes-textes": [
+    ["import", "Importer la traduction du dépôt", "Copie traduction/ du dépôt dans le dossier de travail.", "/api/import-traduction", corpsTravail],
+    ["deboot", "Décoder l'EBOOT", "Menus, objets, démons… (texte anglais).", "/api/decode-eboot", corpsTravail],
+    ["dscripts", "Décoder les dialogues", "Scripts d'event.bin (texte anglais).", "/api/decode-scripts", corpsTravail],
+    ["dsec", "Décoder les fichiers annexes", "Cartes, magasins, combats…", "/api/scan-secondary", corpsTravail],
+  ],
+  "etapes-construction": [
+    ["validate", "Vérifier", "Contrôle les balises des dialogues.", "/api/validate", corpsTravail],
+    ["encode", "Encoder", "Réencode tous les JSON traduits et l'EBOOT.", "/api/encode", corpsTravail],
+    ["rebuild", "Construire l'ISO", "Écrit P2IS_FR.iso dans le dossier de travail.", "/api/rebuild", corpsIso],
+  ],
+  "etapes-partage": [
+    ["export", "Exporter vers le dépôt", "Met à jour traduction/ du dépôt avec tes modifications.", "/api/export-traduction", corpsTravail],
+  ],
+};
+
+const lanceurs = {};
+for (const [zone, etapes] of Object.entries(ETAPES)) {
+  for (const [cle, titre, desc, route, corps] of etapes) {
+    const div = document.createElement("div");
+    div.className = "etape";
+    div.innerHTML = `<span class="num">${titre}</span><span class="desc">${desc}</span><button>Lancer</button>`;
+    document.getElementById(zone).appendChild(div);
+    const lancer = async () => {
+      div.classList.remove("ok", "erreur");
+      journal(`${titre}…`);
+      try {
+        const r = await suivre(api(route, corps()));
+        journal(r.msg || r.out_iso || `${titre} : terminé`, "ok");
+        div.classList.add("ok");
+        return true;
+      } catch (e) {
+        journal(`${titre} : ${e.message}`, "error");
+        div.classList.add("erreur");
+        return false;
+      }
+    };
+    lanceurs[cle] = lancer;
+    div.querySelector("button").onclick = (ev) => action(ev.target, lancer);
+  }
+}
+
+// Le serveur garde les messages des tâches longues : on les relève pendant l'appel.
+async function suivre(promesse) {
+  let fini = false;
+  const relever = async () => {
+    try {
+      const p = await api("/api/progress");
+      document.getElementById("progression").style.width = `${p.current}%`;
+      p.logs.forEach((l) => journal(l.msg, l.type));
+    } catch { /* serveur occupé */ }
+  };
+  const minuterie = setInterval(() => !fini && relever(), 1000);
+  try {
+    return await promesse;
+  } finally {
+    fini = true;
+    clearInterval(minuterie);
+    await relever();
+  }
+}
+
+document.getElementById("tout").onclick = (ev) => action(ev.target, async () => {
+  for (const cle of ["extract", "files", "event", "split", "import", "encode", "rebuild"]) {
+    if (!(await lanceurs[cle]())) return journal("Chaîne interrompue.", "error");
+  }
+  journal(`ISO traduite prête : ${travail.value}\\P2IS_FR.iso`, "ok");
+});
+</script>
+</body>
+</html>

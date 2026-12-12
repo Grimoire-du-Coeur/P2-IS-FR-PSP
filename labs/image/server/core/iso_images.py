@@ -42,11 +42,19 @@ def extract_cpk_from_iso(iso_path: str, out_cpk_path: str):
                 out_f.write(chunk)
                 bytes_left -= len(chunk)
 
-def rebuild_iso_images(iso_orig_path: str, out_iso_path: str, cpk_dir: str):
+def rebuild_iso_images(iso_orig_path: str, out_iso_path: str, cpk_dir: str, reference_cpk_path: str = None):
     """
     Construit un nouveau CPK valide avec cpk_tool.py, l'ajoute a la fin de l'ISO, 
     et met a jour la table des matieres ISO9660 (Directory Record) pour pointer vers le nouveau CPK.
+
+    `iso_orig_path` peut etre une ISO deja traduite (sortie de l'atelier texte) :
+    seuls les fichiers de `cpk_dir` qui different de `reference_cpk_path` (le CPK
+    d'ou ils ont ete extraits, `_original.cpk` du projet par defaut) sont reinjectes,
+    les textes deja traduits de l'ISO ne sont donc pas ecrases.
     """
+    if reference_cpk_path is None:
+        candidate = os.path.join(os.path.dirname(os.path.abspath(cpk_dir)), "_original.cpk")
+        reference_cpk_path = candidate if os.path.exists(candidate) else None
     if not os.path.exists(iso_orig_path):
         raise FileNotFoundError("ISO original introuvable.")
         
@@ -96,7 +104,7 @@ def rebuild_iso_images(iso_orig_path: str, out_iso_path: str, cpk_dir: str):
     # 3. Construire le nouveau CPK en injectant les images
     logger.info("Reconstruction du nouveau CPK avec vos fichiers modifies...")
     # On passe le dossier de travail (in_dir), le chemin de sortie, et le CPK d'origine
-    build_cpk(cpk_dir, temp_new_cpk, temp_orig_cpk)
+    build_cpk(cpk_dir, temp_new_cpk, temp_orig_cpk, reference_cpk_path)
     
     new_cpk_size = os.path.getsize(temp_new_cpk)
     logger.info(f"Nouveau CPK construit : {new_cpk_size} octets.")

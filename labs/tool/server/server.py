@@ -11,12 +11,7 @@ from tkinter import filedialog
 
 app = FastAPI(title="P2IS Tool Backend")
 
-from fastapi.staticfiles import StaticFiles
-from fastapi.responses import FileResponse
-
-DIST_DIR = Path(__file__).parent / "dist"
-if DIST_DIR.exists():
-    app.mount("/assets", StaticFiles(directory=str(DIST_DIR / "assets")), name="assets")
+from labs.commun.serveur import lancer, servir_interface
 
 
 
@@ -408,31 +403,102 @@ def api_rebuild(req: IsoRequest):
 
 
 
-@app.get("/{full_path:path}")
-async def serve_spa(full_path: str):
-    from pathlib import Path
-    DIST_DIR = Path(__file__).parent / "dist"
-    path = DIST_DIR / full_path
-    if full_path.startswith("api/"):
-        from fastapi import HTTPException
-        raise HTTPException(status_code=404, detail="API route not found")
-    if path.is_file():
-        return FileResponse(path)
-    return FileResponse(DIST_DIR / "index.html")
 
+# ── Traduction du dépôt <-> dossier de travail ──────────────────────────────
+REPO_TRADUCTION = Path(__file__).resolve().parents[3] / "traduction"
+EBOOT_PAR_FICHIER = 1000  # entrées par fichier de traduction/EBOOT_decoupe/
+
+
+def _lire_json(chemin: Path):
+    import json
+    with open(chemin, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def _ecrire_si_change(cible: Path, donnees, texte_neuf: str) -> bool:
+    """Écrit `texte_neuf` dans `cible` seulement si son contenu JSON diffère,
+    en gardant les fins de ligne du fichier existant (le dépôt mélange LF et CRLF)."""
+    import json
+    crlf = False
+    if cible.exists():
+        brut = cible.read_bytes()
+        try:
+            if json.loads(brut.decode("utf-8")) == donnees:
+                return False
+        except ValueError:
+            pass
+        crlf = b"\r\n" in brut
+    cible.parent.mkdir(parents=True, exist_ok=True)
+    texte = texte_neuf.replace("\r\n", "\n")
+    if crlf:
+        texte = texte.replace("\n", "\r\n")
+    with open(cible, "w", encoding="utf-8", newline="") as f:
+        f.write(texte)
+    return True
+
+
+@app.post("/api/import-traduction")
+def api_import_traduction(req: GenericRequest):
+    """Copie la traduction du dépôt (traduction/) dans le dossier de travail.
+    EBOOT_decoupe/ est réassemblé en EBOOT_Translation.json, le format de l'outil."""
+    import json
+    import shutil
+    if not REPO_TRADUCTION.is_dir():
+        raise HTTPException(status_code=400, detail=f"Dossier introuvable : {REPO_TRADUCTION}")
+    dest = Path(req.work_dir) / "traduction"
+    dest.mkdir(parents=True, exist_ok=True)
+    log = get_logger(req.work_dir)
+    n = 0
+    for src in REPO_TRADUCTION.rglob("*.json"):
+        rel = src.relative_to(REPO_TRADUCTION)
+        if rel.parts[0] == "EBOOT_decoupe":
+            continue
+        (dest / rel).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(src, dest / rel)
+        n += 1
+    parts = sorted((REPO_TRADUCTION / "EBOOT_decoupe").glob("EBOOT_Part*.json"),
+                   key=lambda p: int(p.stem.split("Part")[1]))
+    eboot = [e for p in parts for e in _lire_json(p)]
+    with open(dest / "EBOOT_Translation.json", "w", encoding="utf-8") as f:
+        json.dump(eboot, f, ensure_ascii=False, indent=4)
+    log(f"Traduction du dépôt importée : {n} fichiers + EBOOT ({len(eboot)} entrées)", "success")
+    return {"status": "ok", "msg": f"{n} fichiers + EBOOT ({len(eboot)} entrées) importés depuis {REPO_TRADUCTION}"}
+
+
+@app.post("/api/export-traduction")
+def api_export_traduction(req: GenericRequest):
+    """Recopie dans traduction/ du dépôt les fichiers modifiés dans le dossier de
+    travail, prêts à être commités. EBOOT_Translation.json est redécoupé."""
+    import json
+    src = Path(req.work_dir) / "traduction"
+    if not src.is_dir():
+        raise HTTPException(status_code=400, detail="Pas de dossier traduction/ dans le dossier de travail.")
+    log = get_logger(req.work_dir)
+    changes = []
+    for f in src.rglob("*.json"):
+        rel = f.relative_to(src)
+        if rel.name == "EBOOT_Translation.json":
+            continue
+        cible = REPO_TRADUCTION / rel
+        if not cible.exists():
+            continue  # fichier propre au dossier de travail (pas encore dans le dépôt)
+        if _ecrire_si_change(cible, _lire_json(f), f.read_text(encoding="utf-8")):
+            changes.append(rel.as_posix())
+    eb = src / "EBOOT_Translation.json"
+    if eb.exists():
+        eboot = _lire_json(eb)
+        for k in range(0, len(eboot), EBOOT_PAR_FICHIER):
+            bloc = eboot[k:k + EBOOT_PAR_FICHIER]
+            cible = REPO_TRADUCTION / "EBOOT_decoupe" / f"EBOOT_Part{k // EBOOT_PAR_FICHIER + 1}.json"
+            if _ecrire_si_change(cible, bloc, json.dumps(bloc, ensure_ascii=False, indent=4)):
+                changes.append(f"EBOOT_decoupe/{cible.name}")
+    for c in changes:
+        log(f"  modifié : traduction/{c}", "info")
+    log(f"Export vers le dépôt : {len(changes)} fichier(s) modifié(s)", "success")
+    return {"status": "ok", "msg": f"{len(changes)} fichier(s) mis à jour dans {REPO_TRADUCTION}", "changes": changes}
+
+
+servir_interface(app, Path(__file__).resolve().parents[1] / "web")
 
 if __name__ == "__main__":
-    import uvicorn
-
-    
-    import webbrowser
-    import threading
-    import time
-    def open_browser():
-        time.sleep(1.5)
-        webbrowser.open("http://127.0.0.1:8000")
-    threading.Thread(target=open_browser, daemon=True).start()
-    uvicorn.run("server:app", host="127.0.0.1", port=8000, reload=False)
-
-
-
+    lancer(app, 8000)

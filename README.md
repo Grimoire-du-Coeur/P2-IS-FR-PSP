@@ -197,31 +197,35 @@ pip install -e .                   # le noyau p2is seul
 ```
 
 <details>
-<summary><b>labs/tool</b> : l'atelier de traduction &nbsp;·&nbsp; <code>FastAPI · React</code></summary>
+<summary><b>labs/tool</b> : l'atelier de traduction &nbsp;·&nbsp; <code>FastAPI</code> &nbsp;·&nbsp; port 8000</summary>
 
 <br>
 
 Application web locale pour extraire, traduire et réinjecter les scripts à
 plusieurs : extraction depuis l'ISO, décodage du bytecode Atlus,
 reconstruction des tables de pointeurs absolus, réinjection dans le CPK.
+« Importer la traduction du dépôt » reprend le travail en cours de
+`traduction/` ; « Exporter vers le dépôt » y recopie tes modifications,
+prêtes pour une pull request.
 
 ```bash
-python -m labs.tool.server.server
+python -m labs.tool.server.server     # ou labs/tool/start.bat
 ```
 
 </details>
 
 <details>
-<summary><b>labs/image</b> : l'atelier d'images &nbsp;·&nbsp; <code>FastAPI · React</code></summary>
+<summary><b>labs/image</b> : l'atelier d'images &nbsp;·&nbsp; <code>FastAPI</code> &nbsp;·&nbsp; port 8002</summary>
 
 <br>
 
 Images au format GIM compressé CRILAYLA (écrans de chargement, interface).
 Embarque un compresseur CRILAYLA en Python pur, pour réinjecter une image
-sans dépasser la place prévue dans l'ISO.
+sans dépasser la place prévue dans l'ISO. « Tout extraire » écrit chaque
+image en PNG ; « Tout réinjecter » ne réencode que les PNG retouchés.
 
 ```bash
-python -m labs.image.server.server_image
+python -m labs.image.server.server_image     # ou labs/image/start.bat
 ```
 
 </details>
@@ -238,6 +242,43 @@ L'interface est dans `labs/audio/web/` (`npm install`, puis `npm run build`).
 ```bash
 python -m labs.audio.server.server_audio
 ```
+
+</details>
+
+<details>
+<summary><b>labs/video</b> : l'atelier vidéo &nbsp;·&nbsp; <code>FastAPI · FFmpeg</code> &nbsp;·&nbsp; port 8003</summary>
+
+<br>
+
+Sous-titrage des cinématiques (`.pmf`) : lecteur avec aperçu des
+sous-titres en direct, calage des répliques sur le temps de la vidéo,
+incrustation (seules les images concernées sont réencodées, le fichier garde
+sa taille) et remise dans l'ISO. Les sous-titres sont dans
+`traduction/cinematiques/`. Nécessite FFmpeg (avec libx264 et libass).
+
+```bash
+python -m labs.video.server.server_video     # ou labs/video/start.bat
+```
+
+</details>
+
+<details>
+<summary><b>Refaire l'ISO complète</b> : l'ordre des ateliers</summary>
+
+<br>
+
+Les ateliers texte, images et vidéo n'ont besoin que de Python : leur
+interface est un simple `web/index.html`, sans étape de build.
+
+1. **Atelier texte** : « Tout enchaîner » sur l'ISO européenne d'origine
+   donne `P2IS_FR.iso`, avec les textes du dépôt.
+2. **Atelier images** : projet initialisé sur l'ISO d'origine, images
+   retouchées, puis « Construire l'ISO » avec `P2IS_FR.iso` comme base : les
+   textes traduits sont conservés. Résultat : `P2IS_MOD.iso`.
+3. **Atelier vidéo** : cinématiques sous-titrées, puis « Construire l'ISO »
+   avec `P2IS_MOD.iso` comme base. Résultat : `P2IS_VIDEO.iso`, l'ISO finale.
+
+Le `.xdelta` d'une version se fait ensuite entre l'ISO d'origine et l'ISO finale.
 
 </details>
 

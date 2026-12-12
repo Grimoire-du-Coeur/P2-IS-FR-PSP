@@ -1,0 +1,119 @@
+/* Style partagé des ateliers (texte, images, vidéo). Aucune étape de build :
+   chaque atelier sert son web/index.html tel quel, avec ce fichier sous /commun. */
+:root {
+  --fond: #12121c;
+  --panneau: #1b1b2a;
+  --carte: #23233a;
+  --bord: #34345a;
+  --texte: #e6e6f0;
+  --doux: #9a9ab8;
+  --accent: #d2324b;
+  --accent-clair: #ff5a73;
+  --ok: #3ccf7a;
+  --alerte: #f0a030;
+  --erreur: #ff5a5a;
+  --rayon: 8px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 14px/1.5 "Segoe UI", system-ui, sans-serif;
+  background: var(--fond);
+  color: var(--texte);
+}
+
+header {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  padding: 14px 24px;
+  background: linear-gradient(90deg, #3a0f1a, var(--panneau));
+  border-bottom: 1px solid var(--bord);
+}
+header h1 { margin: 0; font-size: 20px; }
+header .sous-titre { color: var(--doux); }
+
+main { padding: 20px 24px; max-width: 1400px; margin: 0 auto; }
+
+section.carte {
+  background: var(--panneau);
+  border: 1px solid var(--bord);
+  border-radius: var(--rayon);
+  padding: 16px 18px;
+  margin-bottom: 16px;
+}
+section.carte h2 { margin: 0 0 4px; font-size: 16px; }
+section.carte p.aide { margin: 0 0 12px; color: var(--doux); }
+
+.ligne { display: flex; gap: 8px; align-items: center; margin-bottom: 8px; flex-wrap: wrap; }
+.ligne label { min-width: 170px; color: var(--doux); }
+.ligne input[type=text] { flex: 1; min-width: 260px; }
+
+input[type=text], input[type=number], textarea, select {
+  background: var(--carte);
+  color: var(--texte);
+  border: 1px solid var(--bord);
+  border-radius: 6px;
+  padding: 6px 8px;
+  font: inherit;
+}
+textarea { resize: vertical; }
+
+button {
+  background: var(--carte);
+  color: var(--texte);
+  border: 1px solid var(--bord);
+  border-radius: 6px;
+  padding: 6px 12px;
+  font: inherit;
+  cursor: pointer;
+}
+button:hover:not(:disabled) { border-color: var(--accent-clair); }
+button:disabled { opacity: .5; cursor: wait; }
+button.principal { background: var(--accent); border-color: var(--accent); color: #fff; }
+button.principal:hover:not(:disabled) { background: var(--accent-clair); }
+
+.etapes { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 10px; }
+.etape {
+  background: var(--carte);
+  border: 1px solid var(--bord);
+  border-radius: var(--rayon);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.etape .num { color: var(--accent-clair); font-weight: 600; }
+.etape .desc { color: var(--doux); font-size: 13px; flex: 1; }
+.etape.ok { border-color: var(--ok); }
+.etape.erreur { border-color: var(--erreur); }
+
+#journal {
+  background: #0b0b12;
+  border: 1px solid var(--bord);
+  border-radius: var(--rayon);
+  padding: 8px 10px;
+  height: 220px;
+  overflow: auto;
+  font: 12px/1.45 Consolas, monospace;
+  white-space: pre-wrap;
+}
+#journal .info { color: var(--doux); }
+#journal .ok, #journal .success { color: var(--ok); }
+#journal .warn { color: var(--alerte); }
+#journal .error { color: var(--erreur); }
+
+.barre { height: 6px; background: var(--carte); border-radius: 3px; overflow: hidden; margin: 6px 0; }
+.barre > div { height: 100%; width: 0; background: var(--accent-clair); transition: width .3s; }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 5px 6px; border-bottom: 1px solid var(--bord); text-align: left; vertical-align: top; }
+th { color: var(--doux); font-weight: 500; }
+tr.actif { background: #2c1a26; }
+
+.muet { color: var(--doux); }
+.badge { display: inline-block; padding: 0 6px; border-radius: 4px; background: var(--carte); color: var(--doux); font-size: 12px; }
+.badge.ok { color: var(--ok); }
+.badge.alerte { color: var(--alerte); }

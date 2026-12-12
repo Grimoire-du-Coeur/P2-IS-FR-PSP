@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>P2IS · Atelier vidéo</title>
+  <link rel="stylesheet" href="/commun/commun.css">
+  <style>
+    .studio { display: grid; grid-template-columns: 230px 1fr; gap: 14px; }
+    #liste button { display: flex; justify-content: space-between; width: 100%; margin-bottom: 4px; }
+    #liste button.actif { border-color: var(--accent-clair); }
+    .ecran { position: relative; background: #000; border-radius: 8px; overflow: hidden; max-width: 720px; }
+    .ecran video { display: block; width: 100%; }
+    #incrustation {
+      position: absolute; left: 0; right: 0; bottom: 6%; text-align: center; pointer-events: none;
+      font: bold clamp(14px, 2.6vw, 22px) Arial, sans-serif; color: #fff; white-space: pre-line;
+      text-shadow: -1.5px -1.5px 0 #000, 1.5px -1.5px 0 #000, -1.5px 1.5px 0 #000, 1.5px 1.5px 0 #000;
+    }
+    #editeur input[type=number] { width: 78px; }
+    #editeur input.perso { width: 90px; }
+    #editeur textarea { width: 100%; min-height: 44px; }
+    #editeur td.en { color: var(--doux); font-size: 12px; max-width: 220px; }
+    #editeur .outils { white-space: nowrap; }
+    #editeur .outils button { padding: 2px 6px; font-size: 12px; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Atelier vidéo</h1>
+  <span class="sous-titre">Sous-titrer les cinématiques du jeu</span>
+</header>
+<main>
+  <section class="carte">
+    <h2>1. Cinématiques</h2>
+    <p class="aide">Copie les cinématiques (.pmf) de l'ISO d'origine dans le dossier de travail. Il faut
+      <a href="https://ffmpeg.org/download.html" style="color:var(--accent-clair)">FFmpeg</a> (avec libx264 et libass) dans le PATH.
+      <span id="ffmpeg" class="badge"></span></p>
+    <div class="ligne"><label>ISO d'origine</label><input type="text" id="iso"><button data-parcourir="iso" data-ext=".iso">Parcourir</button></div>
+    <div class="ligne"><label>Dossier de travail</label><input type="text" id="travail"><button data-parcourir="travail">Parcourir</button><button id="ouvrir">Ouvrir</button></div>
+    <div class="ligne"><label></label><button class="principal" id="extraire">Extraire les cinématiques</button></div>
+  </section>
+
+  <section class="carte">
+    <h2>2. Sous-titres</h2>
+    <p class="aide">Choisis un film, lis-le, et cale chaque réplique avec « ⏱ » (prend le temps actuel de la vidéo).
+      L'aperçu affiche les sous-titres en direct par-dessus l'image. L'aperçu est muet : le son des cinématiques est en ATRAC3+,
+      que FFmpeg ne lit pas ici. Les sous-titres sont enregistrés dans <code>traduction/cinematiques/</code> du dépôt.</p>
+    <div class="studio">
+      <div id="liste" class="muet">Extrais d'abord les cinématiques.</div>
+      <div>
+        <div class="ligne">
+          <strong id="titre-film">—</strong>
+          <span class="muet">Version :</span>
+          <select id="version"><option value="orig">originale</option><option value="fr">sous-titrée (FR)</option></select>
+          <span class="muet" id="temps">0.00 s</span>
+        </div>
+        <div class="ecran"><video id="lecteur" controls preload="metadata"></video><div id="incrustation"></div></div>
+        <div class="ligne" style="margin-top:10px"><label>Description</label><input type="text" id="description"></div>
+        <table id="editeur">
+          <thead><tr><th>Début</th><th>Fin</th><th>Perso</th><th>Anglais</th><th>Français</th><th></th></tr></thead>
+          <tbody></tbody>
+        </table>
+        <div class="ligne" style="margin-top:8px">
+          <button id="ajouter">+ Réplique au temps actuel</button>
+          <button class="principal" id="enregistrer">Enregistrer</button>
+          <button class="principal" id="soustitrer">Incruster dans la vidéo</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="carte">
+    <h2>3. Construire l'ISO</h2>
+    <p class="aide">Copie une ISO et y remet toutes les cinématiques sous-titrées (elles gardent leur taille exacte, rien d'autre ne bouge).
+      L'ISO de base peut être celle de l'atelier texte ou de l'atelier images. Résultat : <code>P2IS_VIDEO.iso</code> dans le dossier de travail.</p>
+    <div class="ligne"><label>ISO de base</label><input type="text" id="iso-base"><button data-parcourir="iso-base" data-ext=".iso">Parcourir</button></div>
+    <div class="ligne"><label></label><button class="principal" id="construire">Construire l'ISO</button></div>
+  </section>
+
+  <section class="carte">
+    <h2>Journal</h2>
+    <div id="journal"></div>
+  </section>
+</main>
+
+<script type="module">
+import { api, journal, champMemorise, parcourir, action } from "/commun/commun.js";
+
+const iso = champMemorise("iso", "vid.iso");
+const travail = champMemorise("travail", "vid.travail");
+const isoBase = champMemorise("iso-base", "vid.isoBase");
+const lecteur = document.getElementById("lecteur");
+const version = document.getElementById("version");
+const corps = document.querySelector("#editeur tbody");
+let film = null;
+let sousTitres = [];
+
+document.querySelectorAll("[data-parcourir]").forEach((b) =>
+  b.addEventListener("click", () => parcourir(document.getElementById(b.dataset.parcourir), b.dataset.ext ? "file" : "dir", b.dataset.ext || "")));
+document.getElementById("ouvrir").onclick = () => api("/api/open-folder", { path: travail.value }).catch((e) => journal(e.message, "error"));
+
+async function chargerListe() {
+  if (!travail.value) return;
+  const r = await api("/api/films", { work_dir: travail.value });
+  const badge = document.getElementById("ffmpeg");
+  badge.textContent = r.ffmpeg ? "FFmpeg trouvé" : "FFmpeg introuvable";
+  badge.className = `badge ${r.ffmpeg ? "ok" : "alerte"}`;
+  const liste = document.getElementById("liste");
+  if (!r.films.length) return;
+  liste.classList.remove("muet");
+  liste.innerHTML = "";
+  for (const f of r.films) {
+    const b = document.createElement("button");
+    b.innerHTML = `<span>${f.nom}</span><span class="badge ${f.fr ? "ok" : ""}">${f.sous_titres ? f.sous_titres + " ST" : "—"}${f.fr ? " · FR" : ""}</span>`;
+    b.classList.toggle("actif", f.nom === film);
+    b.onclick = () => ouvrirFilm(f.nom);
+    liste.appendChild(b);
+  }
+}
+
+document.getElementById("extraire").onclick = (ev) => action(ev.target, async () => {
+  journal("Extraction des cinématiques…");
+  const r = await api("/api/extraire", { iso_path: iso.value, work_dir: travail.value });
+  r.journal.forEach((l) => journal(l));
+  journal(r.msg, "ok");
+  if (!isoBase.value) { isoBase.value = iso.value; isoBase.dispatchEvent(new Event("change")); }
+  await chargerListe();
+});
+
+function chargerVideo() {
+  if (!film) return;
+  const t = lecteur.currentTime;
+  lecteur.src = `/api/apercu/${film}?work_dir=${encodeURIComponent(travail.value)}&version=${version.value}&t=${Date.now()}`;
+  lecteur.addEventListener("loadedmetadata", () => { lecteur.currentTime = t; }, { once: true });
+  lecteur.onerror = () => journal(version.value === "fr" ? "Pas encore de version sous-titrée pour ce film." : "Aperçu impossible (FFmpeg ?)", "warn");
+}
+version.onchange = chargerVideo;
+
+async function ouvrirFilm(nom) {
+  film = nom;
+  document.getElementById("titre-film").textContent = nom;
+  document.querySelectorAll("#liste button").forEach((b) => b.classList.toggle("actif", b.firstChild.textContent === nom));
+  const r = await api(`/api/sous-titres/${nom}`);
+  sousTitres = r.donnees.sous_titres.map((s) => ({ ...s }));
+  document.getElementById("description").value = r.donnees.description || "";
+  document.getElementById("description").dataset.fichier = r.donnees.fichier;
+  dessiner();
+  chargerVideo();
+}
+
+function dessiner() {
+  corps.innerHTML = "";
+  sousTitres.forEach((s, i) => {
+    const tr = document.createElement("tr");
+    tr.innerHTML = `
+      <td><input type="number" step="0.05" min="0" data-k="debut"> <button title="Temps actuel" data-t="debut">⏱</button></td>
+      <td><input type="number" step="0.05" min="0" data-k="fin"> <button title="Temps actuel" data-t="fin">⏱</button></td>
+      <td><input type="text" class="perso" data-k="perso"></td>
+      <td class="en"><textarea data-k="en" rows="2"></textarea></td>
+      <td><textarea data-k="fr" rows="2"></textarea></td>
+      <td class="outils"><button data-aller>▶</button> <button data-suppr>✕</button></td>`;
+    tr.querySelectorAll("[data-k]").forEach((champ) => {
+      champ.value = s[champ.dataset.k] ?? "";
+      champ.oninput = () => { s[champ.dataset.k] = champ.type === "number" ? parseFloat(champ.value) : champ.value; incruster(); };
+    });
+    tr.querySelectorAll("[data-t]").forEach((b) => b.onclick = () => {
+      s[b.dataset.t] = Math.round(lecteur.currentTime * 100) / 100;
+      tr.querySelector(`[data-k=${b.dataset.t}]`).value = s[b.dataset.t];
+    });
+    tr.querySelector("[data-aller]").onclick = () => { lecteur.currentTime = s.debut; lecteur.play(); };
+    tr.querySelector("[data-suppr]").onclick = () => { sousTitres.splice(i, 1); dessiner(); };
+    corps.appendChild(tr);
+  });
+  incruster();
+}
+
+function incruster() {
+  const t = lecteur.currentTime;
+  document.getElementById("temps").textContent = `${t.toFixed(2)} s`;
+  const actif = version.value === "orig" ? sousTitres.find((s) => s.debut <= t && t < s.fin) : null;
+  document.getElementById("incrustation").textContent = actif ? actif.fr : "";
+  [...corps.rows].forEach((tr, i) => tr.classList.toggle("actif", sousTitres[i] === actif));
+}
+lecteur.ontimeupdate = incruster;
+
+document.getElementById("ajouter").onclick = () => {
+  if (!film) return journal("Choisis d'abord un film.", "warn");
+  const debut = Math.round(lecteur.currentTime * 100) / 100;
+  sousTitres.push({ debut, fin: Math.round((debut + 2.5) * 100) / 100, perso: "", en: "", fr: "" });
+  sousTitres.sort((a, b) => a.debut - b.debut);
+  dessiner();
+};
+
+async function enregistrer() {
+  const desc = document.getElementById("description");
+  const r = await api(`/api/sous-titres/${film}`, { fichier: desc.dataset.fichier, description: desc.value, sous_titres: sousTitres }, "PUT");
+  journal(r.msg, "ok");
+}
+document.getElementById("enregistrer").onclick = (ev) => action(ev.target, async () => { await enregistrer(); await chargerListe(); });
+
+document.getElementById("soustitrer").onclick = (ev) => action(ev.target, async () => {
+  if (!film) return journal("Choisis d'abord un film.", "warn");
+  await enregistrer();
+  journal(`Incrustation des sous-titres dans ${film}… (quelques secondes à quelques minutes)`);
+  const r = await api("/api/soustitrer", { work_dir: travail.value, nom: film });
+  r.journal.forEach((l) => journal(l));
+  journal(r.msg, "ok");
+  version.value = "fr";
+  chargerVideo();
+  await chargerListe();
+});
+
+document.getElementById("construire").onclick = (ev) => action(ev.target, async () => {
+  journal("Construction de l'ISO…");
+  const r = await api("/api/construire", { work_dir: travail.value, iso_base: isoBase.value || iso.value });
+  r.journal.forEach((l) => journal(l));
+  journal(r.msg, "ok");
+});
+
+travail.addEventListener("change", chargerListe);
+chargerListe().catch((e) => journal(e.message, "error"));
+</script>
+</body>
+</html>

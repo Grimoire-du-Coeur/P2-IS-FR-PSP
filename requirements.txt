@@ -10,6 +10,7 @@ pycdlib
 # labs/ : les interfaces web et l'outil de bureau
 fastapi
 uvicorn
+python-multipart  # formulaires d'envoi de fichiers (atelier images)
 pydantic
 Pillow
 customtkinter

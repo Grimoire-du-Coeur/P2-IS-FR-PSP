@@ -7,7 +7,6 @@ Bugs corrigés :
   - build_cpk compressait TOUJOURS les fichiers même si les originaux ne l'étaient pas
   - Structure du fichier corrigée (imports au bon endroit)
 """
-import statistics
 import shutil
 import struct
 import os
@@ -456,10 +455,44 @@ def extract_cpk(cpk_path, out_dir):
     return True
 
 # ─── Reconstruction CPK ───────────────────────────────────────────────────────
-def build_cpk(in_dir, out_cpk_path, original_cpk_path):
+def read_cpk_entries(cpk_path):
+    """Contenu décompressé de chaque fichier d'un CPK : {nom: bytes} (lu à la demande)."""
+    with open(cpk_path, 'rb') as f:
+        f.seek(0x10)
+        header_utf = UTFReader(f.read(2048))
+        cols = {c['name']: i for i, c in enumerate(header_utf.columns)}
+        toc_offset = header_utf.rows[0][cols['TocOffset']]
+        toc_size = header_utf.rows[0][cols['TocSize']]
+        baseline = min(toc_offset, header_utf.rows[0][cols['ContentOffset']])
+        f.seek(toc_offset)
+        toc_utf = UTFReader(f.read(toc_size)[0x10:])
+    cols_toc = {c['name']: i for i, c in enumerate(toc_utf.columns)}
+    places = {}
+    for row in toc_utf.rows:
+        name = row[cols_toc['FileName']]
+        if name:
+            places[name] = (baseline + row[cols_toc['FileOffset']], row[cols_toc['FileSize']])
+
+    def read(name):
+        if name not in places:
+            return None
+        off, size = places[name]
+        with open(cpk_path, 'rb') as f:
+            f.seek(off)
+            data = f.read(size)
+        return decompress_crilayla(data) if data.startswith(b"CRILAYLA") else data
+
+    return read
+
+
+def build_cpk(in_dir, out_cpk_path, original_cpk_path, reference_cpk_path=None):
     """Reconstruit un CPK en mode 'patch in-place'.
-    Seuls les fichiers modifiés (détectés par mtime) sont réinjectés.
-    Leur offset est mis à jour dans le TOC.
+    Seuls les fichiers modifiés sont réinjectés : ceux dont le contenu diffère de
+    leur version dans `reference_cpk_path` (le CPK d'où `in_dir` a été extrait),
+    ou à défaut dans `original_cpk_path`. Leur offset est mis à jour dans le TOC.
+
+    Avec une référence, on peut patcher un CPK déjà modifié par ailleurs (textes
+    traduits) sans écraser ses fichiers avec les versions de `in_dir` restées intactes.
 
     BUG CORRIGÉ : les fichiers non compressés à l'origine ne sont PLUS compressés
     avec CRILAYLA (ce qui empêchait le PSP de les lire correctement).
@@ -522,17 +555,11 @@ def build_cpk(in_dir, out_cpk_path, original_cpk_path):
         f.seek(0, 2)
         current_offset = align(f.tell(), 2048)
 
-        # Détection des fichiers modifiés par mtime (médiane = temps d'extraction)
+        # Un fichier est réinjecté s'il diffère de sa version dans le CPK d'origine.
+        # (L'ancienne détection par date de modification ratait les fichiers
+        # copiés d'un autre dossier et réinjectait ceux qui avaient été « touchés ».)
         print("Analyse des fichiers pour patching IN-PLACE...")
-        mtimes = []
-        for root_dir, _, files in os.walk(in_dir):
-            for fname in files:
-                if fname.startswith('_') or fname.endswith('.iso') or fname.endswith('.cpk'):
-                    continue
-                mtimes.append(os.path.getmtime(os.path.join(root_dir, fname)))
-
-        median_time = statistics.median(mtimes) if mtimes else 0
-        print(f'Median extraction time: {median_time}')
+        read_reference = read_cpk_entries(reference_cpk_path) if reference_cpk_path else None
 
         for row_idx, row in enumerate(toc_utf.rows):
             dirname  = row[cols_toc['DirName']] if 'DirName' in cols_toc else ""
@@ -547,18 +574,25 @@ def build_cpk(in_dir, out_cpk_path, original_cpk_path):
             if not os.path.exists(file_path):
                 continue
 
-            file_mtime = os.path.getmtime(file_path)
-            # Ignorer les fichiers non modifiés (marge de 5 secondes)
-            if file_mtime <= median_time + 5:
-                continue
+            orig_size    = row[cols_toc['FileSize']]
+            orig_extract = row[cols_toc['ExtractSize']]
 
-            print(f'Modification detectee pour {filename} (mtime: {file_mtime} > median: {median_time})')
+            if read_reference:
+                orig_data = read_reference(filename)
+            else:
+                f.seek(baseline + row[cols_toc['FileOffset']])
+                orig_data = f.read(orig_size)
+                if orig_data.startswith(b"CRILAYLA"):
+                    orig_data = decompress_crilayla(orig_data)
+            if orig_data is not None and os.path.getsize(file_path) == len(orig_data):
+                with open(file_path, 'rb') as f_in:
+                    if f_in.read() == orig_data:
+                        continue
+
+            print(f'Modification detectee pour {filename}')
 
             with open(file_path, 'rb') as f_in:
                 raw_data = f_in.read()
-
-            orig_size    = row[cols_toc['FileSize']]
-            orig_extract = row[cols_toc['ExtractSize']]
 
             # ─── BUG CORRIGÉ : ne compresser que si le fichier original l'était ───
             # L'extract_cpk décompresse CRILAYLA → raw_data est toujours décompressé.
