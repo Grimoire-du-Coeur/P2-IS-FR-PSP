@@ -4590,5 +4590,21 @@
         "slot_size": 54,
         "texte_orig": "Select[SP]a[SP]song[SP]to[SP]listen[SP]to<0004>",
         "texte_fr": "Choisissez[SP]une[SP]musique<0004>"
+    },
+    {
+        "id": 6574,
+        "offset": 3912716,
+        "data_size": 4,
+        "slot_size": 8,
+        "texte_orig": "No",
+        "texte_fr": "Non"
+    },
+    {
+        "id": 6575,
+        "offset": 3912724,
+        "data_size": 6,
+        "slot_size": 6,
+        "texte_orig": "Yes",
+        "texte_fr": "Oui"
     }
 ]
