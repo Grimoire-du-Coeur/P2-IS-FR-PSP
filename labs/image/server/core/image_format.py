@@ -1,8 +1,11 @@
 import struct
 import gzip
+import logging
 import re
 from typing import List, Dict, Tuple
 from PIL import Image
+
+log = logging.getLogger(__name__)
 
 def decompress_atlus_lz77(data: bytes) -> bytes:
     if not data.startswith(b'MIG.00.1PSP\x82'):
@@ -210,6 +213,52 @@ def detect_archive(data: bytes) -> str:
                 if (len(offs) >= 2 and all(offs[i] < offs[i+1] for i in range(len(offs)-1)) and min(offs) > 0x100 and max(offs) < len(data) * 0.9):
                     return "ATLUS_ARCHIVE"
     return "UNKNOWN"
+
+def archive_entries(data: bytes, archive_type: str) -> List[Tuple[int, int]]:
+    """Bornes (début, fin) de chaque bloc d'une archive, lues dans sa table."""
+    entries = []
+    if archive_type == "EVENT_BIN":
+        i = 0
+        while i + 8 <= len(data):
+            s = struct.unpack_from("<I", data, i)[0]
+            e = struct.unpack_from("<I", data, i + 4)[0]
+            if s == 0 or s >= len(data) or e > len(data):
+                break
+            if 0 < s < e <= len(data) and (e - s) > 16:
+                entries.append((s, e))
+            else:
+                break
+            i += 8
+    elif archive_type == "ATLUS_ARCHIVE":
+        n = struct.unpack_from("<I", data, 0)[0]
+        offs = [struct.unpack_from("<I", data, 4 + i * 4)[0] for i in range(n)]
+        for idx in range(n):
+            e = offs[idx + 1] if idx + 1 < n else len(data)
+            entries.append((offs[idx], e))
+    return entries
+
+
+def _alignment(starts: List[int]) -> int:
+    """Plus grand alignement (2048 au plus) respecté par tous les débuts de bloc."""
+    for al in (2048, 1024, 512, 256, 128, 64, 32, 16, 8, 4):
+        if starts and all(x % al == 0 for x in starts):
+            return al
+    return 1
+
+
+def _pad(chunk: bytes, al: int) -> bytes:
+    return chunk + b"\x00" * ((-len(chunk)) % al)
+
+
+def _current_chunk(data: bytes, archive_type: str, chunk_index: int, chunk_offset: int, chunk_size: int) -> Tuple[int, int]:
+    """Position actuelle du bloc : elle change dès qu'une image du même fichier a
+    été réinjectée, donc on la relit dans la table plutôt que de se fier au scan."""
+    entries = archive_entries(data, archive_type)
+    if 0 <= chunk_index < len(entries):
+        s, e = entries[chunk_index]
+        return s, e - s
+    return chunk_offset, chunk_size
+
 
 def unswizzle_psp(raw: bytes, w: int, h: int, bpp_bits: int) -> bytes:
     row_bytes = (w * bpp_bits + 7) // 8
@@ -524,13 +573,13 @@ def _scan_chunk_for_gims(data: bytes, is_archive: bool, archive_type: str, chunk
     return gims
 
 def scan_bin_for_gims(bin_path: str, ignore_atlus: bool = False) -> List[Dict]:
-    print(f"[DEBUG] scan_bin_for_gims called for: {bin_path}")
+    log.debug(f"scan_bin_for_gims called for: {bin_path}")
     with open(bin_path, 'rb') as f:
         data = f.read()
-    print(f"[DEBUG] Read {len(data)} bytes")
+    log.debug(f"Read {len(data)} bytes")
     
     archive_type = detect_archive(data)
-    print(f"[DEBUG] detect_archive returned: {archive_type}")
+    log.debug(f"detect_archive returned: {archive_type}")
     
     gims = []
     
@@ -546,7 +595,7 @@ def scan_bin_for_gims(bin_path: str, ignore_atlus: bool = False) -> List[Dict]:
             else: break
             i += 8
             
-        print(f"[DEBUG] EVENT_BIN entries found: {len(entries)}")
+        log.debug(f"EVENT_BIN entries found: {len(entries)}")
         for idx, (s, e) in enumerate(entries):
             chunk = data[s:e]
             is_compressed = chunk[:2] == b'\x1f\x8b'
@@ -555,7 +604,7 @@ def scan_bin_for_gims(bin_path: str, ignore_atlus: bool = False) -> List[Dict]:
                 inner_data = gzip.decompress(chunk) if is_compressed else chunk
                 gims.extend(_scan_chunk_for_gims(inner_data, True, "EVENT_BIN", idx, s, e-s, is_compressed, len(gims), ignore_atlus))
             except Exception as ex:
-                print(f"[DEBUG] Exception in EVENT_BIN chunk: {ex}")
+                log.debug(f"Exception in EVENT_BIN chunk: {ex}")
                 pass
                 
     elif archive_type == "ATLUS_ARCHIVE":
@@ -565,7 +614,7 @@ def scan_bin_for_gims(bin_path: str, ignore_atlus: bool = False) -> List[Dict]:
             o = struct.unpack_from("<I", data, 4 + i*4)[0]
             offs.append(o)
             
-        print(f"[DEBUG] ATLUS_ARCHIVE entries found: {n}")
+        log.debug(f"ATLUS_ARCHIVE entries found: {n}")
         for idx in range(n):
             s = offs[idx]
             e = offs[idx+1] if idx+1 < n else len(data)
@@ -577,19 +626,20 @@ def scan_bin_for_gims(bin_path: str, ignore_atlus: bool = False) -> List[Dict]:
                 inner_data = gzip.decompress(chunk) if is_compressed else chunk
                 gims.extend(_scan_chunk_for_gims(inner_data, True, "ATLUS_ARCHIVE", idx, s, e-s, is_compressed, len(gims), ignore_atlus))
             except Exception as ex:
-                print(f"[DEBUG] Exception in ATLUS chunk: {ex}")
+                log.debug(f"Exception in ATLUS chunk: {ex}")
                 pass
     else:
         # Normal scan
-        print("[DEBUG] Running normal scan on entire file")
+        log.debug("Running normal scan on entire file")
         gims.extend(_scan_chunk_for_gims(data, False, "", -1, 0, len(data), False, 0, ignore_atlus))
         
-    print(f"[DEBUG] scan_bin_for_gims returning {len(gims)} items")
+    log.debug(f"scan_bin_for_gims returning {len(gims)} items")
     return gims
 
 def extract_gim_entry(bin_path: str, offset: int, size: int, is_archive: bool = False, archive_type: str = "", chunk_index: int = -1, chunk_offset: int = 0, chunk_size: int = 0, is_compressed: bool = False, inner_offset: int = 0, is_atlus: bool = False) -> bytes:
     with open(bin_path, 'rb') as f:
         if is_archive:
+            chunk_offset, chunk_size = _current_chunk(f.read(), archive_type, chunk_index, chunk_offset, chunk_size)
             f.seek(chunk_offset)
             chunk = f.read(chunk_size)
             if is_compressed:
@@ -613,7 +663,7 @@ def extract_gim_entry(bin_path: str, offset: int, size: int, is_archive: bool = 
                 if dec:
                     return create_fake_gim_from_atlus(dec)
             except Exception as e:
-                print(f"[DEBUG] Error decompressing Atlus: {e}")
+                log.debug(f"Error decompressing Atlus: {e}")
                 pass
         else:
             # Standard GIM
@@ -637,12 +687,13 @@ def rebuild_event_bin(data: bytes, chunk_index: int, new_chunk: bytes) -> bytes:
         raise ValueError(f"chunk_index {chunk_index} invalide pour EVENT_BIN (max {len(entries)-1})")
         
     header_size = entries[0][0] if entries else 0
+    al = _alignment([s for s, _ in entries])
     new_data = bytearray(data[:header_size])
     current_offset = header_size
     
     for idx, (s, e) in enumerate(entries):
         if idx == chunk_index:
-            chunk = new_chunk
+            chunk = _pad(new_chunk, al)
         else:
             chunk = data[s:e]
             
@@ -665,6 +716,7 @@ def rebuild_atlus_archive(data: bytes, chunk_index: int, new_chunk: bytes) -> by
         raise ValueError(f"chunk_index {chunk_index} invalide pour ATLUS_ARCHIVE (max {n-1})")
         
     first_off = offs[0]
+    al = _alignment(offs)
     new_data = bytearray(data[:first_off])
     current_offset = first_off
     
@@ -673,7 +725,7 @@ def rebuild_atlus_archive(data: bytes, chunk_index: int, new_chunk: bytes) -> by
         e = offs[idx+1] if idx+1 < n else len(data)
         
         if idx == chunk_index:
-            chunk = new_chunk
+            chunk = _pad(new_chunk, al) if idx + 1 < n else new_chunk
         else:
             chunk = data[s:e]
             
@@ -710,7 +762,8 @@ def inject_gim_into_bin(bin_path: str, target_offset: int, target_size: int, new
     # Archive Logic
     with open(bin_path, 'rb') as f:
         data = f.read()
-        
+
+    chunk_offset, chunk_size = _current_chunk(data, archive_type, chunk_index, chunk_offset, chunk_size)
     chunk = data[chunk_offset : chunk_offset + chunk_size]
     
     if is_compressed:
@@ -727,7 +780,7 @@ def inject_gim_into_bin(bin_path: str, target_offset: int, target_size: int, new
                 if inner_offset + i < len(inner_data):
                     inner_data[inner_offset + i] = 0
                     
-        new_chunk = gzip.compress(bytes(inner_data))
+        new_chunk = gzip.compress(bytes(inner_data), mtime=0)
     else:
         if is_atlus:
             # new_gim_data is a GIM. We extract its pixels and palette, 

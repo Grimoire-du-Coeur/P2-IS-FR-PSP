@@ -197,8 +197,9 @@ def encode_png_to_gim_in_place(png_path: str, original_gim: bytes) -> bytes:
         if pal:
             px = custom_rgba_quantize(img_rgba, original_gim, pal, 16, read_indices(original_gim, img_info))
         else:
-            img_p = img_rgba.quantize(colors=16)
-            px = list(img_p.getdata())
+            # Pas de palette dans le GIM (elle est fournie ailleurs par le jeu) :
+            # l'aperçu affiche l'index i en gris i*17, on refait donc le chemin inverse.
+            px = [min(15, (v + 8) // 17) for v in img_rgba.convert("L").tobytes()]
 
         # Encoder en 4bpp avec pitch padded à 16 bytes
         raw_row  = (w * 4 + 7) // 8          # bytes actifs par ligne
@@ -231,8 +232,8 @@ def encode_png_to_gim_in_place(png_path: str, original_gim: bytes) -> bytes:
         if pal:
             px = custom_rgba_quantize(img_rgba, original_gim, pal, 256, read_indices(original_gim, img_info))
         else:
-            img_p = img_rgba.quantize(colors=256)
-            px = list(img_p.getdata())
+            # Pas de palette dans le GIM : l'aperçu affiche l'index i en gris i.
+            px = list(img_rgba.convert("L").tobytes())
 
         if order == 1:
             # Swizzle: pas de pitch padding (swizzle_psp gère l'alignement)
