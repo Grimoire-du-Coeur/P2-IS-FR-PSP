@@ -997,7 +997,7 @@
         "data_size": 18,
         "slot_size": 18,
         "texte_orig": "Free[SP]Card",
-        "texte_fr": "Carte[SP]Lib"
+        "texte_fr": "Vierge"
     },
     {
         "id": 3125,
@@ -1997,7 +1997,7 @@
         "data_size": 116,
         "slot_size": 116,
         "texte_orig": "A[SP]blank[SP]tarot[SP]card<0004>[SP]Take[SP]it[SP]to<FF03>a[SP]certain[SP]location[SP]and<0004><0004><0004><0008><FF03>",
-        "texte_fr": "A[SP]blank[SP]tarot[SP]card<0004>[SP]Take[SP]it[SP]to<FF03>a[SP]certain[SP]location[SP]and<0004><0004><0004><0008><FF03>"
+        "texte_fr": "Carte tarot vierge<0004>[SP]Apportez-la<FF03>en un certain lieu et<0004><0004><0004><0008><FF03>"
     },
     {
         "id": 3250,
@@ -3397,7 +3397,7 @@
         "data_size": 144,
         "slot_size": 144,
         "texte_orig": "Three[SP]Personas[SP]charge[SP]in[SP]unison[SP]to[SP]deal<FF03>high[SP]Havoc[SP]damage[SP]to[SP]one[SP]enemy<0004><FF03>",
-        "texte_fr": "Trois[SP]Personae[SP]chargent[SP]de[SP]concert[SP]et[SP]infligent<FF03>de[SP]lourds[SP]dégâts[SP]de[SP]Ra<0004><FF03>"
+        "texte_fr": "Trois Personae chargent ensemble :<FF03>lourds dégâts Ravage à un ennemi.<FF03>"
     },
     {
         "id": 3425,
@@ -3405,7 +3405,7 @@
         "data_size": 168,
         "slot_size": 168,
         "texte_orig": "Rampage[SP]across[SP]the[SP]battlefield[SP]to[SP]deal[SP]high<FF03>Havoc[SP]damage[SP]to[SP]all[SP]enemies<0004>[SP]May[SP]shock<0004><FF03>",
-        "texte_fr": "Sillonne[SP]le[SP]champ[SP]de[SP]bataille[SP]infligeant[SP]de[SP]lourds<FF03>dégâts[SP]Ravage[SP]à[SP]tous[SP]les[SP]ennemi<0004><FF03>"
+        "texte_fr": "Déferle sur le terrain : lourds dégâts Ravage<FF03>à tous. Peut électrocuter.<FF03>"
     },
     {
         "id": 3426,
@@ -3413,7 +3413,7 @@
         "data_size": 110,
         "slot_size": 110,
         "texte_orig": "Sharp[SP]claws[SP]deal[SP]Havoc[SP]damage[SP]to[SP]one[SP]enemy<0004><FF03>May[SP]sleep<0004><FF03>",
-        "texte_fr": "Des[SP]griffes[SP]acérées[SP]infligent[SP]des[SP]dégâts[SP]Ravage<FF03>à[SP]un[SP]<0004><FF03>"
+        "texte_fr": "Griffes : dégâts Ravage à un ennemi.<FF03>Peut endormir.<FF03>"
     },
     {
         "id": 3427,
@@ -3421,7 +3421,7 @@
         "data_size": 112,
         "slot_size": 112,
         "texte_orig": "Sharp[SP]claws[SP]deal[SP]Havoc[SP]damage[SP]to[SP]one[SP]enemy<0004><FF03>May[SP]poison<0004><FF03>",
-        "texte_fr": "Des[SP]griffes[SP]acérées[SP]infligent[SP]des[SP]dégâts[SP]Ravage<FF03>à[SP]un[SP]e<0004><FF03>"
+        "texte_fr": "Griffes : dégâts Ravage à un ennemi.<FF03>Peut empoisonner.<FF03>"
     },
     {
         "id": 3428,
@@ -3429,7 +3429,7 @@
         "data_size": 110,
         "slot_size": 110,
         "texte_orig": "Sharp[SP]teeth[SP]deal[SP]Havoc[SP]damage[SP]to[SP]one[SP]enemy<0004><FF03>May[SP]sleep<0004><FF03>",
-        "texte_fr": "Des[SP]crocs[SP]acérés[SP]infligent[SP]des[SP]dégâts[SP]Ravage<FF03>à[SP]un[SP]enn<0004><FF03>"
+        "texte_fr": "Crocs : dégâts Ravage à un ennemi.<FF03>Peut endormir.<FF03>"
     },
     {
         "id": 3429,
@@ -3437,7 +3437,7 @@
         "data_size": 112,
         "slot_size": 112,
         "texte_orig": "Sharp[SP]teeth[SP]deal[SP]Havoc[SP]damage[SP]to[SP]one[SP]enemy<0004><FF03>May[SP]poison<0004><FF03>",
-        "texte_fr": "Des[SP]crocs[SP]acérés[SP]infligent[SP]des[SP]dégâts[SP]Ravage<FF03>à[SP]un[SP]enne<0004><FF03>"
+        "texte_fr": "Crocs : dégâts Ravage à un ennemi.<FF03>Peut empoisonner.<FF03>"
     },
     {
         "id": 3430,
@@ -3445,7 +3445,7 @@
         "data_size": 124,
         "slot_size": 124,
         "texte_orig": "Launch[SP]needles[SP]to[SP]deal[SP]Thrown[SP]damage<FF03>to[SP]one[SP]enemy<0004>[SP]May[SP]sleep<0004><FF03>",
-        "texte_fr": "Projette[SP]des[SP]aiguilles[SP]infligeant[SP]dégâts[SP]Tir<FF03>à[SP]un[SP]ennemi<0004>[SP]Pe<0004><FF03>"
+        "texte_fr": "Aiguilles : dégâts Tir à un ennemi.<FF03>Peut endormir.<FF03>"
     },
     {
         "id": 3431,
@@ -3453,7 +3453,7 @@
         "data_size": 126,
         "slot_size": 126,
         "texte_orig": "Launch[SP]needles[SP]to[SP]deal[SP]Thrown[SP]damage<FF03>to[SP]one[SP]enemy<0004>[SP]May[SP]poison<0004><FF03>",
-        "texte_fr": "Projette[SP]des[SP]aiguilles[SP]infligeant[SP]dégâts[SP]Tir<FF03>à[SP]un[SP]ennemi<0004>[SP]Peu<0004><FF03>"
+        "texte_fr": "Aiguilles : dégâts Tir à un ennemi.<FF03>Peut empoisonner.<FF03>"
     },
     {
         "id": 3432,
@@ -3461,7 +3461,7 @@
         "data_size": 160,
         "slot_size": 160,
         "texte_orig": "A[SP]blow[SP]with[SP]the[SP]speed[SP]of[SP]a[SP]shooting[SP]star<FF03>deals[SP]high[SP]Strike[SP]damage[SP]to[SP]one[SP]enemy<0004><FF03>",
-        "texte_fr": "Frappe[SP]à[SP]la[SP]vitesse[SP]d'une[SP]étoile[SP]filante[SP]infligeant<FF03>de[SP]lourds[SP]dégâts[SP]Frappe[SP]à[SP]<0004><FF03>"
+        "texte_fr": "Un coup rapide comme une étoile filante :<FF03>lourds dégâts Frappe à un ennemi.<FF03>"
     },
     {
         "id": 3433,
@@ -3469,7 +3469,7 @@
         "data_size": 162,
         "slot_size": 162,
         "texte_orig": "Four[SP]Personas[SP]attack[SP]in[SP]all[SP]directions<FF03>to[SP]deal[SP]high[SP]Sword[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>",
-        "texte_fr": "Quatre[SP]Personae[SP]attaquent[SP]dans[SP]toutes[SP]les[SP]directions<FF03>infligeant[SP]lourds[SP]dégâts[SP]É<0004><FF03>"
+        "texte_fr": "Quatre Personae frappent de tous côtés :<FF03>lourds dégâts Épée à tous les ennemis.<FF03>"
     },
     {
         "id": 3434,
@@ -3477,7 +3477,7 @@
         "data_size": 128,
         "slot_size": 128,
         "texte_orig": "Instill[SP]a[SP]sword[SP]with[SP]holiness[SP]to[SP]deal<FF03>Sword;Light[SP]instant[SP]kill<0004><FF03>",
-        "texte_fr": "Instill[SP]a[SP]épée[SP]with[SP]holiness[SP]to[SP]deal<FF03>Sword;Light[SP]instant[SP]kill<0004><FF03>"
+        "texte_fr": "Épée imprégnée de sainteté :<FF03>mort subite Épée/Lumière.<FF03>"
     },
     {
         "id": 3435,
@@ -3485,7 +3485,7 @@
         "data_size": 126,
         "slot_size": 126,
         "texte_orig": "Instill[SP]a[SP]sword[SP]with[SP]darkness[SP]to[SP]deal<FF03>Sword;Dark[SP]instant[SP]kill<0004><FF03>",
-        "texte_fr": "Instill[SP]a[SP]épée[SP]with[SP]darkness[SP]to[SP]deal<FF03>Sword;Dark[SP]instant[SP]kill<0004><FF03>"
+        "texte_fr": "Épée imprégnée de ténèbres :<FF03>mort subite Épée/Ténèbres.<FF03>"
     },
     {
         "id": 3436,
@@ -3493,7 +3493,7 @@
         "data_size": 150,
         "slot_size": 150,
         "texte_orig": "Instill[SP]a[SP]sword[SP]with[SP]electricity[SP]to[SP]deal<FF03>Sword;Elec[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>",
-        "texte_fr": "Instill[SP]a[SP]épée[SP]with[SP]electricity[SP]to[SP]deal<FF03>Sword;Elec[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>"
+        "texte_fr": "Épée imprégnée d'électricité :<FF03>dégâts Épée/Élec à tous les ennemis.<FF03>"
     },
     {
         "id": 3437,
@@ -3501,7 +3501,7 @@
         "data_size": 136,
         "slot_size": 136,
         "texte_orig": "Instill[SP]a[SP]sword[SP]with[SP]wind[SP]to[SP]deal<FF03>Sword;Wind[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>",
-        "texte_fr": "Instill[SP]a[SP]épée[SP]with[SP]wind[SP]to[SP]deal<FF03>Sword;Wind[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>"
+        "texte_fr": "Épée imprégnée de vent :<FF03>dégâts Épée/Vent à tous les ennemis.<FF03>"
     },
     {
         "id": 3438,
@@ -3509,7 +3509,7 @@
         "data_size": 132,
         "slot_size": 132,
         "texte_orig": "Instill[SP]a[SP]sword[SP]with[SP]ice[SP]to[SP]deal<FF03>Sword;Ice[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>",
-        "texte_fr": "Instill[SP]a[SP]épée[SP]with[SP]ice[SP]to[SP]deal<FF03>Sword;Ice[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>"
+        "texte_fr": "Épée imprégnée de glace :<FF03>dégâts Épée/Glace à tous les ennemis.<FF03>"
     },
     {
         "id": 3439,
@@ -3517,7 +3517,7 @@
         "data_size": 136,
         "slot_size": 136,
         "texte_orig": "Instill[SP]a[SP]sword[SP]with[SP]fire[SP]to[SP]deal<FF03>Sword;Fire[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>",
-        "texte_fr": "Instill[SP]a[SP]épée[SP]with[SP]fire[SP]to[SP]deal<FF03>Sword;Fire[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>"
+        "texte_fr": "Épée imprégnée de feu :<FF03>dégâts Épée/Feu à tous les ennemis.<FF03>"
     },
     {
         "id": 3440,
@@ -3525,7 +3525,7 @@
         "data_size": 146,
         "slot_size": 146,
         "texte_orig": "Instill[SP]a[SP]sword[SP]with[SP]electricity[SP]to[SP]deal<FF03>Sword;Elec[SP]damage[SP]to[SP]one[SP]enemy<0004><FF03>",
-        "texte_fr": "Instill[SP]a[SP]épée[SP]with[SP]electricity[SP]to[SP]deal<FF03>Sword;Elec[SP]damage[SP]to[SP]one[SP]enemy<0004><FF03>"
+        "texte_fr": "Épée imprégnée d'électricité :<FF03>dégâts Épée/Élec à un ennemi.<FF03>"
     },
     {
         "id": 3441,
@@ -3533,7 +3533,7 @@
         "data_size": 132,
         "slot_size": 132,
         "texte_orig": "Instill[SP]a[SP]sword[SP]with[SP]wind[SP]to[SP]deal<FF03>Sword;Wind[SP]damage[SP]to[SP]one[SP]enemy<0004><FF03>",
-        "texte_fr": "Instill[SP]a[SP]épée[SP]with[SP]wind[SP]to[SP]deal<FF03>Sword;Wind[SP]damage[SP]to[SP]one[SP]enemy<0004><FF03>"
+        "texte_fr": "Épée imprégnée de vent :<FF03>dégâts Épée/Vent à un ennemi.<FF03>"
     },
     {
         "id": 3442,
@@ -3541,7 +3541,7 @@
         "data_size": 128,
         "slot_size": 128,
         "texte_orig": "Instill[SP]a[SP]sword[SP]with[SP]ice[SP]to[SP]deal<FF03>Sword;Ice[SP]damage[SP]to[SP]one[SP]enemy<0004><FF03>",
-        "texte_fr": "Instill[SP]a[SP]épée[SP]with[SP]ice[SP]to[SP]deal<FF03>Sword;Ice[SP]damage[SP]to[SP]one[SP]enemy<0004><FF03>"
+        "texte_fr": "Épée imprégnée de glace :<FF03>dégâts Épée/Glace à un ennemi.<FF03>"
     },
     {
         "id": 3443,
@@ -3549,7 +3549,7 @@
         "data_size": 132,
         "slot_size": 132,
         "texte_orig": "Instill[SP]a[SP]sword[SP]with[SP]fire[SP]to[SP]deal<FF03>Sword;Fire[SP]damage[SP]to[SP]one[SP]enemy<0004><FF03>",
-        "texte_fr": "Instill[SP]a[SP]épée[SP]with[SP]fire[SP]to[SP]deal<FF03>Sword;Fire[SP]damage[SP]to[SP]one[SP]enemy<0004><FF03>"
+        "texte_fr": "Épée imprégnée de feu :<FF03>dégâts Épée/Feu à un ennemi.<FF03>"
     },
     {
         "id": 3444,
@@ -3557,7 +3557,7 @@
         "data_size": 146,
         "slot_size": 146,
         "texte_orig": "Place[SP]yourself[SP]at[SP]the[SP]goddess[SP]of[SP]destiny&s<FF03>mercy<0004>[SP]Anything[SP]might[SP]happen<0004><FF03>",
-        "texte_fr": "Place[SP]yourself[SP]at[SP]the[SP]déesse[SP]of[SP]destiny<FF03>mercy<0004>[SP]Anything[SP]might[SP]happen<0004><FF03>"
+        "texte_fr": "S'en remet à la déesse du destin.<FF03>Tout peut arriver.<FF03>"
     },
     {
         "id": 3445,
@@ -3565,7 +3565,7 @@
         "data_size": 76,
         "slot_size": 76,
         "texte_orig": "Have[SP]a[SP]lone[SP]duel[SP]with[SP]a[SP]single[SP]enemy<0004><FF03>",
-        "texte_fr": "Engage[SP]un[SP]duel[SP]singulier[SP]contre[SP]un[SP]e<0004><FF03>"
+        "texte_fr": "Duel en tête-à-tête avec un ennemi.<FF03>"
     },
     {
         "id": 3446,
@@ -3573,7 +3573,7 @@
         "data_size": 122,
         "slot_size": 122,
         "texte_orig": "Cure[SP]all[SP]status[SP]ailments[SP]and[SP]recover[SP]full[SP]HP<FF03>for[SP]all[SP]allies<0004><FF03>",
-        "texte_fr": "Guérit[SP]toutes[SP]les[SP]altérations[SP]et[SP]restaure[SP]tous<FF03>les[SP]PV[SP]de[SP]to<0004><FF03>"
+        "texte_fr": "Guérit les altérations et rend<FF03>tous les PV à l'équipe.<FF03>"
     },
     {
         "id": 3447,
@@ -3581,7 +3581,7 @@
         "data_size": 116,
         "slot_size": 116,
         "texte_orig": "Cure[SP]all[SP]status[SP]ailments[SP]other[SP]than[SP]death<FF03>for[SP]all[SP]allies<0004><FF03>",
-        "texte_fr": "Guérit[SP]toutes[SP]les[SP]altérations[SP]sauf[SP]la[SP]mort<FF03>de[SP]tous[SP]les[SP]a<0004><FF03>"
+        "texte_fr": "Guérit les altérations, sauf la mort,<FF03>de toute l'équipe.<FF03>"
     },
     {
         "id": 3448,
@@ -3589,7 +3589,7 @@
         "data_size": 132,
         "slot_size": 132,
         "texte_orig": "Recover[SP]low[SP]HP[SP]each[SP]turn[SP]for[SP]all[SP]allies<FF03>until[SP]the[SP]battle[SP]is[SP]over<0004><FF03>",
-        "texte_fr": "Régénère[SP]un[SP]peu[SP]de[SP]PV[SP]chaque[SP]tour[SP]pour[SP]tous<FF03>les[SP]alliés[SP]jusqu'à[SP]l<0004><FF03>"
+        "texte_fr": "L'équipe régénère des PV par tour<FF03>jusqu'à la fin du combat.<FF03>"
     },
     {
         "id": 3449,
@@ -3597,7 +3597,7 @@
         "data_size": 128,
         "slot_size": 128,
         "texte_orig": "Recover[SP]low[SP]HP[SP]each[SP]turn[SP]for[SP]one[SP]ally<FF03>until[SP]the[SP]battle[SP]is[SP]over<0004><FF03>",
-        "texte_fr": "Régénère[SP]un[SP]peu[SP]de[SP]PV[SP]chaque[SP]tour[SP]pour[SP]un[SP]allié<FF03>jusqu'à[SP]la[SP]fin<0004><FF03>"
+        "texte_fr": "Un allié régénère des PV par tour<FF03>jusqu'à la fin du combat.<FF03>"
     },
     {
         "id": 3450,
@@ -3605,7 +3605,7 @@
         "data_size": 110,
         "slot_size": 110,
         "texte_orig": "Nullify[SP]attacks[SP]against[SP]all[SP]allies[SP]for<FF03>a[SP]limited[SP]time<0004><FF03>",
-        "texte_fr": "Annule[SP]les[SP]attaques[SP]contre[SP]tous[SP]les[SP]alliés<FF03>pendant[SP]un<0004><FF03>"
+        "texte_fr": "Annule les attaques contre l'équipe<FF03>pendant un temps.<FF03>"
     },
     {
         "id": 3451,
@@ -3613,7 +3613,7 @@
         "data_size": 130,
         "slot_size": 130,
         "texte_orig": "Increase[SP]all[SP]allies&[SP]Agility[SP]by[SP]1<0004>5<FF03>until[SP]the[SP]end[SP]of[SP]the[SP]battle<0004><FF03>",
-        "texte_fr": "Augmente[SP]l'Agilité[SP]de[SP]tous[SP]les[SP]alliés[SP]de[SP]1-5<FF03>jusqu'à[SP]la[SP]fin[SP]du[SP]<0004><FF03>"
+        "texte_fr": "Agilité de l'équipe x1.5<FF03>jusqu'à la fin du combat.<FF03>"
     },
     {
         "id": 3452,
@@ -3621,7 +3621,7 @@
         "data_size": 132,
         "slot_size": 132,
         "texte_orig": "Increase[SP]all[SP]allies&[SP]MDefense[SP]by[SP]1<0004>5<FF03>until[SP]the[SP]end[SP]of[SP]the[SP]battle<0004><FF03>",
-        "texte_fr": "Augmente[SP]la[SP]Déf.[SP]Mag.[SP]de[SP]tous[SP]les[SP]alliés[SP]de[SP]1-5<FF03>jusqu'à[SP]la[SP]fin[SP]d<0004><FF03>"
+        "texte_fr": "Déf. Mag. de l'équipe x1.5<FF03>jusqu'à la fin du combat.<FF03>"
     },
     {
         "id": 3453,
@@ -3629,7 +3629,7 @@
         "data_size": 130,
         "slot_size": 130,
         "texte_orig": "Increase[SP]all[SP]allies&[SP]MAttack[SP]by[SP]1<0004>5<FF03>until[SP]the[SP]end[SP]of[SP]the[SP]battle<0004><FF03>",
-        "texte_fr": "Augmente[SP]l'Att.[SP]Mag.[SP]de[SP]tous[SP]les[SP]alliés[SP]de[SP]1-5<FF03>jusqu'à[SP]la[SP]fin[SP]d<0004><FF03>"
+        "texte_fr": "Att. Mag. de l'équipe x1.5<FF03>jusqu'à la fin du combat.<FF03>"
     },
     {
         "id": 3454,
@@ -3637,7 +3637,7 @@
         "data_size": 130,
         "slot_size": 130,
         "texte_orig": "Increase[SP]all[SP]allies&[SP]Defense[SP]by[SP]1<0004>5<FF03>until[SP]the[SP]end[SP]of[SP]the[SP]battle<0004><FF03>",
-        "texte_fr": "Augmente[SP]la[SP]Défense[SP]de[SP]tous[SP]les[SP]alliés[SP]de[SP]1-5<FF03>jusqu'à[SP]la[SP]fin[SP]du<0004><FF03>"
+        "texte_fr": "Défense de l'équipe x1.5<FF03>jusqu'à la fin du combat.<FF03>"
     },
     {
         "id": 3455,
@@ -3645,7 +3645,7 @@
         "data_size": 128,
         "slot_size": 128,
         "texte_orig": "Increase[SP]all[SP]allies&[SP]Attack[SP]by[SP]1<0004>5<FF03>until[SP]the[SP]end[SP]of[SP]the[SP]battle<0004><FF03>",
-        "texte_fr": "Augmente[SP]l'Attaque[SP]de[SP]tous[SP]les[SP]alliés[SP]de[SP]1-5<FF03>jusqu'à[SP]la[SP]fin[SP]du<0004><FF03>"
+        "texte_fr": "Attaque de l'équipe x1.5<FF03>jusqu'à la fin du combat.<FF03>"
     },
     {
         "id": 3456,
@@ -3653,7 +3653,7 @@
         "data_size": 128,
         "slot_size": 128,
         "texte_orig": "Giant[SP]ant[SP]farm[SP]swallows[SP]all[SP]enemies[SP]to<FF03>deal[SP]instant[SP]Earth[SP]kill<0004><FF03>",
-        "texte_fr": "Une[SP]fourmilière[SP]géante[SP]engloutit[SP]les[SP]ennemis<FF03>infligeant[SP]une[SP]mo<0004><FF03>"
+        "texte_fr": "Une fourmilière géante engloutit tous :<FF03>mort subite Terre.<FF03>"
     },
     {
         "id": 3457,
@@ -3661,7 +3661,7 @@
         "data_size": 168,
         "slot_size": 168,
         "texte_orig": "Deal[SP]Wind[SP]damage[SP]to[SP]all[SP]enemies<0003>[SP]calculated<FF03>by[SP]average[SP]of[SP]participating[SP]allies&[SP]Dx<0004><FF03>",
-        "texte_fr": "Dégâts magiques à l'ennemi<0004><FF03>"
+        "texte_fr": "Dégâts Vent à tous les ennemis, selon<FF03>la Dx moyenne des alliés participants.<FF03>"
     },
     {
         "id": 3458,
@@ -3669,7 +3669,7 @@
         "data_size": 170,
         "slot_size": 170,
         "texte_orig": "Deal[SP]Water[SP]damage[SP]to[SP]all[SP]enemies<0003>[SP]calculated<FF03>by[SP]average[SP]of[SP]participating[SP]allies&[SP]Dx<0004><FF03>",
-        "texte_fr": "Dégâts magiques à l'ennemi<0004><FF03>"
+        "texte_fr": "Dégâts Eau à tous les ennemis, selon<FF03>la Dx moyenne des alliés participants.<FF03>"
     },
     {
         "id": 3459,
@@ -3677,7 +3677,7 @@
         "data_size": 168,
         "slot_size": 168,
         "texte_orig": "Deal[SP]Fire[SP]damage[SP]to[SP]all[SP]enemies<0003>[SP]calculated<FF03>by[SP]average[SP]of[SP]participating[SP]allies&[SP]Dx<0004><FF03>",
-        "texte_fr": "Dégâts magiques à l'ennemi<0004><FF03>"
+        "texte_fr": "Dégâts Feu à tous les ennemis, selon<FF03>la Dx moyenne des alliés participants.<FF03>"
     },
     {
         "id": 3460,
@@ -3685,7 +3685,7 @@
         "data_size": 168,
         "slot_size": 168,
         "texte_orig": "Deal[SP]Elec[SP]damage[SP]to[SP]all[SP]enemies<0003>[SP]calculated<FF03>by[SP]average[SP]of[SP]participating[SP]allies&[SP]Dx<0004><FF03>",
-        "texte_fr": "Dégâts magiques à l'ennemi<0004><FF03>"
+        "texte_fr": "Dégâts Élec à tous les ennemis, selon<FF03>la Dx moyenne des alliés participants.<FF03>"
     },
     {
         "id": 3461,
@@ -3693,7 +3693,7 @@
         "data_size": 164,
         "slot_size": 164,
         "texte_orig": "Deal[SP]Elec[SP]damage[SP]to[SP]one[SP]enemy<0003>[SP]calculated<FF03>by[SP]average[SP]of[SP]participating[SP]allies&[SP]Dx<0004><FF03>",
-        "texte_fr": "Dégâts magiques à l'ennemi<0004><FF03>"
+        "texte_fr": "Dégâts Élec à un ennemi, selon<FF03>la Dx moyenne des alliés participants.<FF03>"
     },
     {
         "id": 3462,
@@ -3701,7 +3701,7 @@
         "data_size": 166,
         "slot_size": 166,
         "texte_orig": "Deal[SP]Ice[SP]damage[SP]to[SP]all[SP]enemies<0003>[SP]calculated<FF03>by[SP]average[SP]of[SP]participating[SP]allies&[SP]Dx<0004><FF03>",
-        "texte_fr": "Dégâts magiques à l'ennemi<0004><FF03>"
+        "texte_fr": "Dégâts Glace à tous les ennemis, selon<FF03>la Dx moyenne des alliés participants.<FF03>"
     },
     {
         "id": 3463,
@@ -3709,7 +3709,7 @@
         "data_size": 162,
         "slot_size": 162,
         "texte_orig": "Deal[SP]Ice[SP]damage[SP]to[SP]one[SP]enemy<0003>[SP]calculated<FF03>by[SP]average[SP]of[SP]participating[SP]allies&[SP]Dx<0004><FF03>",
-        "texte_fr": "Dégâts magiques à l'ennemi<0004><FF03>"
+        "texte_fr": "Dégâts Glace à un ennemi, selon<FF03>la Dx moyenne des alliés participants.<FF03>"
     },
     {
         "id": 3464,
@@ -3717,7 +3717,7 @@
         "data_size": 170,
         "slot_size": 170,
         "texte_orig": "Deal[SP]Earth[SP]damage[SP]to[SP]all[SP]enemies<0003>[SP]calculated<FF03>by[SP]average[SP]of[SP]participating[SP]allies&[SP]Dx<0004><FF03>",
-        "texte_fr": "Dégâts magiques à l'ennemi<0004><FF03>"
+        "texte_fr": "Dégâts Terre à tous les ennemis, selon<FF03>la Dx moyenne des alliés participants.<FF03>"
     },
     {
         "id": 3465,
@@ -3725,7 +3725,7 @@
         "data_size": 166,
         "slot_size": 166,
         "texte_orig": "Deal[SP]Earth[SP]damage[SP]to[SP]one[SP]enemy<0003>[SP]calculated<FF03>by[SP]average[SP]of[SP]participating[SP]allies&[SP]Dx<0004><FF03>",
-        "texte_fr": "Dégâts magiques à l'ennemi<0004><FF03>"
+        "texte_fr": "Dégâts Terre à un ennemi, selon<FF03>la Dx moyenne des alliés participants.<FF03>"
     },
     {
         "id": 3466,
@@ -3733,7 +3733,7 @@
         "data_size": 170,
         "slot_size": 170,
         "texte_orig": "Deal[SP]Earth[SP]damage[SP]to[SP]all[SP]enemies<0003>[SP]calculated<FF03>by[SP]average[SP]of[SP]participating[SP]allies&[SP]Dx<0004><FF03>",
-        "texte_fr": "Dégâts magiques à l'ennemi<0004><FF03>"
+        "texte_fr": "Dégâts Terre à tous les ennemis, selon<FF03>la Dx moyenne des alliés participants.<FF03>"
     },
     {
         "id": 3467,
@@ -3741,7 +3741,7 @@
         "data_size": 126,
         "slot_size": 126,
         "texte_orig": "Violent[SP]tornado[SP]engulfs[SP]all[SP]enemies[SP]to<FF03>deal[SP]instant[SP]Wind[SP]kill<0004><FF03>",
-        "texte_fr": "Une[SP]tornade[SP]violente[SP]engloutit[SP]tous[SP]les[SP]ennemis<FF03>infligeant[SP]un<0004><FF03>"
+        "texte_fr": "Une tornade violente engloutit les<FF03>ennemis : mort subite Vent.<FF03>"
     },
     {
         "id": 3468,
@@ -3749,7 +3749,7 @@
         "data_size": 164,
         "slot_size": 164,
         "texte_orig": "Deal[SP]Wind[SP]damage[SP]to[SP]one[SP]enemy<0003>[SP]calculated<FF03>by[SP]average[SP]of[SP]participating[SP]allies&[SP]Dx<0004><FF03>",
-        "texte_fr": "Dégâts magiques à l'ennemi<0004><FF03>"
+        "texte_fr": "Dégâts Vent à un ennemi, selon<FF03>la Dx moyenne des alliés participants.<FF03>"
     },
     {
         "id": 3469,
@@ -3757,7 +3757,7 @@
         "data_size": 168,
         "slot_size": 168,
         "texte_orig": "Deal[SP]Wind[SP]damage[SP]to[SP]all[SP]enemies<0003>[SP]calculated<FF03>by[SP]average[SP]of[SP]participating[SP]allies&[SP]Dx<0004><FF03>",
-        "texte_fr": "Dégâts magiques à l'ennemi<0004><FF03>"
+        "texte_fr": "Dégâts Vent à tous les ennemis, selon<FF03>la Dx moyenne des alliés participants.<FF03>"
     },
     {
         "id": 3470,
@@ -3765,7 +3765,7 @@
         "data_size": 170,
         "slot_size": 170,
         "texte_orig": "Deal[SP]Water[SP]damage[SP]to[SP]all[SP]enemies<0003>[SP]calculated<FF03>by[SP]average[SP]of[SP]participating[SP]allies&[SP]Dx<0004><FF03>",
-        "texte_fr": "Dégâts magiques à l'ennemi<0004><FF03>"
+        "texte_fr": "Dégâts Eau à tous les ennemis, selon<FF03>la Dx moyenne des alliés participants.<FF03>"
     },
     {
         "id": 3471,
@@ -3773,7 +3773,7 @@
         "data_size": 166,
         "slot_size": 166,
         "texte_orig": "Deal[SP]Water[SP]damage[SP]to[SP]one[SP]enemy<0003>[SP]calculated<FF03>by[SP]average[SP]of[SP]participating[SP]allies&[SP]Dx<0004><FF03>",
-        "texte_fr": "Dégâts magiques à l'ennemi<0004><FF03>"
+        "texte_fr": "Dégâts Eau à un ennemi, selon<FF03>la Dx moyenne des alliés participants.<FF03>"
     },
     {
         "id": 3472,
@@ -3781,7 +3781,7 @@
         "data_size": 128,
         "slot_size": 128,
         "texte_orig": "Huge[SP]whirlpool[SP]swallows[SP]all[SP]enemies[SP]to<FF03>deal[SP]instant[SP]Water[SP]kill<0004><FF03>",
-        "texte_fr": "Un[SP]immense[SP]tourbillon[SP]engloutit[SP]les[SP]ennemis<FF03>infligeant[SP]une[SP]mor<0004><FF03>"
+        "texte_fr": "Un immense tourbillon engloutit les<FF03>ennemis : mort subite Eau.<FF03>"
     },
     {
         "id": 3473,
@@ -3789,7 +3789,7 @@
         "data_size": 132,
         "slot_size": 132,
         "texte_orig": "High<temperature[SP]fire[SP]jets[SP]deal[SP]instant<FF03>Fire[SP]kill[SP]to[SP]all[SP]enemies<0004><FF03>",
-        "texte_fr": "High-temperature[SP]fire[SP]jets[SP]deal[SP]instant<FF03>Fire[SP]kill[SP]to[SP]all[SP]enemies<0004><FF03>"
+        "texte_fr": "Des jets de feu brûlants : mort subite<FF03>Feu sur tous les ennemis.<FF03>"
     },
     {
         "id": 3474,
@@ -3797,7 +3797,7 @@
         "data_size": 164,
         "slot_size": 164,
         "texte_orig": "Deal[SP]Fire[SP]damage[SP]to[SP]one[SP]enemy<0003>[SP]calculated<FF03>by[SP]average[SP]of[SP]participating[SP]allies&[SP]Dx<0004><FF03>",
-        "texte_fr": "Dégâts magiques à l'ennemi<0004><FF03>"
+        "texte_fr": "Dégâts Feu à un ennemi, selon<FF03>la Dx moyenne des alliés participants.<FF03>"
     },
     {
         "id": 3475,
@@ -3805,7 +3805,7 @@
         "data_size": 168,
         "slot_size": 168,
         "texte_orig": "Deal[SP]Fire[SP]damage[SP]to[SP]all[SP]enemies<0003>[SP]calculated<FF03>by[SP]average[SP]of[SP]participating[SP]allies&[SP]Dx<0004><FF03>",
-        "texte_fr": "Dégâts magiques à l'ennemi<0004><FF03>"
+        "texte_fr": "Dégâts Feu à tous les ennemis, selon<FF03>la Dx moyenne des alliés participants.<FF03>"
     },
     {
         "id": 3476,
@@ -3813,7 +3813,7 @@
         "data_size": 172,
         "slot_size": 172,
         "texte_orig": "Hachiman[SP]deals[SP]Almighty[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>Damage[SP]determined[SP]by[SP]summoner&s[SP]level<0004><FF03>",
-        "texte_fr": "Hachiman[SP]deals[SP]Almighty[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>Damage[SP]determined[SP]by[SP]summoner[SP]level<0004><FF03>"
+        "texte_fr": "Hachiman : dégâts Tout-Puissant à tous.<FF03>Dégâts selon le niveau de l'invocateur.<FF03>"
     },
     {
         "id": 3477,
@@ -3821,7 +3821,7 @@
         "data_size": 174,
         "slot_size": 174,
         "texte_orig": "Kagutsuchi[SP]deals[SP]Nuclear[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>Damage[SP]determined[SP]by[SP]summoner&s[SP]level<0004><FF03>",
-        "texte_fr": "Kagutsuchi[SP]deals[SP]Nuclear[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>Damage[SP]determined[SP]by[SP]summoner[SP]level<0004><FF03>"
+        "texte_fr": "Kagutsuchi : dégâts Nucléaires à tous.<FF03>Dégâts selon le niveau de l'invocateur.<FF03>"
     },
     {
         "id": 3478,
@@ -3829,7 +3829,7 @@
         "data_size": 176,
         "slot_size": 176,
         "texte_orig": "Take<Mikazuchi[SP]deals[SP]Elec[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>Damage[SP]determined[SP]by[SP]summoner&s[SP]level<0004><FF03>",
-        "texte_fr": "Take-Mikazuchi[SP]deals[SP]Elec[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>Damage[SP]determined[SP]by[SP]summoner[SP]level<0004><FF03>"
+        "texte_fr": "Take<Mikazuchi : dégâts Élec à tous.<FF03>Dégâts selon le niveau de l'invocateur.<FF03>"
     },
     {
         "id": 3479,
@@ -3845,7 +3845,7 @@
         "data_size": 160,
         "slot_size": 160,
         "texte_orig": "Gnome[SP]deals[SP]Earth[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>Damage[SP]determined[SP]by[SP]summoner&s[SP]level<0004><FF03>",
-        "texte_fr": "Gnome[SP]deals[SP]Earth[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>Damage[SP]determined[SP]by[SP]summoner[SP]level<0004><FF03>"
+        "texte_fr": "Gnome : dégâts Terre à tous.<FF03>Dégâts selon le niveau de l'invocateur.<FF03>"
     },
     {
         "id": 3481,
@@ -3853,7 +3853,7 @@
         "data_size": 158,
         "slot_size": 158,
         "texte_orig": "Sylph[SP]deals[SP]Wind[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>Damage[SP]determined[SP]by[SP]summoner&s[SP]level<0004><FF03>",
-        "texte_fr": "Sylph[SP]deals[SP]Wind[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>Damage[SP]determined[SP]by[SP]summoner[SP]level<0004><FF03>"
+        "texte_fr": "Sylph : dégâts Vent à tous.<FF03>Dégâts selon le niveau de l'invocateur.<FF03>"
     },
     {
         "id": 3482,
@@ -3861,7 +3861,7 @@
         "data_size": 162,
         "slot_size": 162,
         "texte_orig": "Undine[SP]deals[SP]Water[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>Damage[SP]determined[SP]by[SP]summoner&s[SP]level<0004><FF03>",
-        "texte_fr": "Undine[SP]deals[SP]Water[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>Damage[SP]determined[SP]by[SP]summoner[SP]level<0004><FF03>"
+        "texte_fr": "Undine : dégâts Eau à tous.<FF03>Dégâts selon le niveau de l'invocateur.<FF03>"
     },
     {
         "id": 3483,
@@ -3869,7 +3869,7 @@
         "data_size": 168,
         "slot_size": 168,
         "texte_orig": "Salamander[SP]deals[SP]Fire[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>Damage[SP]determined[SP]by[SP]summoner&s[SP]level<0004><FF03>",
-        "texte_fr": "Salamander[SP]deals[SP]Fire[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>Damage[SP]determined[SP]by[SP]summoner[SP]level<0004><FF03>"
+        "texte_fr": "Salamander : dégâts Feu à tous.<FF03>Dégâts selon le niveau de l'invocateur.<FF03>"
     },
     {
         "id": 3484,
@@ -3877,7 +3877,7 @@
         "data_size": 128,
         "slot_size": 128,
         "texte_orig": "Annihilate[SP]all[SP]enemies[SP]with[SP]the[SP]light<FF03>that[SP]destroys[SP]everything<0004><FF03>",
-        "texte_fr": "Anéantit[SP]tous[SP]les[SP]ennemis[SP]avec[SP]la[SP]lumière<FF03>qui[SP]détruit[SP]toute[SP]ch<0004><FF03>"
+        "texte_fr": "Anéantit tous les ennemis par la lumière<FF03>qui détruit tout.<FF03>"
     },
     {
         "id": 3485,
@@ -3885,7 +3885,7 @@
         "data_size": 114,
         "slot_size": 114,
         "texte_orig": "Random[SP]instant[SP]kill[SP]to[SP]one[SP]enemy[SP]or[SP]ally<FF03>with[SP]high[SP]Luck<0004><FF03>",
-        "texte_fr": "Mort[SP]instantanée[SP]aléatoire[SP]sur[SP]une[SP]cible<FF03>ayant[SP]une[SP]gran<0004><FF03>"
+        "texte_fr": "Tue au hasard un ennemi ou allié<FF03>à forte Chance.<FF03>"
     },
     {
         "id": 3486,
@@ -3893,7 +3893,7 @@
         "data_size": 160,
         "slot_size": 160,
         "texte_orig": "A[SP]blinking[SP]blue[SP]bomb[SP]deals[SP]an[SP]instant[SP]kill<FF03>to[SP]the[SP]enemy[SP]with[SP]the[SP]highest[SP]level<0004><FF03>",
-        "texte_fr": "Une[SP]bombe[SP]bleue[SP]clignotante[SP]tue[SP]sur[SP]le[SP]coup<FF03>l'ennemi[SP]ayant[SP]le[SP]niveau[SP]le[SP]plus[SP]é<0004><FF03>"
+        "texte_fr": "Une bombe bleue clignotante tue l'ennemi<FF03>de plus haut niveau.<FF03>"
     },
     {
         "id": 3487,
@@ -3901,7 +3901,7 @@
         "data_size": 156,
         "slot_size": 156,
         "texte_orig": "A[SP]blinking[SP]red[SP]bomb[SP]deals[SP]an[SP]instant[SP]kill<FF03>to[SP]the[SP]enemy[SP]with[SP]the[SP]lowest[SP]level<0004><FF03>",
-        "texte_fr": "Une[SP]bombe[SP]rouge[SP]clignotante[SP]tue[SP]sur[SP]le[SP]coup<FF03>l'ennemi[SP]ayant[SP]le[SP]niveau[SP]le[SP]plus<0004><FF03>"
+        "texte_fr": "Une bombe rouge clignotante tue l'ennemi<FF03>de plus bas niveau.<FF03>"
     },
     {
         "id": 3488,
@@ -3909,7 +3909,7 @@
         "data_size": 82,
         "slot_size": 82,
         "texte_orig": "Reduce[SP]all[SP]enemies&[SP]and[SP]allies&[SP]HP[SP]to[SP]1<0004><FF03>",
-        "texte_fr": "Réduit[SP]les[SP]PV[SP]de[SP]tous[SP]les[SP]ennemis[SP]et[SP]al<0004><FF03>"
+        "texte_fr": "PV de tous, ennemis et alliés, à 1.<FF03>"
     },
     {
         "id": 3489,
@@ -3917,7 +3917,7 @@
         "data_size": 154,
         "slot_size": 154,
         "texte_orig": "Blow[SP]all[SP]enemies[SP]away[SP]with[SP]the[SP]storm[SP]of<FF03>the[SP]gods&[SP]struggles[SP]for[SP]high[SP]damage<0004><FF03>",
-        "texte_fr": "Balaye[SP]tous[SP]les[SP]ennemis[SP]par[SP]la[SP]tempête[SP]du[SP]combat<FF03>des[SP]dieux[SP]infligeant[SP]de[SP]lo<0004><FF03>"
+        "texte_fr": "La tempête de la lutte des dieux balaie<FF03>les ennemis : lourds dégâts.<FF03>"
     },
     {
         "id": 3490,
@@ -3925,7 +3925,7 @@
         "data_size": 142,
         "slot_size": 142,
         "texte_orig": "Raise[SP]all[SP]allies&[SP]MDefense[SP]and[SP]deal[SP]damage<FF03>to[SP]all[SP]enemies&[SP]weaknesses<0004><FF03>",
-        "texte_fr": "Augmente[SP]la[SP]Déf.[SP]Mag.[SP]des[SP]alliés[SP]et[SP]frappe<FF03>la[SP]faiblesse[SP]de[SP]tous[SP]les[SP]e<0004><FF03>"
+        "texte_fr": "Déf. Mag. de l'équipe en hausse et<FF03>frappe la faiblesse des ennemis.<FF03>"
     },
     {
         "id": 3491,
@@ -3933,7 +3933,7 @@
         "data_size": 110,
         "slot_size": 110,
         "texte_orig": "A[SP]huge[SP]pillar[SP]of[SP]light[SP]may<FF03>instantly[SP]kill[SP]all[SP]enemies<0004><FF03>",
-        "texte_fr": "Un[SP]pilier[SP]de[SP]lumière[SP]géant[SP]peut[SP]tuer<FF03>instantanément[SP]t<0004><FF03>"
+        "texte_fr": "Un pilier de lumière géant peut tuer<FF03>tous les ennemis.<FF03>"
     },
     {
         "id": 3492,
@@ -3941,7 +3941,7 @@
         "data_size": 132,
         "slot_size": 132,
         "texte_orig": "Deals[SP]damage[SP]that[SP]could[SP]be[SP]directed[SP]to<FF03>all[SP]enemies[SP]or[SP]all[SP]allies<0004><FF03>",
-        "texte_fr": "Inflige[SP]des[SP]dégâts[SP]ciblant[SP]aléatoirement<FF03>tous[SP]les[SP]ennemis[SP]ou[SP]tou<0004><FF03>"
+        "texte_fr": "Dégâts visant au hasard tous les<FF03>ennemis ou tous les alliés.<FF03>"
     },
     {
         "id": 3493,
@@ -3949,7 +3949,7 @@
         "data_size": 160,
         "slot_size": 160,
         "texte_orig": "A[SP]black[SP]hole[SP]swallows[SP]foes[SP]for[SP]a[SP]high<FF03>chance[SP]of[SP]an[SP]instant[SP]kill[SP]to[SP]all[SP]enemies<0004><FF03>",
-        "texte_fr": "Un[SP]trou[SP]noir[SP]engloutit[SP]les[SP]ennemis[SP]avec[SP]de[SP]fortes<FF03>chances[SP]de[SP]mort[SP]instantanée[SP]<0004><FF03>"
+        "texte_fr": "Un trou noir engloutit les ennemis : fortes<FF03>chances de mort subite pour tous.<FF03>"
     },
     {
         "id": 3494,
@@ -3957,7 +3957,7 @@
         "data_size": 156,
         "slot_size": 156,
         "texte_orig": "Causes[SP]subatomic[SP]breakdown[SP]for[SP]a[SP]high<FF03>chance[SP]of[SP]an[SP]instant[SP]kill[SP]to[SP]one[SP]enemy<0004><FF03>",
-        "texte_fr": "Provoque[SP]une[SP]rupture[SP]subatomique[SP]avec[SP]de[SP]fortes<FF03>chances[SP]de[SP]mort[SP]instantanée[SP]<0004><FF03>"
+        "texte_fr": "Rupture subatomique : fortes chances<FF03>de mort subite sur un ennemi.<FF03>"
     },
     {
         "id": 3495,
@@ -3965,7 +3965,7 @@
         "data_size": 146,
         "slot_size": 146,
         "texte_orig": "Raucous[SP]Almighty[SP]music[SP]has[SP]a[SP]high[SP]chance<FF03>of[SP]causing[SP]fury[SP]to[SP]all[SP]enemies<0004><FF03>",
-        "texte_fr": "Une[SP]musique[SP]Tout-Puissant[SP]tapageuse[SP]avec[SP]de[SP]fortes<FF03>chances[SP]d'enrager[SP]to<0004><FF03>"
+        "texte_fr": "Musique tapageuse : fortes chances<FF03>d'enrager tous les ennemis.<FF03>"
     },
     {
         "id": 3496,
@@ -3973,7 +3973,7 @@
         "data_size": 142,
         "slot_size": 142,
         "texte_orig": "Healing[SP]Nerve[SP]music[SP]has[SP]a[SP]high[SP]chance<FF03>of[SP]causing[SP]sleep[SP]to[SP]all[SP]enemies<0004><FF03>",
-        "texte_fr": "Une[SP]musique[SP]Apaisante[SP]avec[SP]de[SP]fortes[SP]chances<FF03>d'endormir[SP]tous[SP]les[SP]enne<0004><FF03>"
+        "texte_fr": "Musique apaisante : fortes chances<FF03>d'endormir tous les ennemis.<FF03>"
     },
     {
         "id": 3497,
@@ -3981,7 +3981,7 @@
         "data_size": 144,
         "slot_size": 144,
         "texte_orig": "Seductive[SP]Mind[SP]music[SP]has[SP]a[SP]high[SP]chance<FF03>of[SP]causing[SP]charm[SP]to[SP]all[SP]enemies<0004><FF03>",
-        "texte_fr": "Une[SP]musique[SP]Séduisante[SP]avec[SP]de[SP]fortes[SP]chances<FF03>de[SP]charmer[SP]tous[SP]les[SP]enne<0004><FF03>"
+        "texte_fr": "Musique séduisante : fortes chances<FF03>de charmer tous les ennemis.<FF03>"
     },
     {
         "id": 3498,
@@ -3989,7 +3989,7 @@
         "data_size": 164,
         "slot_size": 164,
         "texte_orig": "Randomly[SP]deals[SP]up[SP]to[SP]16[SP]Almighty[SP]hits[SP]to<FF03>all[SP]enemies[SP]with[SP]four[SP]blue[SP]fire[SP]pillars<0004><FF03>",
-        "texte_fr": "Inflige[SP]aléatoirement[SP]jusqu'à[SP]16[SP]coups[SP]Tout-Puissant<FF03>à[SP]tous[SP]via[SP]4[SP]piliers[SP]de[SP]fla<0004><FF03>"
+        "texte_fr": "Jusqu'à 16 coups Tout-Puissant au hasard<FF03>via 4 piliers de feu bleu.<FF03>"
     },
     {
         "id": 3499,
@@ -3997,7 +3997,7 @@
         "data_size": 158,
         "slot_size": 158,
         "texte_orig": "Fires[SP]an[SP]explosive[SP]bullet[SP]of[SP]light[SP]to<FF03>deal[SP]999[SP]Almighty[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>",
-        "texte_fr": "Tire[SP]un[SP]projectile[SP]de[SP]lumière[SP]explosive[SP]infligeant<FF03>999[SP]dégâts[SP]Tout-Puissant[SP]à<0004><FF03>"
+        "texte_fr": "Tire une balle de lumière explosive :<FF03>999 dégâts Tout-Puissant à tous.<FF03>"
     },
     {
         "id": 3500,
@@ -4005,7 +4005,7 @@
         "data_size": 126,
         "slot_size": 126,
         "texte_orig": "The[SP]planets[SP]align[SP]to[SP]deal[SP]high[SP]Almighty<FF03>damage[SP]to[SP]all[SP]enemies<0004><FF03>",
-        "texte_fr": "Les[SP]planètes[SP]s'alignent[SP]infligeant[SP]de[SP]lourds<FF03>dégâts[SP]Tout-Puis<0004><FF03>"
+        "texte_fr": "Les planètes s'alignent : lourds dégâts<FF03>Tout-Puissant à tous.<FF03>"
     },
     {
         "id": 3501,
@@ -4013,7 +4013,7 @@
         "data_size": 154,
         "slot_size": 154,
         "texte_orig": "Meteors[SP]rain[SP]from[SP]the[SP]heavens[SP]onto[SP]all<FF03>enemies[SP]to[SP]deal[SP]high[SP]Almighty[SP]damage<0004><FF03>",
-        "texte_fr": "Une[SP]pluie[SP]de[SP]météores[SP]s'abat[SP]des[SP]cieux[SP]sur[SP]tous<FF03>les[SP]ennemis[SP]pour[SP]de[SP]lourds[SP]<0004><FF03>"
+        "texte_fr": "Une pluie de météores s'abat sur tous :<FF03>lourds dégâts Tout-Puissant.<FF03>"
     },
     {
         "id": 3502,
@@ -4021,7 +4021,7 @@
         "data_size": 132,
         "slot_size": 132,
         "texte_orig": "A[SP]giant[SP]fist[SP]slams[SP]into[SP]all[SP]enemies<FF03>to[SP]deal[SP]high[SP]Almighty[SP]damage<0004><FF03>",
-        "texte_fr": "Un[SP]poing[SP]géant[SP]frappe[SP]tous[SP]les[SP]ennemis[SP]infligeant<FF03>de[SP]lourds[SP]dégâ<0004><FF03>"
+        "texte_fr": "Un poing géant écrase les ennemis :<FF03>lourds dégâts Tout-Puissant.<FF03>"
     },
     {
         "id": 3503,
@@ -4029,7 +4029,7 @@
         "data_size": 134,
         "slot_size": 134,
         "texte_orig": "Quake[SP]traps[SP]all[SP]enemies[SP]into[SP]its[SP]cracks<FF03>to[SP]deal[SP]high[SP]Earth[SP]damage<0004><FF03>",
-        "texte_fr": "Un[SP]séisme[SP]piège[SP]les[SP]ennemis[SP]dans[SP]ses[SP]failles<FF03>infligeant[SP]de[SP]lourds<0004><FF03>"
+        "texte_fr": "Un séisme piège les ennemis :<FF03>lourds dégâts Terre à tous.<FF03>"
     },
     {
         "id": 3504,
@@ -4037,7 +4037,7 @@
         "data_size": 114,
         "slot_size": 114,
         "texte_orig": "Rains[SP]boulders[SP]on[SP]one[SP]enemy[SP]to[SP]deal<FF03>medium[SP]Earth[SP]damage<0004><FF03>",
-        "texte_fr": "Fait[SP]pleuvoir[SP]des[SP]rochers[SP]sur[SP]un[SP]ennemi<FF03>infligeant[SP]des[SP]<0004><FF03>"
+        "texte_fr": "Pluie de rochers sur un ennemi :<FF03>dégâts Terre moyens.<FF03>"
     },
     {
         "id": 3505,
@@ -4045,7 +4045,7 @@
         "data_size": 136,
         "slot_size": 136,
         "texte_orig": "Enormous[SP]vacuum[SP]blade[SP]attacks[SP]all[SP]enemies<FF03>to[SP]deal[SP]high[SP]Wind[SP]damage<0004><FF03>",
-        "texte_fr": "Une[SP]lame[SP]de[SP]vide[SP]géante[SP]frappe[SP]tous[SP]les[SP]ennemis<FF03>infligeant[SP]de[SP]lour<0004><FF03>"
+        "texte_fr": "Une immense lame de vide frappe tous :<FF03>lourds dégâts Vent.<FF03>"
     },
     {
         "id": 3506,
@@ -4053,7 +4053,7 @@
         "data_size": 142,
         "slot_size": 142,
         "texte_orig": "Ring<shaped[SP]vacuum[SP]blade[SP]strikes[SP]one<FF03>enemy[SP]to[SP]deal[SP]medium[SP]Wind[SP]damage<0004><FF03>",
-        "texte_fr": "Ring-shaped[SP]vacuum[SP]blade[SP]strikes[SP]one<FF03>enemy[SP]to[SP]deal[SP]medium[SP]Wind[SP]damage<0004><FF03>"
+        "texte_fr": "Une lame de vide en anneau frappe un<FF03>ennemi : dégâts Vent moyens.<FF03>"
     },
     {
         "id": 3507,
@@ -4061,7 +4061,7 @@
         "data_size": 166,
         "slot_size": 166,
         "texte_orig": "Storm[SP]made[SP]of[SP]three[SP]sharp[SP]claws[SP]spins[SP]to<FF03>slash[SP]all[SP]enemies[SP]with[SP]high[SP]Water[SP]damage<0004><FF03>",
-        "texte_fr": "Tempête[SP]de[SP]3[SP]griffes[SP]acérées[SP]tourbillonnant[SP]pour<FF03>trancher[SP]tous[SP]les[SP]ennemis[SP]avec[SP]d<0004><FF03>"
+        "texte_fr": "Une tempête de trois griffes tranche<FF03>tous les ennemis : lourds dégâts Eau.<FF03>"
     },
     {
         "id": 3508,
@@ -4069,7 +4069,7 @@
         "data_size": 118,
         "slot_size": 118,
         "texte_orig": "A[SP]whirlpool[SP]engulfs[SP]one[SP]enemy[SP]to<FF03>deal[SP]medium[SP]Water[SP]damage<0004><FF03>",
-        "texte_fr": "Un[SP]tourbillon[SP]engloutit[SP]un[SP]ennemi[SP]infligeant<FF03>des[SP]dégâts[SP]d<0004><FF03>"
+        "texte_fr": "Un tourbillon engloutit un ennemi :<FF03>dégâts Eau moyens.<FF03>"
     },
     {
         "id": 3509,
@@ -4077,7 +4077,7 @@
         "data_size": 160,
         "slot_size": 160,
         "texte_orig": "A[SP]phoenix&s[SP]wing[SP]stroke[SP]scatters[SP]flame<FF03>to[SP]deal[SP]high[SP]Fire[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>",
-        "texte_fr": "A[SP]phoenix[SP]wing[SP]stroke[SP]scatters[SP]flame<FF03>to[SP]deal[SP]high[SP]Fire[SP]damage[SP]to[SP]all[SP]enemies<0004><FF03>"
+        "texte_fr": "Un battement d'ailes de phénix répand<FF03>les flammes : lourds dégâts Feu à tous.<FF03>"
     },
     {
         "id": 3510,
@@ -4085,7 +4085,7 @@
         "data_size": 160,
         "slot_size": 160,
         "texte_orig": "Raises[SP]a[SP]pillar[SP]of[SP]fire[SP]like[SP]a[SP]tornado<FF03>to[SP]deal[SP]medium[SP]Fire[SP]damage[SP]to[SP]one[SP]enemy<0004><FF03>",
-        "texte_fr": "Dresse[SP]un[SP]pilier[SP]de[SP]flammes[SP]semblable[SP]à[SP]un[SP]cyclone<FF03>infligeant[SP]des[SP]dégâts[SP]Feu[SP]m<0004><FF03>"
+        "texte_fr": "Un pilier de feu tel une tornade :<FF03>dégâts Feu moyens à un ennemi.<FF03>"
     },
     {
         "id": 3511,

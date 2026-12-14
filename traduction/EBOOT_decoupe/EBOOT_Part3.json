@@ -5581,7 +5581,7 @@
         "data_size": 24,
         "slot_size": 24,
         "texte_orig": "Attack[SP];100<FF03>",
-        "texte_fr": "Attaque +10<FF03>"
+        "texte_fr": "Att. +100<FF03>"
     },
     {
         "id": 2698,
@@ -5637,7 +5637,7 @@
         "data_size": 64,
         "slot_size": 64,
         "texte_orig": "Increase[SP]chance[SP]of[SP]first[SP]strike<FF03>",
-        "texte_fr": "Augmente chances d'attaque surp<FF03>"
+        "texte_fr": "Favorise l'attaque surprise<FF03>"
     },
     {
         "id": 2705,
@@ -5645,7 +5645,7 @@
         "data_size": 46,
         "slot_size": 46,
         "texte_orig": "Prevent[SP]enemy[SP]ambushes<FF03>",
-        "texte_fr": "Empêche attaques surpr<FF03>"
+        "texte_fr": "Empêche les embuscades<FF03>"
     },
     {
         "id": 2706,
@@ -5653,7 +5653,7 @@
         "data_size": 88,
         "slot_size": 88,
         "texte_orig": "Obtain[SP]Free[SP]Tarot[SP]Cards[SP]when[SP]not[SP]contracted<FF03>",
-        "texte_fr": "Cartes Vierges sans contrat<FF03>"
+        "texte_fr": "Donne des Cartes Vierges hors contrat<FF03>"
     },
     {
         "id": 2707,
@@ -5677,7 +5677,7 @@
         "data_size": 36,
         "slot_size": 36,
         "texte_orig": "Lu[SP];1[SP]on[SP]level[SP]up<FF03>",
-        "texte_fr": "Chance +1 / nivea<FF03>"
+        "texte_fr": "Chance +1/niv.<FF03>"
     },
     {
         "id": 2710,
@@ -5685,7 +5685,7 @@
         "data_size": 36,
         "slot_size": 36,
         "texte_orig": "Ag[SP];1[SP]on[SP]level[SP]up<FF03>",
-        "texte_fr": "Agilité +1 / nive<FF03>"
+        "texte_fr": "Agilité +1/niv.<FF03>"
     },
     {
         "id": 2711,
@@ -5693,7 +5693,7 @@
         "data_size": 36,
         "slot_size": 36,
         "texte_orig": "Dx[SP];1[SP]on[SP]level[SP]up<FF03>",
-        "texte_fr": "Dextérité +1 / ni<FF03>"
+        "texte_fr": "Dextérité +1/niv.<FF03>"
     },
     {
         "id": 2712,
@@ -5701,7 +5701,7 @@
         "data_size": 36,
         "slot_size": 36,
         "texte_orig": "Vi[SP];1[SP]on[SP]level[SP]up<FF03>",
-        "texte_fr": "Vitalité +1 / niv<FF03>"
+        "texte_fr": "Vitalité +1/niv.<FF03>"
     },
     {
         "id": 2713,
@@ -5717,7 +5717,7 @@
         "data_size": 36,
         "slot_size": 36,
         "texte_orig": "Attack<001E>Defense[SP];8<FF03>",
-        "texte_fr": "Attaque/Défense +<FF03>"
+        "texte_fr": "Attaque/Déf. +8<FF03>"
     },
     {
         "id": 2715,
@@ -5725,7 +5725,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Critical[SP]S[SP]increases[SP]slightly<FF03>",
-        "texte_fr": "Taux de coups critiques augme<FF03>"
+        "texte_fr": "Critiques en légère hausse<FF03>"
     },
     {
         "id": 2716,
@@ -5733,7 +5733,7 @@
         "data_size": 22,
         "slot_size": 22,
         "texte_orig": "Attack[SP];12<FF03>",
-        "texte_fr": "Attaque +1<FF03>"
+        "texte_fr": "Att. +12<FF03>"
     },
     {
         "id": 2717,
@@ -5765,7 +5765,7 @@
         "data_size": 40,
         "slot_size": 40,
         "texte_orig": "Jun[SP]only<001E>Attack[SP];30<FF03>",
-        "texte_fr": "Jun<001E>Attack[SP];30<FF03>"
+        "texte_fr": "Jun<001E>Attaque +30<FF03>"
     },
     {
         "id": 2721,
@@ -5773,7 +5773,7 @@
         "data_size": 42,
         "slot_size": 42,
         "texte_orig": "Maya[SP]only<001E>Attack[SP];30<FF03>",
-        "texte_fr": "Maya<001E>Attack[SP];30<FF03>"
+        "texte_fr": "Maya<001E>Attaque +30<FF03>"
     },
     {
         "id": 2722,
@@ -5781,7 +5781,7 @@
         "data_size": 42,
         "slot_size": 42,
         "texte_orig": "Lisa[SP]only<001E>Attack[SP];30<FF03>",
-        "texte_fr": "Lisa<001E>Attack[SP];30<FF03>"
+        "texte_fr": "Lisa<001E>Attaque +30<FF03>"
     },
     {
         "id": 2723,
@@ -5789,7 +5789,7 @@
         "data_size": 48,
         "slot_size": 48,
         "texte_orig": "Eikichi[SP]only<001E>Attack[SP];30<FF03>",
-        "texte_fr": "Eikichi<001E>Attack[SP];30<FF03>"
+        "texte_fr": "Eikichi<001E>Attaque +30<FF03>"
     },
     {
         "id": 2724,
@@ -5853,7 +5853,7 @@
         "data_size": 66,
         "slot_size": 66,
         "texte_orig": "Maya[SP]only<001E>Aim[SP]increases[SP]slightly<FF03>",
-        "texte_fr": "Maya<001E>Aim[SP]increases[SP]slightly<FF03>"
+        "texte_fr": "Maya<001E>Précision en légère hausse<FF03>"
     },
     {
         "id": 2732,
@@ -5861,7 +5861,7 @@
         "data_size": 66,
         "slot_size": 66,
         "texte_orig": "Lisa[SP]only<001E>Aim[SP]increases[SP]slightly<FF03>",
-        "texte_fr": "Lisa<001E>Aim[SP]increases[SP]slightly<FF03>"
+        "texte_fr": "Lisa<001E>Précision en légère hausse<FF03>"
     },
     {
         "id": 2733,
@@ -5869,7 +5869,7 @@
         "data_size": 72,
         "slot_size": 72,
         "texte_orig": "Eikichi[SP]only<001E>Aim[SP]increases[SP]slightly<FF03>",
-        "texte_fr": "Eikichi<001E>Aim[SP]increases[SP]slightly<FF03>"
+        "texte_fr": "Eikichi<001E>Précision en légère hausse<FF03>"
     },
     {
         "id": 2734,
@@ -5877,7 +5877,7 @@
         "data_size": 58,
         "slot_size": 58,
         "texte_orig": "[SP]only<001E>Aim[SP]increases[SP]slightly<FF03>",
-        "texte_fr": "Précision légèrement augment<FF03>"
+        "texte_fr": "Précision en légère hausse<FF03>"
     },
     {
         "id": 2735,
@@ -6181,7 +6181,7 @@
         "data_size": 146,
         "slot_size": 146,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Quinto([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Quinto\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Quinto\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2773,
@@ -6189,7 +6189,7 @@
         "data_size": 146,
         "slot_size": 146,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Quinto([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Quinto\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Quinto\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2774,
@@ -6197,7 +6197,7 @@
         "data_size": 146,
         "slot_size": 146,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Quinto([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Quinto\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Quinto\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2775,
@@ -6205,7 +6205,7 @@
         "data_size": 146,
         "slot_size": 146,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Quinto([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Quinto\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Quinto\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2776,
@@ -6213,7 +6213,7 @@
         "data_size": 146,
         "slot_size": 146,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Quinto([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Quinto\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Quinto\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2777,
@@ -6221,7 +6221,7 @@
         "data_size": 146,
         "slot_size": 146,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Quarto([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Quarto\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Quarto\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2778,
@@ -6229,7 +6229,7 @@
         "data_size": 146,
         "slot_size": 146,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Quarto([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Quarto\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Quarto\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2779,
@@ -6237,7 +6237,7 @@
         "data_size": 146,
         "slot_size": 146,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Quarto([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Quarto\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Quarto\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2780,
@@ -6245,7 +6245,7 @@
         "data_size": 146,
         "slot_size": 146,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Quarto([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Quarto\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Quarto\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2781,
@@ -6253,7 +6253,7 @@
         "data_size": 146,
         "slot_size": 146,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Quarto([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Quarto\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Quarto\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2782,
@@ -6261,7 +6261,7 @@
         "data_size": 144,
         "slot_size": 144,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Terzo([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Terzo\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Terzo\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2783,
@@ -6269,7 +6269,7 @@
         "data_size": 144,
         "slot_size": 144,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Terzo([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Terzo\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Terzo\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2784,
@@ -6277,7 +6277,7 @@
         "data_size": 144,
         "slot_size": 144,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Terzo([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Terzo\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Terzo\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2785,
@@ -6285,7 +6285,7 @@
         "data_size": 144,
         "slot_size": 144,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Terzo([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Terzo\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Terzo\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2786,
@@ -6293,7 +6293,7 @@
         "data_size": 144,
         "slot_size": 144,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Terzo([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Terzo\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Terzo\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2787,
@@ -6301,7 +6301,7 @@
         "data_size": 148,
         "slot_size": 148,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Secondo([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Secondo\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Secondo\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2788,
@@ -6309,7 +6309,7 @@
         "data_size": 148,
         "slot_size": 148,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Secondo([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Secondo\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Secondo\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2789,
@@ -6317,7 +6317,7 @@
         "data_size": 148,
         "slot_size": 148,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Secondo([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Secondo\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Secondo\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2790,
@@ -6325,7 +6325,7 @@
         "data_size": 148,
         "slot_size": 148,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Secondo([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Secondo\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Secondo\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2791,
@@ -6333,7 +6333,7 @@
         "data_size": 148,
         "slot_size": 148,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Secondo([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Secondo\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Secondo\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2792,
@@ -6341,7 +6341,7 @@
         "data_size": 144,
         "slot_size": 144,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Primo([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Primo\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Primo\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2793,
@@ -6349,7 +6349,7 @@
         "data_size": 144,
         "slot_size": 144,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Primo([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Primo\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Primo\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2794,
@@ -6357,7 +6357,7 @@
         "data_size": 144,
         "slot_size": 144,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Primo([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Primo\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Primo\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2795,
@@ -6365,7 +6365,7 @@
         "data_size": 144,
         "slot_size": 144,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Primo([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Primo\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Primo\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2796,
@@ -6373,7 +6373,7 @@
         "data_size": 144,
         "slot_size": 144,
         "texte_orig": "A[SP]CD[SP]of[SP]the[SP](Primo([SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>",
-        "texte_fr": "A[SP]CD[SP]of[SP]the[SP]\"Primo\"[SP]musical[SP]genre<0004><FF03>You[SP]need[SP]a[SP]boom[SP]box[SP]to[SP]listen[SP]to[SP]it<0004><FF03>"
+        "texte_fr": "Un CD de musique \"Primo\".<FF03>Écoutez-le avec un radiocassette.<FF03>"
     },
     {
         "id": 2797,
@@ -6381,7 +6381,7 @@
         "data_size": 88,
         "slot_size": 88,
         "texte_orig": "Increase[SP]encounter[SP]rate[SP]for[SP]a[SP]limited[SP]time<0004><FF03>",
-        "texte_fr": "Augmente taux rencontres tempo.<FF03>"
+        "texte_fr": "Plus de rencontres pendant un temps.<FF03>"
     },
     {
         "id": 2798,
@@ -6389,7 +6389,7 @@
         "data_size": 88,
         "slot_size": 88,
         "texte_orig": "Decrease[SP]encounter[SP]rate[SP]for[SP]a[SP]limited[SP]time<0004><FF03>",
-        "texte_fr": "Baisse taux rencontres tempo.<FF03>"
+        "texte_fr": "Moins de rencontres pendant un temps.<FF03>"
     },
     {
         "id": 2799,
@@ -6573,7 +6573,7 @@
         "data_size": 78,
         "slot_size": 78,
         "texte_orig": "Cure[SP]possession[SP]and[SP]mute[SP]for[SP]one[SP]ally<0004><FF03>",
-        "texte_fr": "Guérit[SP]possession[SP]et[SP]silence[SP]sur[SP]un[SP]a<0004><FF03>"
+        "texte_fr": "Soigne possession/mutisme d'un allié.<FF03>"
     },
     {
         "id": 2822,
@@ -6597,7 +6597,7 @@
         "data_size": 52,
         "slot_size": 52,
         "texte_orig": "Cure[SP]poison[SP]for[SP]one[SP]ally<0004><FF03>",
-        "texte_fr": "Guérit[SP]le[SP]poison[SP]sur[SP]un[SP]<0004><FF03>"
+        "texte_fr": "Guérit poison d'un allié.<FF03>"
     },
     {
         "id": 2825,
@@ -7093,7 +7093,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Vi[SP]by[SP]6<0004>",
-        "texte_fr": "Augmente temporairement Vital<0004>"
+        "texte_fr": "Vitalité +6 temporairement."
     },
     {
         "id": 2887,
@@ -7101,7 +7101,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Ag[SP]by[SP]4<0004>",
-        "texte_fr": "Augmente temporairement Agili<0004>"
+        "texte_fr": "Agilité +4 temporairement."
     },
     {
         "id": 2888,
@@ -7109,7 +7109,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]St[SP]by[SP]3<0004>",
-        "texte_fr": "Augmente temporairement Force<0004>"
+        "texte_fr": "Force +3 temporairement."
     },
     {
         "id": 2889,
@@ -7117,7 +7117,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Vi[SP]by[SP]5<0004>",
-        "texte_fr": "Augmente temporairement Vital<0004>"
+        "texte_fr": "Vitalité +5 temporairement."
     },
     {
         "id": 2890,
@@ -7125,7 +7125,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Ag[SP]by[SP]2<0004>",
-        "texte_fr": "Augmente temporairement Agili<0004>"
+        "texte_fr": "Agilité +2 temporairement."
     },
     {
         "id": 2891,
@@ -7133,7 +7133,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]St[SP]by[SP]8<0004>",
-        "texte_fr": "Augmente temporairement Force<0004>"
+        "texte_fr": "Force +8 temporairement."
     },
     {
         "id": 2892,
@@ -7141,7 +7141,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Dx[SP]by[SP]2<0004>",
-        "texte_fr": "Augmente temporairement Dexté<0004>"
+        "texte_fr": "Dextérité +2 temporairement."
     },
     {
         "id": 2893,
@@ -7149,7 +7149,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Vi[SP]by[SP]1<0004>",
-        "texte_fr": "Augmente temporairement Vital<0004>"
+        "texte_fr": "Vitalité +1 temporairement."
     },
     {
         "id": 2894,
@@ -7157,7 +7157,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Dx[SP]by[SP]3<0004>",
-        "texte_fr": "Augmente temporairement Dexté<0004>"
+        "texte_fr": "Dextérité +3 temporairement."
     },
     {
         "id": 2895,
@@ -7165,7 +7165,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Dx[SP]by[SP]6<0004>",
-        "texte_fr": "Augmente temporairement Dexté<0004>"
+        "texte_fr": "Dextérité +6 temporairement."
     },
     {
         "id": 2896,
@@ -7173,7 +7173,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Ag[SP]by[SP]3<0004>",
-        "texte_fr": "Augmente temporairement Agili<0004>"
+        "texte_fr": "Agilité +3 temporairement."
     },
     {
         "id": 2897,
@@ -7181,7 +7181,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]St[SP]by[SP]1<0004>",
-        "texte_fr": "Augmente temporairement Force<0004>"
+        "texte_fr": "Force +1 temporairement."
     },
     {
         "id": 2898,
@@ -7189,7 +7189,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]St[SP]by[SP]7<0004>",
-        "texte_fr": "Augmente temporairement Force<0004>"
+        "texte_fr": "Force +7 temporairement."
     },
     {
         "id": 2899,
@@ -7197,7 +7197,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]St[SP]by[SP]2<0004>",
-        "texte_fr": "Augmente temporairement Force<0004>"
+        "texte_fr": "Force +2 temporairement."
     },
     {
         "id": 2900,
@@ -7205,7 +7205,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Ag[SP]by[SP]1<0004>",
-        "texte_fr": "Augmente temporairement Agili<0004>"
+        "texte_fr": "Agilité +1 temporairement."
     },
     {
         "id": 2901,
@@ -7213,7 +7213,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Vi[SP]by[SP]7<0004>",
-        "texte_fr": "Augmente temporairement Vital<0004>"
+        "texte_fr": "Vitalité +7 temporairement."
     },
     {
         "id": 2902,
@@ -7221,7 +7221,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Vi[SP]by[SP]3<0004>",
-        "texte_fr": "Augmente temporairement Vital<0004>"
+        "texte_fr": "Vitalité +3 temporairement."
     },
     {
         "id": 2903,
@@ -7229,7 +7229,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Dx[SP]by[SP]8<0004>",
-        "texte_fr": "Augmente temporairement Dexté<0004>"
+        "texte_fr": "Dextérité +8 temporairement."
     },
     {
         "id": 2904,
@@ -7237,7 +7237,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]St[SP]by[SP]4<0004>",
-        "texte_fr": "Augmente temporairement Force<0004>"
+        "texte_fr": "Force +4 temporairement."
     },
     {
         "id": 2905,
@@ -7245,7 +7245,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Dx[SP]by[SP]4<0004>",
-        "texte_fr": "Augmente temporairement Dexté<0004>"
+        "texte_fr": "Dextérité +4 temporairement."
     },
     {
         "id": 2906,
@@ -7253,7 +7253,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Ag[SP]by[SP]1<0004>",
-        "texte_fr": "Augmente temporairement Agili<0004>"
+        "texte_fr": "Agilité +1 temporairement."
     },
     {
         "id": 2907,
@@ -7261,7 +7261,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Vi[SP]by[SP]2<0004>",
-        "texte_fr": "Augmente temporairement Vital<0004>"
+        "texte_fr": "Vitalité +2 temporairement."
     },
     {
         "id": 2908,
@@ -7269,7 +7269,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Ag[SP]by[SP]6<0004>",
-        "texte_fr": "Augmente temporairement Agili<0004>"
+        "texte_fr": "Agilité +6 temporairement."
     },
     {
         "id": 2909,
@@ -7277,7 +7277,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Dx[SP]by[SP]2<0004>",
-        "texte_fr": "Augmente temporairement Dexté<0004>"
+        "texte_fr": "Dextérité +2 temporairement."
     },
     {
         "id": 2910,
@@ -7285,7 +7285,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Dx[SP]by[SP]7<0004>",
-        "texte_fr": "Augmente temporairement Dexté<0004>"
+        "texte_fr": "Dextérité +7 temporairement."
     },
     {
         "id": 2911,
@@ -7293,7 +7293,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Dx[SP]by[SP]1<0004>",
-        "texte_fr": "Augmente temporairement Dexté<0004>"
+        "texte_fr": "Dextérité +1 temporairement."
     },
     {
         "id": 2912,
@@ -7301,7 +7301,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Vi[SP]by[SP]1<0004>",
-        "texte_fr": "Augmente temporairement Vital<0004>"
+        "texte_fr": "Vitalité +1 temporairement."
     },
     {
         "id": 2913,
@@ -7309,7 +7309,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]St[SP]by[SP]4<0004>",
-        "texte_fr": "Augmente temporairement Force<0004>"
+        "texte_fr": "Force +4 temporairement."
     },
     {
         "id": 2914,
@@ -7317,7 +7317,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Ag[SP]by[SP]2<0004>",
-        "texte_fr": "Augmente temporairement Agili<0004>"
+        "texte_fr": "Agilité +2 temporairement."
     },
     {
         "id": 2915,
@@ -7325,7 +7325,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Ag[SP]by[SP]3<0004>",
-        "texte_fr": "Augmente temporairement Agili<0004>"
+        "texte_fr": "Agilité +3 temporairement."
     },
     {
         "id": 2916,
@@ -7333,7 +7333,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]St[SP]by[SP]6<0004>",
-        "texte_fr": "Augmente temporairement Force<0004>"
+        "texte_fr": "Force +6 temporairement."
     },
     {
         "id": 2917,
@@ -7341,7 +7341,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Dx[SP]by[SP]5<0004>",
-        "texte_fr": "Augmente temporairement Dexté<0004>"
+        "texte_fr": "Dextérité +5 temporairement."
     },
     {
         "id": 2918,
@@ -7349,7 +7349,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]St[SP]by[SP]1<0004>",
-        "texte_fr": "Augmente temporairement Force<0004>"
+        "texte_fr": "Force +1 temporairement."
     },
     {
         "id": 2919,
@@ -7357,7 +7357,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Dx[SP]by[SP]4<0004>",
-        "texte_fr": "Augmente temporairement Dexté<0004>"
+        "texte_fr": "Dextérité +4 temporairement."
     },
     {
         "id": 2920,
@@ -7365,7 +7365,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Ag[SP]by[SP]8<0004>",
-        "texte_fr": "Augmente temporairement Agili<0004>"
+        "texte_fr": "Agilité +8 temporairement."
     },
     {
         "id": 2921,
@@ -7373,7 +7373,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Dx[SP]by[SP]3<0004>",
-        "texte_fr": "Augmente temporairement Dexté<0004>"
+        "texte_fr": "Dextérité +3 temporairement."
     },
     {
         "id": 2922,
@@ -7381,7 +7381,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]St[SP]by[SP]5<0004>",
-        "texte_fr": "Augmente temporairement Force<0004>"
+        "texte_fr": "Force +5 temporairement."
     },
     {
         "id": 2923,
@@ -7389,7 +7389,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Ag[SP]by[SP]4<0004>",
-        "texte_fr": "Augmente temporairement Agili<0004>"
+        "texte_fr": "Agilité +4 temporairement."
     },
     {
         "id": 2924,
@@ -7397,7 +7397,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Vi[SP]by[SP]4<0004>",
-        "texte_fr": "Augmente temporairement Vital<0004>"
+        "texte_fr": "Vitalité +4 temporairement."
     },
     {
         "id": 2925,
@@ -7405,7 +7405,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Vi[SP]by[SP]3<0004>",
-        "texte_fr": "Augmente temporairement Vital<0004>"
+        "texte_fr": "Vitalité +3 temporairement."
     },
     {
         "id": 2926,
@@ -7413,7 +7413,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Vi[SP]by[SP]8<0004>",
-        "texte_fr": "Augmente temporairement Vital<0004>"
+        "texte_fr": "Vitalité +8 temporairement."
     },
     {
         "id": 2927,
@@ -7421,7 +7421,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]St[SP]by[SP]3<0004>",
-        "texte_fr": "Augmente temporairement Force<0004>"
+        "texte_fr": "Force +3 temporairement."
     },
     {
         "id": 2928,
@@ -7429,7 +7429,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Ag[SP]by[SP]7<0004>",
-        "texte_fr": "Augmente temporairement Agili<0004>"
+        "texte_fr": "Agilité +7 temporairement."
     },
     {
         "id": 2929,
@@ -7437,7 +7437,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]St[SP]by[SP]2<0004>",
-        "texte_fr": "Augmente temporairement Force<0004>"
+        "texte_fr": "Force +2 temporairement."
     },
     {
         "id": 2930,
@@ -7445,7 +7445,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Vi[SP]by[SP]4<0004>",
-        "texte_fr": "Augmente temporairement Vital<0004>"
+        "texte_fr": "Vitalité +4 temporairement."
     },
     {
         "id": 2931,
@@ -7453,7 +7453,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Dx[SP]by[SP]1<0004>",
-        "texte_fr": "Augmente temporairement Dexté<0004>"
+        "texte_fr": "Dextérité +1 temporairement."
     },
     {
         "id": 2932,
@@ -7461,7 +7461,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Vi[SP]by[SP]2<0004>",
-        "texte_fr": "Augmente temporairement Vital<0004>"
+        "texte_fr": "Vitalité +2 temporairement."
     },
     {
         "id": 2933,
@@ -7469,7 +7469,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Temporarily[SP]increases[SP]Ag[SP]by[SP]5<0004>",
-        "texte_fr": "Augmente temporairement Agili<0004>"
+        "texte_fr": "Agilité +5 temporairement."
     },
     {
         "id": 2934,
