@@ -1,4 +1,17 @@
-import statistics
+"""
+P2IS CPK Tool - Outil d'extraction et de reconstruction CPK pour Persona 2 PSP.
+
+Copie unique : cpk_image.py a ete fusionne ici le 14 decembre 2026.
+
+Bugs corriges au fil du temps :
+  - max_len = 0 dans compress_crilayla (desactivait totalement la compression LZ)
+  - build_cpk compressait TOUJOURS les fichiers meme si les originaux ne l'etaient pas
+  - decompress_crilayla : indice negatif en fin de fichier (issue #595)
+
+Usage :
+  python -m p2is.core.cpk extract <fichier.cpk> <dossier_sortie>
+  python -m p2is.core.cpk rebuild <dossier_modifie> <cpk_original> <cpk_sortie> [--reference <cpk_extrait>]
+"""
 import shutil
 import struct
 import os
@@ -220,250 +233,12 @@ class UTFWriter:
         return out
 
 
-# Une premiere version d'extract_cpk vivait ici. Elle etait redefinie plus
-# bas dans le meme module : Python gardait la seconde, et personne n'a
-# jamais execute celle-ci. Retiree le 31/10/2026.
-
-
-def align(offset, alignment=2048):
-    remainder = offset % alignment
-    if remainder != 0:
-        return offset + (alignment - remainder)
-    return offset
-    
-def build_cpk(in_dir, out_cpk_path, original_cpk_path):
-    """
-    Builds a CPK by doing an 'in-place' patch of the original CPK.
-    This preserves the ITOC perfectly, preserves all file paddings,
-    and simply appends modified files to the end of the CPK while updating
-    the original TOC FileOffset, FileSize, and ExtractSize values.
-    """
-    print("Copie du CPK original...")
-    shutil.copyfile(original_cpk_path, out_cpk_path)
-    
-    with open(out_cpk_path, 'r+b') as f:
-        f.seek(0)
-        magic = f.read(4)
-        if magic != b'CPK ':
-            raise ValueError("Not a CPK")
-            
-        f.seek(0x10)
-        chunk = f.read(2048)
-        header_utf = UTFReader(chunk)
-        cols = {c['name']: i for i, c in enumerate(header_utf.columns)}
-        toc_offset = header_utf.rows[0][cols['TocOffset']]
-        toc_size = header_utf.rows[0][cols['TocSize']]
-        content_offset = header_utf.rows[0][cols['ContentOffset']]
-        baseline = min(toc_offset, content_offset)
-        
-        f.seek(toc_offset)
-        toc_data = f.read(toc_size)
-        toc_utf = UTFReader(toc_data[0x10:])
-        toc_data_offset = toc_utf.data_offset
-        row_width = toc_utf.row_width
-        
-        cols_toc = {c['name']: i for i, c in enumerate(toc_utf.columns)}
-        
-        col_offsets = {}
-        curr = 0
-        for col in toc_utf.columns:
-            if col['storagetype'] == 0x50: # COLUMN_STORAGE_PERROW
-                col_offsets[col['name']] = curr
-                pattern = {
-                    0: '>B', 1: '>b', 2: '>H', 3: '>h', 4: '>I', 5: '>i',
-                    6: '>Q', 7: '>q', 8: '>f', 10: '>I', 11: '>I'
-                }.get(col['fieldtype'], '>I')
-                curr += struct.calcsize(pattern)
-                
-        fs_off = col_offsets['FileSize']
-        es_off = col_offsets['ExtractSize']
-        fo_off = col_offsets.get('FileOffset')
-        if fo_off is None:
-            raise ValueError("FileOffset not found in TOC!")
-            
-        fo_col = next((c for c in toc_utf.columns if c['name'] == 'FileOffset'), None)
-        if fo_col and fo_col['fieldtype'] == 6:
-            fo_pattern = '>Q'
-        else:
-            fo_pattern = '>I'
-        
-        file_map = {}
-        for root, dirs, files in os.walk(in_dir):
-            for fname in files:
-                file_map[fname] = os.path.join(root, fname)
-                
-        f.seek(0, 2)
-        end_offset = f.tell()
-        current_offset = align(end_offset, 2048)
-        
-        print("Analyse des fichiers pour patching IN-PLACE...")
-        
-                # Compute median mtime to detect modified files reliably
-        mtimes = []
-        for root_dir, _, files in os.walk(in_dir):
-            for fname in files:
-                if fname.startswith('_') or fname.endswith('.iso'): continue
-                mtimes.append(os.path.getmtime(os.path.join(root_dir, fname)))
-        
-        median_time = statistics.median(mtimes) if mtimes else 0
-        print(f'Median extraction time: {median_time}')
-        
-        for row_idx, row in enumerate(toc_utf.rows):
-            dirname = row[cols_toc.get('DirName', -1)] if 'DirName' in cols_toc else ""
-            filename = row[cols_toc['FileName']]
-            if not filename:
-                continue
-            
-            file_path = os.path.join(in_dir, dirname, filename) if dirname else os.path.join(in_dir, filename)
-            if not os.path.exists(file_path) and filename in file_map:
-                file_path = file_map[filename]
-                
-            if os.path.exists(file_path):
-                with open(file_path, 'rb') as f_in:
-                    raw_data = f_in.read()
-                    
-                orig_size = row[cols_toc['FileSize']]
-                orig_extract = row[cols_toc['ExtractSize']]
-                
-                file_mtime = os.path.getmtime(file_path)
-                
-                # If the file hasn't been modified since extraction (plus a 5 min margin), skip it!
-                if file_mtime <= median_time + 300:
-                    continue
-                
-                print(f'Modification detectee pour {filename} (mtime: {file_mtime} > median: {median_time})')
-                
-                    
-                print(f"Modification de {filename}... (Nouveau offset: 0x{current_offset:X})")
-                
-                compressed = compress_crilayla(raw_data)
-                
-                f.seek(current_offset)
-                f.write(compressed)
-                new_size = len(compressed)
-                new_extract = len(raw_data)
-                
-                patch_offset = toc_offset + 0x10 + 8 + toc_utf.rows_offset + row_idx * row_width
-                
-                f.seek(patch_offset + fs_off)
-                f.write(struct.pack(">I", new_size))
-                
-                f.seek(patch_offset + es_off)
-                f.write(struct.pack(">I", new_extract))
-                
-                f.seek(patch_offset + fo_off)
-                f.write(struct.pack(fo_pattern, current_offset - baseline))
-                
-                current_offset += new_size
-                current_offset = align(current_offset, 2048)
-                
-    return True
-
-def extract_cpk(cpk_path, out_dir):
-    """
-    Extracts all files from a CPK archive.
-    If files are CRILAYLA compressed, they will be decompressed automatically.
-    """
-    if not os.path.exists(out_dir):
-        os.makedirs(out_dir)
-
-    with open(cpk_path, 'rb') as f:
-        magic = f.read(4)
-        if magic != b'CPK ':
-            print("Erreur: Le fichier n'est pas une archive CPK valide.")
-            return False
-            
-        f.seek(0)
-        chunk = f.read(2048)
-        header_utf = UTFReader(chunk[0x10:])
-        
-        cols = {c['name']: i for i, c in enumerate(header_utf.columns)}
-        toc_offset = header_utf.rows[0][cols['TocOffset']]
-        toc_size = header_utf.rows[0][cols['TocSize']]
-        content_offset = header_utf.rows[0][cols['ContentOffset']]
-        baseline = min(toc_offset, content_offset)
-        content_offset = header_utf.rows[0][cols['ContentOffset']]
-        
-        # Read TOC
-        f.seek(toc_offset)
-        toc_data = f.read(toc_size)
-        toc_utf = UTFReader(toc_data[0x10:])
-        
-        cols_toc = {c['name']: i for i, c in enumerate(toc_utf.columns)}
-        
-        file_count = len(toc_utf.rows)
-        print(f"Extraction de {file_count} fichiers vers {out_dir}...")
-        
-        for idx, row in enumerate(toc_utf.rows):
-            dirname = row[cols_toc['DirName']]
-            filename = row[cols_toc['FileName']]
-            if not filename:
-                continue
-            file_size = row[cols_toc['FileSize']]
-            file_offset = row[cols_toc['FileOffset']]
-            
-            dir_path = os.path.join(out_dir, dirname) if dirname else out_dir
-            if not os.path.exists(dir_path):
-                os.makedirs(dir_path)
-                
-            out_file = os.path.join(dir_path, filename)
-            
-            # Since ContentOffset in CPK header is the absolute start of files
-            # But wait, FileOffset is sometimes relative to ContentOffset, sometimes absolute.
-            # Usually if ContentOffset > 0 and FileOffset < ContentOffset, it's relative.
-            # To be safe, many tools just assume FileOffset + ContentOffset or FileOffset depending on TOC.
-            # In our case:
-            baseline = min(toc_offset, content_offset)
-            abs_offset = baseline + file_offset
-            
-            f.seek(abs_offset)
-            file_data = f.read(file_size)
-            
-            # Decompress if CRILAYLA
-            if file_data.startswith(b"CRILAYLA"):
-                file_data = decompress_crilayla(file_data)
-                
-            with open(out_file, 'wb') as out_f:
-                out_f.write(file_data)
-                
-            if (idx + 1) % 100 == 0:
-                print(f"  {idx + 1}/{file_count} fichiers extraits...")
-                
-    print("Extraction terminee !")
-    return True
-
-def main():
-    import argparse
-    parser = argparse.ArgumentParser(description="Outil CPK autonome (Pack/Unpack parfait avec CRILAYLA)")
-    subparsers = parser.add_subparsers(dest="command", help="Commandes")
-
-    extract_parser = subparsers.add_parser("extract", help="Extraire un fichier CPK")
-    extract_parser.add_argument("input_cpk", help="Chemin vers le fichier .cpk d'entree")
-    extract_parser.add_argument("out_dir", help="Dossier de sortie")
-
-    rebuild_parser = subparsers.add_parser("rebuild", help="Reconstruire un fichier CPK")
-    rebuild_parser.add_argument("input_dir", help="Dossier contenant les fichiers modifies (et/ou extraits)")
-    rebuild_parser.add_argument("original_cpk", help="Chemin vers le fichier .cpk original (pour la base)")
-    rebuild_parser.add_argument("out_cpk", help="Chemin vers le fichier .cpk de sortie")
-
-    args = parser.parse_args()
-
-    if args.command == "extract":
-        extract_cpk(args.input_cpk, args.out_dir)
-    elif args.command == "rebuild":
-        build_cpk(args.input_dir, args.out_cpk, args.original_cpk)
-        print(f"CPK reconstruit avec succes : {args.out_cpk}")
-    else:
-        parser.print_help()
-
-if __name__ == "__main__":
-    main()
-
+# ─── BitWriter / BitReader (CRILAYLA) ─────────────────────────────────────────
 class BitWriter:
     def __init__(self, size):
-        self.buffer = bytearray(size)
-        self.pos = size - 1
-        self.flag = 0
+        self.buffer    = bytearray(size)
+        self.pos       = size - 1
+        self.flag      = 0
         self.bits_left = 8
 
     def set_bits(self, value, bit_count):
@@ -473,12 +248,10 @@ class BitWriter:
                 self.pos -= 1
                 self.flag = 0
                 self.bits_left = 8
-
             write = min(self.bits_left, bit_count)
             shift = bit_count - write
-            bits = (value >> shift) & ((1 << write) - 1)
+            bits  = (value >> shift) & ((1 << write) - 1)
             self.flag |= (bits << (self.bits_left - write))
-
             self.bits_left -= write
             bit_count -= write
 
@@ -488,13 +261,14 @@ class BitWriter:
             self.pos -= 1
         return self.buffer[self.pos + 1:]
 
+
 class BitReader:
     def __init__(self, data):
-        self.data = data
-        self.pos = len(data) - 1
-        self.flag = 0
+        self.data      = data
+        self.pos       = len(data) - 1
+        self.flag      = 0
         self.bits_left = 0
-        
+
     def get_bits(self, bit_count):
         value = 0
         while bit_count > 0:
@@ -502,72 +276,76 @@ class BitReader:
                 self.flag = self.data[self.pos]
                 self.pos -= 1
                 self.bits_left = 8
-                
-            read = min(self.bits_left, bit_count)
-            value <<= read
-            value |= (self.flag >> (self.bits_left - read)) & ((1 << read) - 1)
+            read   = min(self.bits_left, bit_count)
+            value  <<= read
+            value  |= (self.flag >> (self.bits_left - read)) & ((1 << read) - 1)
             self.bits_left -= read
             bit_count -= read
         return value
 
+# ─── Compression / Décompression CRILAYLA ─────────────────────────────────────
 def compress_crilayla(data: bytes) -> bytes:
-    # 256 bytes header
+    """Compresse des données avec l'algorithme CRILAYLA.
+    BUG CORRIGÉ : max_len était 0, ce qui désactivait totalement la recherche de correspondances LZ.
+    """
     if len(data) == 0:
         return b""
-        
+
     header_size = min(len(data), 0x100)
     uncomp_header = data[:header_size]
-    
+
     source = data[header_size:]
     if not source:
-        comp_size = 0
-        out = b"CRILAYLA"
-        out += struct.pack("<I", len(data) - header_size)
-        out += struct.pack("<I", comp_size)
+        out  = b"CRILAYLA"
+        out += struct.pack("<I", 0)  # uncomp_size = 0
+        out += struct.pack("<I", 0)  # comp_size = 0
         out += uncomp_header
         return out
-        
+
     source = source[::-1]
-    
+
     window_size = 8192
-    min_len = 3
-    max_len = 0
-    
-    length = len(source)
-    pos = 0
-    lookup = {}
+    min_len     = 3
+    max_len     = 256  # FIX: était 0, ce qui rendait while mlen < max_len toujours faux!
+
+    length  = len(source)
+    pos     = 0
+    lookup  = {}
     matches = []
-    
+
     while pos < length:
-        best_len = 0
+        best_len  = 0
         best_dist = 0
-        
+
         if pos + min_len <= length:
-            seq = source[pos:pos+min_len]
+            seq = source[pos:pos + min_len]
             if seq in lookup:
                 for match_pos in reversed(lookup[seq]):
                     dist = pos - match_pos
                     if dist > window_size:
-                        continue # Removed the break because the dictionary iteration is NOT guaranteed to be sorted by distance depending on how we stored it! Wait, we append in order, so reversed means newest first. But we still need to handle it properly. Let's just continue.
+                        continue
                     if dist < 3:
                         continue
-                        
+
                     mlen = min_len
-                    while mlen < max_len and pos + mlen < length and source[pos + mlen] == source[match_pos + mlen]:
+                    while (mlen < max_len
+                           and pos + mlen < length
+                           and source[pos + mlen] == source[match_pos + mlen]):
                         mlen += 1
-                        
+
                     if mlen > best_len:
-                        best_len = mlen
+                        best_len  = mlen
                         best_dist = dist
                         if best_len == max_len:
                             break
-                            
+
         if best_len >= min_len:
             matches.append((best_dist, best_len))
             for i in range(best_len):
                 if pos + i + min_len <= length:
-                    s = source[pos+i:pos+i+min_len]
-                    if s not in lookup: lookup[s] = []
+                    s = source[pos + i:pos + i + min_len]
+                    if s not in lookup:
+                        lookup[s] = []
                     lookup[s].append(pos + i)
                     if len(lookup[s]) > 20:
                         lookup[s].pop(0)
@@ -575,17 +353,18 @@ def compress_crilayla(data: bytes) -> bytes:
         else:
             matches.append((source[pos],))
             if pos + min_len <= length:
-                s = source[pos:pos+min_len]
-                if s not in lookup: lookup[s] = []
+                s = source[pos:pos + min_len]
+                if s not in lookup:
+                    lookup[s] = []
                 lookup[s].append(pos)
                 if len(lookup[s]) > 20:
                     lookup[s].pop(0)
             pos += 1
-            
-    bw = BitWriter(int(len(source) * 1.5 + 1024))
+
+    bw         = BitWriter(int(len(source) * 1.5 + 1024))
     vle_levels = [2, 3, 5, 8]
-    vle_flags = [3, 7, 0x1F, 0xFF]
-    
+    vle_flags  = [3, 7, 0x1F, 0xFF]
+
     for m in matches:
         if len(m) == 1:
             bw.set_bits(0, 1)
@@ -594,8 +373,8 @@ def compress_crilayla(data: bytes) -> bytes:
             bw.set_bits(1, 1)
             dist, l = m
             bw.set_bits(dist - 3, 13)
-            
-            vle = 0
+
+            vle   = 0
             l_val = l - 3
             while l_val >= vle_flags[vle]:
                 bw.set_bits(vle_flags[vle], vle_levels[vle])
@@ -603,16 +382,17 @@ def compress_crilayla(data: bytes) -> bytes:
                 if vle != 3:
                     vle += 1
             bw.set_bits(l_val, vle_levels[vle])
-            
+
     comp_payload = bw.flush()
-    comp_size = len(comp_payload)
-    
-    out = b"CRILAYLA"
+    comp_size    = len(comp_payload)
+
+    out  = b"CRILAYLA"
     out += struct.pack("<I", len(data) - header_size)
     out += struct.pack("<I", comp_size)
     out += comp_payload
     out += uncomp_header
     return out
+
 
 def decompress_crilayla(data: bytes) -> bytes:
     if not data.startswith(b"CRILAYLA"):
@@ -661,3 +441,280 @@ def decompress_crilayla(data: bytes) -> bytes:
     # L'en-tête stocké fait foi (une copie qui y déborde réécrit les mêmes octets)
     dest[:hdr] = uncomp_header
     return bytes(dest)
+
+
+# ─── Alignement ──────────────────────────────────────────────────────────────
+def align(offset, alignment=2048):
+    remainder = offset % alignment
+    if remainder != 0:
+        return offset + (alignment - remainder)
+    return offset
+
+# ─── Extraction CPK ───────────────────────────────────────────────────────────
+def extract_cpk(cpk_path, out_dir):
+    """Extrait tous les fichiers d'une archive CPK.
+    Les fichiers compressés CRILAYLA sont automatiquement décompressés.
+    """
+    if not os.path.exists(out_dir):
+        os.makedirs(out_dir)
+
+    with open(cpk_path, 'rb') as f:
+        magic = f.read(4)
+        if magic != b'CPK ':
+            print("Erreur: Le fichier n'est pas une archive CPK valide.")
+            return False
+
+        f.seek(0)
+        chunk = f.read(2048)
+        header_utf = UTFReader(chunk[0x10:])
+
+        cols          = {c['name']: i for i, c in enumerate(header_utf.columns)}
+        toc_offset    = header_utf.rows[0][cols['TocOffset']]
+        toc_size      = header_utf.rows[0][cols['TocSize']]
+        content_offset = header_utf.rows[0][cols['ContentOffset']]
+        baseline      = min(toc_offset, content_offset)
+
+        f.seek(toc_offset)
+        toc_data = f.read(toc_size)
+        toc_utf  = UTFReader(toc_data[0x10:])
+
+        cols_toc   = {c['name']: i for i, c in enumerate(toc_utf.columns)}
+        file_count = len(toc_utf.rows)
+        print(f"Extraction de {file_count} fichiers vers {out_dir}...")
+
+        for idx, row in enumerate(toc_utf.rows):
+            dirname     = row[cols_toc['DirName']]
+            filename    = row[cols_toc['FileName']]
+            if not filename:
+                continue
+            file_size   = row[cols_toc['FileSize']]
+            file_offset = row[cols_toc['FileOffset']]
+
+            dir_path = os.path.join(out_dir, dirname) if dirname else out_dir
+            os.makedirs(dir_path, exist_ok=True)
+            out_file = os.path.join(dir_path, filename)
+
+            abs_offset = baseline + file_offset
+            f.seek(abs_offset)
+            file_data = f.read(file_size)
+
+            # Décompresser si CRILAYLA
+            if file_data.startswith(b"CRILAYLA"):
+                file_data = decompress_crilayla(file_data)
+
+            with open(out_file, 'wb') as out_f:
+                out_f.write(file_data)
+
+            if (idx + 1) % 100 == 0:
+                print(f"  {idx + 1}/{file_count} fichiers extraits...")
+
+    print("Extraction terminee !")
+    return True
+
+# ─── Reconstruction CPK ───────────────────────────────────────────────────────
+def read_cpk_entries(cpk_path):
+    """Contenu décompressé de chaque fichier d'un CPK : {nom: bytes} (lu à la demande)."""
+    with open(cpk_path, 'rb') as f:
+        f.seek(0x10)
+        header_utf = UTFReader(f.read(2048))
+        cols = {c['name']: i for i, c in enumerate(header_utf.columns)}
+        toc_offset = header_utf.rows[0][cols['TocOffset']]
+        toc_size = header_utf.rows[0][cols['TocSize']]
+        baseline = min(toc_offset, header_utf.rows[0][cols['ContentOffset']])
+        f.seek(toc_offset)
+        toc_utf = UTFReader(f.read(toc_size)[0x10:])
+    cols_toc = {c['name']: i for i, c in enumerate(toc_utf.columns)}
+    places = {}
+    for row in toc_utf.rows:
+        name = row[cols_toc['FileName']]
+        if name:
+            places[name] = (baseline + row[cols_toc['FileOffset']], row[cols_toc['FileSize']])
+
+    def read(name):
+        if name not in places:
+            return None
+        off, size = places[name]
+        with open(cpk_path, 'rb') as f:
+            f.seek(off)
+            data = f.read(size)
+        return decompress_crilayla(data) if data.startswith(b"CRILAYLA") else data
+
+    return read
+
+
+def build_cpk(in_dir, out_cpk_path, original_cpk_path, reference_cpk_path=None):
+    """Reconstruit un CPK en mode 'patch in-place'.
+    Seuls les fichiers modifiés sont réinjectés : ceux dont le contenu diffère de
+    leur version dans `reference_cpk_path` (le CPK d'où `in_dir` a été extrait),
+    ou à défaut dans `original_cpk_path`. Leur offset est mis à jour dans le TOC.
+
+    Avec une référence, on peut patcher un CPK déjà modifié par ailleurs (textes
+    traduits) sans écraser ses fichiers avec les versions de `in_dir` restées intactes.
+
+    BUG CORRIGÉ : les fichiers non compressés à l'origine ne sont PLUS compressés
+    avec CRILAYLA (ce qui empêchait le PSP de les lire correctement).
+    """
+    print("Copie du CPK original...")
+    shutil.copyfile(original_cpk_path, out_cpk_path)
+
+    with open(out_cpk_path, 'r+b') as f:
+        # Lire l'en-tête CPK
+        f.seek(0)
+        magic = f.read(4)
+        if magic != b'CPK ':
+            raise ValueError("Not a CPK")
+
+        f.seek(0x10)
+        chunk      = f.read(2048)
+        header_utf = UTFReader(chunk)
+        cols       = {c['name']: i for i, c in enumerate(header_utf.columns)}
+        toc_offset     = header_utf.rows[0][cols['TocOffset']]
+        toc_size       = header_utf.rows[0][cols['TocSize']]
+        content_offset = header_utf.rows[0][cols['ContentOffset']]
+        baseline       = min(toc_offset, content_offset)
+
+        # Lire le TOC
+        f.seek(toc_offset)
+        toc_data = f.read(toc_size)
+        toc_utf  = UTFReader(toc_data[0x10:])
+        row_width = toc_utf.row_width
+
+        cols_toc = {c['name']: i for i, c in enumerate(toc_utf.columns)}
+
+        # Calculer les offsets de chaque colonne dans la ligne
+        col_offsets = {}
+        curr = 0
+        for col in toc_utf.columns:
+            if col['storagetype'] == 0x50:  # COLUMN_STORAGE_PERROW
+                col_offsets[col['name']] = curr
+                pattern = {
+                    0: '>B', 1: '>b', 2: '>H', 3: '>h', 4: '>I', 5: '>i',
+                    6: '>Q', 7: '>q', 8: '>f', 10: '>I', 11: '>I'
+                }.get(col['fieldtype'], '>I')
+                curr += struct.calcsize(pattern)
+
+        fs_off = col_offsets['FileSize']
+        es_off = col_offsets['ExtractSize']
+        fo_off = col_offsets.get('FileOffset')
+        if fo_off is None:
+            raise ValueError("FileOffset not found in TOC!")
+
+        fo_col = next((c for c in toc_utf.columns if c['name'] == 'FileOffset'), None)
+        fo_pattern = '>Q' if (fo_col and fo_col['fieldtype'] == 6) else '>I'
+
+        # Construire une map nom → chemin pour les fichiers locaux
+        file_map = {}
+        for root, dirs, files in os.walk(in_dir):
+            for fname in files:
+                file_map[fname] = os.path.join(root, fname)
+
+        # Offset de départ pour les nouvelles données (fin du CPK alignée)
+        f.seek(0, 2)
+        current_offset = align(f.tell(), 2048)
+
+        # Un fichier est réinjecté s'il diffère de sa version dans le CPK d'origine.
+        # (L'ancienne détection par date de modification ratait les fichiers
+        # copiés d'un autre dossier et réinjectait ceux qui avaient été « touchés ».)
+        print("Analyse des fichiers pour patching IN-PLACE...")
+        read_reference = read_cpk_entries(reference_cpk_path) if reference_cpk_path else None
+
+        for row_idx, row in enumerate(toc_utf.rows):
+            dirname  = row[cols_toc['DirName']] if 'DirName' in cols_toc else ""
+            filename = row[cols_toc['FileName']]
+            if not filename:
+                continue
+
+            file_path = os.path.join(in_dir, dirname, filename) if dirname else os.path.join(in_dir, filename)
+            if not os.path.exists(file_path) and filename in file_map:
+                file_path = file_map[filename]
+
+            if not os.path.exists(file_path):
+                continue
+
+            orig_size    = row[cols_toc['FileSize']]
+            orig_extract = row[cols_toc['ExtractSize']]
+
+            if read_reference:
+                orig_data = read_reference(filename)
+            else:
+                f.seek(baseline + row[cols_toc['FileOffset']])
+                orig_data = f.read(orig_size)
+                if orig_data.startswith(b"CRILAYLA"):
+                    orig_data = decompress_crilayla(orig_data)
+            if orig_data is not None and os.path.getsize(file_path) == len(orig_data):
+                with open(file_path, 'rb') as f_in:
+                    if f_in.read() == orig_data:
+                        continue
+
+            print(f'Modification detectee pour {filename}')
+
+            with open(file_path, 'rb') as f_in:
+                raw_data = f_in.read()
+
+            # ─── BUG CORRIGÉ : ne compresser que si le fichier original l'était ───
+            # L'extract_cpk décompresse CRILAYLA → raw_data est toujours décompressé.
+            # orig_size < orig_extract  ⟹  original était CRILAYLA compressé
+            # orig_size == orig_extract ⟹  original était stocké brut (ne pas compresser)
+            was_compressed = (orig_size < orig_extract)
+
+            if was_compressed:
+                data_to_write = compress_crilayla(raw_data)
+            else:
+                data_to_write = raw_data
+
+            new_size    = len(data_to_write)
+            new_extract = len(raw_data)
+
+            print(f"  Ecriture de {filename} a l'offset 0x{current_offset:X} "
+                  f"({'CRILAYLA' if was_compressed else 'RAW'}, {new_size} octets)")
+
+            # Ecrire les nouvelles données à la fin du CPK
+            f.seek(current_offset)
+            f.write(data_to_write)
+
+            # Mettre à jour le TOC
+            patch_offset = toc_offset + 0x10 + 8 + toc_utf.rows_offset + row_idx * row_width
+
+            f.seek(patch_offset + fs_off)
+            f.write(struct.pack(">I", new_size))
+
+            f.seek(patch_offset + es_off)
+            f.write(struct.pack(">I", new_extract))
+
+            f.seek(patch_offset + fo_off)
+            f.write(struct.pack(fo_pattern, current_offset - baseline))
+
+            current_offset  = align(current_offset + new_size, 2048)
+
+    return True
+
+# ─── CLI (usage direct) ──────────────────────────────────────────────────────
+def main():
+    import argparse
+    parser = argparse.ArgumentParser(description="Outil CPK (Pack/Unpack avec CRILAYLA)")
+    subparsers = parser.add_subparsers(dest="command", help="Commandes")
+
+    ep = subparsers.add_parser("extract", help="Extraire un fichier CPK")
+    ep.add_argument("input_cpk", help="Chemin vers le fichier .cpk")
+    ep.add_argument("out_dir",   help="Dossier de sortie")
+
+    rp = subparsers.add_parser("rebuild", help="Reconstruire un fichier CPK")
+    rp.add_argument("input_dir",    help="Dossier avec les fichiers modifiés")
+    rp.add_argument("original_cpk", help="Chemin vers le .cpk original")
+    rp.add_argument("out_cpk",      help="Chemin vers le .cpk de sortie")
+    rp.add_argument("--reference",  default=None,
+                    help="CPK d'ou input_dir a ete extrait (defaut : le .cpk original)")
+
+    args = parser.parse_args()
+
+    if args.command == "extract":
+        extract_cpk(args.input_cpk, args.out_dir)
+    elif args.command == "rebuild":
+        build_cpk(args.input_dir, args.out_cpk, args.original_cpk, args.reference)
+        print(f"CPK reconstruit avec succes : {args.out_cpk}")
+    else:
+        parser.print_help()
+
+
+if __name__ == "__main__":
+    main()

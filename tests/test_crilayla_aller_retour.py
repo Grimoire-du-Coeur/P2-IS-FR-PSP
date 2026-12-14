@@ -9,8 +9,7 @@ import random
 import pytest
 
 from p2is.core.compression import crilayla_compress
-from p2is.core.cpk import decompress_crilayla
-from p2is.core.cpk_image import decompress_crilayla as decompress_image
+from p2is.core.cpk import compress_crilayla, decompress_crilayla
 
 random.seed(595)
 CAS = {
@@ -23,7 +22,15 @@ CAS = {
 
 
 @pytest.mark.parametrize("nom", CAS)
-@pytest.mark.parametrize("decode", [decompress_crilayla, decompress_image])
-def test_aller_retour(nom, decode):
+def test_aller_retour(nom):
     data = CAS[nom]
-    assert decode(crilayla_compress(data, header_size=256)) == data
+    assert decompress_crilayla(crilayla_compress(data, header_size=256)) == data
+
+
+CAS_CPK = {**CAS, "abc": b"abc", "256_zeros": bytes(256), "vide": b""}
+
+
+@pytest.mark.parametrize("nom", CAS_CPK)
+def test_aller_retour_cpk(nom):
+    data = CAS_CPK[nom]
+    assert decompress_crilayla(compress_crilayla(data)) == data

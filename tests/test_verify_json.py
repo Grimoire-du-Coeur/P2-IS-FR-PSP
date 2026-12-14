@@ -112,3 +112,46 @@ def test_eboot_balise_perdue_reste_signalee(tmp_path):
     ], nom="EBOOT_decoupe/EBOOT_Part9.json")
     erreurs, avertissements = verifier_fichier(chemin)
     assert erreurs or avertissements
+
+
+def _eboot(tmp_path, orig, fr, dossier="EBOOT_decoupe"):
+    chemin = tmp_path / dossier / "x.json"
+    chemin.parent.mkdir()
+    chemin.write_text(
+        json.dumps([{"id": 1, "texte_orig": orig, "texte_fr": fr}], ensure_ascii=False),
+        encoding="utf-8",
+    )
+    return str(chemin)
+
+
+def test_eboot_balise_structure_perdue_bloque(tmp_path):
+    erreurs, _ = verifier_fichier(_eboot(tmp_path, "Hi<FF11>there<FF03>", "Salut toi<FF03>"))
+
+    assert len(erreurs) == 1
+    assert "FF11" in erreurs[0]
+
+
+def test_eboot_ff03_final_perdu_bloque(tmp_path):
+    erreurs, _ = verifier_fichier(_eboot(tmp_path, "Hi<FF03>there<FF03>", "Salut<FF03>toi"))
+
+    assert len(erreurs) == 1
+    assert "FF03" in erreurs[0]
+
+
+def test_eboot_ponctuation_regeneree_acceptee(tmp_path):
+    erreurs, _ = verifier_fichier(_eboot(tmp_path, "Mr<0004>[SP]Tomi", "M. Tomi"))
+
+    assert erreurs == []
+
+
+def test_eboot_reflux_ff03_internes_accepte(tmp_path):
+    erreurs, _ = verifier_fichier(_eboot(tmp_path, "A<FF03>B<FF03>C<FF03>", "A B<FF03>C<FF03>"))
+
+    assert erreurs == []
+
+
+def test_non_eboot_perte_ignoree_par_la_nouvelle_regle(tmp_path):
+    erreurs, _ = verifier_fichier(_eboot(tmp_path, "Hi<FF11>there<FF03>", "Salut toi<FF03>", dossier="autre"))
+
+    assert erreurs == []
+

@@ -196,6 +196,24 @@ pip install -r requirements.txt    # dépendances des ateliers
 pip install -e .                   # le noyau p2is seul
 ```
 
+Les ateliers n'écoutent que sur `127.0.0.1`. Leurs serveurs n'acceptent que les pages
+venues de leur propre port sur `http://localhost` et `http://127.0.0.1`, plus les ports
+Vite 5173 (`npm run dev`) et 4173 (`vite preview`) pour l'Audio Lab. Pour autoriser une
+autre origine, listez-la (origine complète, séparée par des virgules ou des espaces)
+dans `P2IS_LABS_CORS_ORIGINS` avant de lancer l'atelier :
+
+```bat
+set P2IS_LABS_CORS_ORIGINS=http://localhost:3000
+```
+
+```powershell
+$env:P2IS_LABS_CORS_ORIGINS = "http://localhost:3000"
+```
+
+Le joker `*` (comme `null`, un chemin ou un schéma autre que http/https) est refusé avec un
+avertissement ; l'atelier démarre quand même. Ajouter une origine du réseau local
+n'expose pas l'API : les serveurs restent sur `127.0.0.1`.
+
 <details>
 <summary><b>labs/tool</b> : l'atelier de traduction &nbsp;·&nbsp; <code>FastAPI</code> &nbsp;·&nbsp; port 8000</summary>
 

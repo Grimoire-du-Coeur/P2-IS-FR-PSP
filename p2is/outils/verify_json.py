@@ -4,8 +4,10 @@
 Vérifie l'intégrité des fichiers JSON modifiés lors d'une Pull Request :
   1. Validité de l'encodage UTF-8 et syntaxe JSON stricte.
   2. Structure correcte des entrées (liste de dictionnaires avec 'id').
-  3. Intégrité des balises de contrôle ([SP], [E1], <...>, etc.) sur les entrées modifiées.
-  4. Signalement des dépassements de taille éventuels.
+  3. Équilibre des balises de contrôle ([SP], [E1], <...>, etc.) par rapport à l'original,
+     sur les entrées modifiées.
+  4. EBOOT : balises de structure (<FF11>, <FF03> final...) perdues par rapport à
+     l'original (voir balises_de_structure dans p2is.parsers.eboot_parser).
 
 Code de sortie :
   - 0 : Succès (fichiers valides, aucune régression ou corruption de balises).
@@ -34,6 +36,7 @@ import sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))))
 
 from p2is import RACINE as _RACINE  # noqa: E402
+from p2is.parsers.eboot_parser import balises_de_structure  # noqa: E402
 
 RACINE = str(_RACINE)
 
@@ -183,6 +186,33 @@ def verifier_fichier(chemin_fichier):
                     erreurs_bloquantes.append(msg)
                 else:
                     avertissements.append(f"[Pré-existant] {msg}")
+
+            # EBOOT : une balise de structure supprimée du français n'est vue
+            # par aucun des contrôles de chevrons ci-dessus. Bloquent :
+            #  (a) tout code de structure autre que <FF03> moins nombreux ;
+            #  (b) un <FF03> final de l'original absent du français.
+            # Ne bloquent pas :
+            #  - les codes de ponctuation (exclus par balises_de_structure) :
+            #    l'encodeur les régénère depuis la ponctuation tapée ;
+            #  - le nombre de <FF03> internes : le recoupage des lignes le
+            #    change légitimement (275 entrées livrées) ;
+            #  - les codes ajoutés : 53 entrées écrivent des codes de glyphes
+            #    (<0061>, <0044>...) en balises à dessein.
+            if eboot and champ == "texte_fr" and reference and reference != val:
+                perdues = []
+                avant = balises_de_structure(reference)
+                apres = balises_de_structure(val)
+                for balise, n in sorted(avant.items()):
+                    if balise != "<FF03>" and apres[balise] < n:
+                        perdues.append(f"{balise} x{n - apres[balise]}")
+                if reference.rstrip().endswith("<FF03>") and not val.rstrip().endswith("<FF03>"):
+                    perdues.append("<FF03> final")
+                if perdues:
+                    msg = f"{nom_rel} (id {ident}, texte_fr): Balise(s) EBOOT perdue(s) : {', '.join(perdues)}"
+                    if is_modified:
+                        erreurs_bloquantes.append(msg)
+                    else:
+                        avertissements.append(f"[Pré-existant] {msg}")
 
     return erreurs_bloquantes, avertissements
 

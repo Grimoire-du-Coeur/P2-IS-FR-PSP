@@ -69,6 +69,9 @@ Le fichier est découpé en 7 parties (~1 000 entrées chacune) dans le dossier 
 > de l'extracteur : des octets binaires qui contenaient par hasard les lettres `NPC`.
 > Elles sont volontairement laissées vides, pour que l'injecteur les ignore.
 
+- Conservez chaque balise `<XXXX>` du texte source, sauf la ponctuation (`<0003>`, `<0004>`, `<0006>` à `<0009>`), ainsi que le `<FF03>` final.
+- La CI (`verify_json`) bloque toute entrée modifiée qui perd l'un de ces codes. Détails dans `docs/DEVELOPER.md`.
+
 > [!TIP]
 > Ce tableau se périme vite. Les chiffres à jour sont recalculés depuis `traduction/`
 > par `python docs/assets/generer_progression.py`, et affichés dans le README.

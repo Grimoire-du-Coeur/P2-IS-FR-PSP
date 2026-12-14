@@ -11,3 +11,8 @@ npm run build
 
 Tous les textes affichés sont dans `src/dict.js` (FR et EN) et passent par `t('clé')`.
 Une chaîne écrite en dur dans un composant ne change pas de langue avec le bouton FR/EN.
+
+Le serveur n'accepte que des origines connues (CORS). `npm run dev` (port 5173) et
+`vite preview` (port 4173) fonctionnent sans réglage. Pour un autre port ou un autre hôte,
+ajoutez l'origine complète dans la variable d'environnement `P2IS_LABS_CORS_ORIGINS`
+(voir le README principal, section « La chaîne d'outils »).

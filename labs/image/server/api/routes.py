@@ -3,7 +3,7 @@ from pydantic import BaseModel
 from pathlib import Path
 from labs.image.server.core.image_format import scan_bin_for_gims, extract_gim_entry, parse_gim, render_gim, inject_gim_into_bin
 from labs.image.server.core.iso_images import extract_cpk_from_iso
-from p2is.core.cpk_image import extract_cpk
+from p2is.core.cpk import extract_cpk
 import tkinter as tk
 from tkinter import filedialog
 import os

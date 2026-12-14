@@ -31,34 +31,78 @@ def decode_char(v):
     return ('CTRL', f'<{v:04X}>')
 
 import unicodedata
+from collections import Counter
+
+# Mapping de la ponctuation vers les codes de la police des menus, pour eviter
+# les problemes de font corrompue/decalee dans l'EBOOT.
+PONCTUATION = {
+    '.': 0x0004,
+    ',': 0x0003,
+    '?': 0x0008,
+    '!': 0x0009,
+    '-': 0x003C,
+    # Codes relevés dans les textes anglais d'origine de l'EBOOT : la police
+    # des menus est décalée (0x28 = guillemet, 0x29 = « ( », 0x2A = « ) »,
+    # 0x3B = « / »). Les anciennes valeurs affichaient « "Nostalgie( ».
+    "'": 0x0026,
+    '"': 0x0028,
+    ':': 0x0006,
+    ';': 0x0007,
+    '/': 0x003B,
+    '(': 0x0029,
+    ')': 0x002A,
+    '[': 0x005B,
+    ']': 0x005D,
+}
+
+# Codes de ponctuation que le décodeur lit comme des balises (<0004> = « . »...).
+# L'encodeur les régénère depuis la ponctuation tapée : les perdre dans une
+# traduction n'est donc pas une perte de balise.
+CODES_PONCTUATION = frozenset(v for v in PONCTUATION.values() if decode_char(v)[0] == 'CTRL')
+
+# Balise du JSON : <XXXX> (code brut) ou <SXXXX> (code Shift-JIS non décodable).
+BALISE = re.compile(r'<S?[0-9A-F]{4}>')
+
+
+def balises_de_structure(texte):
+    """Compte les balises d'un texte, hors celles de ponctuation.
+
+    Renvoie un Counter {balise: occurrences}. Le préfixe « S » ne change que
+    la façon de lire le code (Shift-JIS), pas sa valeur : <SXXXX> est écrit tel
+    quel sur 2 octets par l'encodeur, comme <XXXX>. On compare donc le code
+    numérique pour exclure la ponctuation, et on garde la balise telle qu'écrite
+    comme clé."""
+    return Counter(b for b in BALISE.findall(texte or '')
+                   if int(b.strip('<>').lstrip('S'), 16) not in CODES_PONCTUATION)
+
+
+def ajuster_au_slot(encode, taille):
+    """Fait tenir un texte encodé dans `taille` octets en sacrifiant des lettres.
+
+    L'encodeur émet des unités de 2 octets big-endian. Si le texte déborde, on
+    retire les unités « CHAR » en partant de la fin (les balises, dont la fin de
+    ligne <FF03> dont le sens est seulement supposé, ne sont jamais retirées).
+    S'il ne reste aucun caractère à retirer, coupe franche en dernier recours.
+    Le résultat fait au plus `taille` octets et une longueur paire."""
+    taille -= taille % 2
+    if len(encode) <= taille:
+        return encode
+    unites = [encode[i:i + 2] for i in range(0, len(encode) - len(encode) % 2, 2)]
+    while len(unites) * 2 > taille:
+        for k in range(len(unites) - 1, -1, -1):
+            if decode_char(struct.unpack('>H', unites[k])[0])[0] == 'CHAR':
+                del unites[k]
+                break
+        else:
+            return b''.join(unites)[:taille]
+    return b''.join(unites)
 
 def encode_char(c):
     if c == '\n': return 0x000A
     if c in (' ', '\xA0', '\u3000'): return 0x8140
     
-    # Mapping de la ponctuation vers Shift-JIS Full-Width 
-    # pour eviter les problemes de font corrompue/decalee dans l'EBOOT
-    punct_map = {
-        '.': 0x0004,
-        ',': 0x0003,
-        '?': 0x0008,
-        '!': 0x0009,
-        '-': 0x003C,
-        # Codes relevés dans les textes anglais d'origine de l'EBOOT : la police
-        # des menus est décalée (0x28 = guillemet, 0x29 = « ( », 0x2A = « ) »,
-        # 0x3B = « / »). Les anciennes valeurs affichaient « "Nostalgie( ».
-        "'": 0x0026,
-        '"': 0x0028,
-        ':': 0x0006,
-        ';': 0x0007,
-        '/': 0x003B,
-        '(': 0x0029,
-        ')': 0x002A,
-        '[': 0x005B,
-        ']': 0x005D,
-    }
-    if c in punct_map:
-        return punct_map[c]
+    if c in PONCTUATION:
+        return PONCTUATION[c]
 
     if c.isupper() and 'A' <= c <= 'Z':
         return 0x00E0 + (ord(c) - 0x41)
@@ -272,9 +316,10 @@ def inject_eboot(eboot_path, json_path, out_path, logger=print):
         # Determine available space (we can safely overwrite until the next string, 
         # so we rely on original_length)
         if len(encoded_bytes) > orig_len:
-            logger(f"WARNING: Translated text at 0x{offset:X} is too long! "
-                  f"({len(encoded_bytes)} > {orig_len} bytes). Truncating.")
-            encoded_bytes = encoded_bytes[:orig_len]
+            logger(f"WARNING: texte trop long en 0x{offset:X} "
+                  f"({len(encoded_bytes)} > {orig_len} octets) : des caractères "
+                  f"ont été retirés, les balises sont conservées.")
+            encoded_bytes = ajuster_au_slot(encoded_bytes, orig_len)
         
         # Write translated bytes
         data[offset : offset + len(encoded_bytes)] = encoded_bytes

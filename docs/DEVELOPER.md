@@ -211,6 +211,16 @@ Le décodeur convertit chaque opcode en balise textuelle. **Ces balises ne doive
 - **Format** : ENGBIN custom. Contient ~6 574 entrées de texte pour l'interface, les noms de personnages, les descriptions d'objets et de compétences
 - **Contrainte police** : Les développeurs de Ghostlight ont altéré la police originale. Le parser (`eboot_parser.py`) effectue un mappage hexadécimal vers `0x00E0`, `0x0101` et `0x00CF` pour aligner les lettres latines françaises avec cette police modifiée
 - **Organisation** : Le fichier est découpé en 7 parties (Part 1 à 7, ~1000 entrées chacune) dans le dossier `EBOOT_decoupe/` pour éviter les limitations GitHub
+- **Balises** : les textes contiennent des codes `<XXXX>` que l'encodeur réécrit tels quels. Les significations de `<FF03>`, `<001E>` et `<FF11>` ci-dessous sont **déduites de l'usage**, non documentées : ne jamais supposer que les perdre est sans conséquence.
+  - **Ponctuation** : `<0003>` `,` / `<0004>` `.` / `<0006>` `:` / `<0007>` `;` / `<0008>` `?` / `<0009>` `!` sont ce que l'encodeur émet pour la ponctuation tapée (`PONCTUATION` / `CODES_PONCTUATION` dans `p2is/parsers/eboot_parser.py`). `Mr<0004>[SP]Tomi` -> `M. Tomi` conserve le code d'octet. `<0004>` est le glyphe du point, pas un terminateur (les vrais terminateurs sont `FFFF` / `0000`).
+  - `<FF03>` : séparateur de ligne ou d'élément (déduit), par ex. `Yes<FF03>No<FF03>`. `<001E>` : déduit, remplacé par `/` dans certaines traductions. `<FF11>` : variable du nom du héros (déduit).
+  - **`verify_json`** (`p2is/outils/verify_json.py`) bloque, sur les entrées modifiées d'`EBOOT_decoupe` : la perte de tout code structurel autre que `<FF03>`, et la perte du `<FF03>` final. Il ne bloque pas : les codes de ponctuation, le reflow des `<FF03>` internes, les codes ajoutés. Les entrées non modifiées apparaissent en `[Pré-existant]`.
+  - **Troncature** : `inject_eboot` (`ajuster_au_slot`) supprime désormais les caractères de fin, jamais les codes de contrôle, quand le français déborde de son slot.
+  - **Dette connue** (cliquet `tests/test_eboot_balises.py::test_dette_connue_des_balises_eboot`, les plafonds ne font que baisser), à corriger par les traducteurs :
+    - `<001E>` perdu : Part1 601, 602, 609 ; Part3 2216, 2288, 2290, 2442, 2469, 2470, 2628, 2636, 2686, 2690, 2692, 2701, 2714, 2717, 2718, 2724, 2729, 2734, 2735.
+    - `<FF11>` perdu : Part3 2997 ; Part4 3007, 3011, 3012, 3013.
+    - `<FF03>` final perdu : Part1 14, 71, 408, 767, 792, 800, 804.
+    - 3 débordements de slot : Part3 2207, 2855 ; Part4 3760.
 
 ### F_BE.BNP - Combats et Interface
 

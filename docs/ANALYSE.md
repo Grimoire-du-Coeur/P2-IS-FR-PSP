@@ -21,6 +21,38 @@
 > **§3 Bugs : toujours ouvert**, et plus large que décrit : 667 entrées de
 > `EBOOT_decoupe/` sur 6 574 perdent une balise, terminateurs `<0004>` et
 > `<FF03>` compris, depuis la traduction intégrale du 28/10.
+>
+> ## État au 14 décembre 2026
+>
+> **§1 CPK : fait.** `cpk_image.py` est fondu dans `p2is/core/cpk.py` (une seule
+> implémentation : meilleur compresseur à `max_len` 256, `build_cpk` à 4
+> arguments avec mode référence, `NameError` de la CLI corrigé). Couvert par
+> `tests/test_cpk_aller_retour.py` (aller-retour sur un CPK synthétique) et
+> `tests/test_crilayla_aller_retour.py`. Le codec CRILAYLA distinct de
+> `p2is/core/compression.py` (pipeline texte) reste en place.
+>
+> **§3 EBOOT : verdict par couches** (`tests/test_eboot_balises.py`, section
+> « Balises » de `docs/DEVELOPER.md`). Le décompte naïf est de 662 entrées (et
+> non 667) :
+>
+> | Couche | Entrées | Verdict |
+> |---|---|---|
+> | Codes de ponctuation seuls | 365 | Pas un bug : l'encodeur régénère `<0003>`, `<0004>`, `<0006>` à `<0009>` depuis la ponctuation tapée ; `<0004>` est le glyphe du point, pas un terminateur |
+> | Perte de `<FF03>` | 275 | Différence réelle, sens déduit de l'usage, figée par le cliquet |
+> | Perte du `<FF03>` final | 7 | Idem |
+> | Perte d'un autre code structurel | 27 | Idem (`<001E>` ×22, `<FF11>` ×5) |
+>
+> Corrigé : la troncature dans `inject_eboot` (`ajuster_au_slot` conserve les
+> balises ; Part4 #3760) ; `verify_json` bloque désormais la perte de balises
+> structurelles sur les entrées modifiées ; `audit_eboot` utilise le vrai
+> encodeur (3 débordements signalés).
+>
+> **CORS** : liste blanche explicite via `labs/commun/cors.py`, origines
+> supplémentaires par `P2IS_LABS_CORS_ORIGINS`, `*` refusé, identifiants désactivés.
+>
+> **CI** : actions GitHub épinglées par SHA, Dependabot couvre npm
+> (`labs/audio/web`). L'échec de `update_credits` demande le réglage du dépôt
+> « Allow GitHub Actions to create and approve pull requests ».
 
 État des lieux avant la passe de rangement et de finition. Trois volets indépendants :
 **le rangement**, **ce qu'il reste à traduire**, **les bugs trouvés**.
