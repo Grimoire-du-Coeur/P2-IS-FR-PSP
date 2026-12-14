@@ -1,7 +1,8 @@
-# Les actions GitHub etaient epinglees a la main et personne ne les suivait.
-# Un rappel mensuel groupe suffit : ce depot n'est pas une application exposee,
-# l'objectif est d'eviter les actions abandonnees, pas de courir apres chaque
-# version mineure.
+# Les actions GitHub sont epinglees par SHA de commit complet (avec le tag de
+# version en commentaire) ; Dependabot tient les epingles et les commentaires de
+# version a jour. Un rappel mensuel groupe suffit : ce depot n'est pas une
+# application exposee, l'objectif est d'eviter les actions abandonnees, pas de
+# courir apres chaque version mineure.
 version: 2
 updates:
   - package-ecosystem: "github-actions"
@@ -20,6 +21,17 @@ updates:
       interval: "monthly"
     groups:
       python:
+        patterns: ["*"]
+    commit-message:
+      prefix: "build"
+    open-pull-requests-limit: 3
+
+  - package-ecosystem: "npm"
+    directory: "/labs/audio/web"
+    schedule:
+      interval: "monthly"
+    groups:
+      web:
         patterns: ["*"]
     commit-message:
       prefix: "build"

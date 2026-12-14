@@ -1,48 +1,14 @@
 import glob
 import json
 import os
-import re
-import struct
-import unicodedata
+import sys
 
-def encode_char(c):
-    if c == '\n': return 0x000A
-    if c in (' ', '\xA0', '\u3000'): return 0x8140
-    punct_map = {
-        '.': 0x0004, ',': 0x0003, '?': 0x0008, '!': 0x0009, '-': 0x003C,
-        "'": 0x0026, '"': 0x0028, ':': 0x0006, ';': 0x0007, '/': 0x002F,
-        '(': 0x0028, ')': 0x0029, '[': 0x005B, ']': 0x005D,
-    }
-    if c in punct_map:
-        return punct_map[c]
-    if c.isupper() and 'A' <= c <= 'Z':
-        return 0x00E0 + (ord(c) - 0x41)
-    if c.islower() and 'a' <= c <= 'z':
-        return 0x0101 + (ord(c) - 0x61)
-    if c.isdigit():
-        return 0x00CF + int(c)
-    if 0x20 <= ord(c) <= 0x7E:
-        return ord(c)
-    return 0x8140
+# Amorce : `python p2is/outils/audit_eboot.py` ne met pas la racine du depot dans
+# sys.path, contrairement a `python -m p2is.outils.audit_eboot`.
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 
-def encode_string(text):
-    tokens = re.split(r'(<[0-9A-Fa-f]{4}>|<S[0-9A-Fa-f]{4}>)', text)
-    out_bytes = bytearray()
-    for token in tokens:
-        if not token:
-            continue
-        if token.startswith('<S') and token.endswith('>'):
-            val = int(token[2:6], 16)
-            out_bytes.extend(struct.pack('>H', val))
-        elif token.startswith('<') and token.endswith('>'):
-            val = int(token[1:5], 16)
-            out_bytes.extend(struct.pack('>H', val))
-        else:
-            token = ''.join(x for x in unicodedata.normalize('NFKD', token) if unicodedata.category(x) != 'Mn')
-            for char in token:
-                val = encode_char(char)
-                out_bytes.extend(struct.pack('>H', val))
-    return bytes(out_bytes)
+from p2is.parsers.eboot_parser import encode_string  # noqa: E402
+
 
 def audit():
     # Racine du dépôt (le chemin était écrit en dur pour la machine d'un contributeur)

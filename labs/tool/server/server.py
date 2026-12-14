@@ -4,25 +4,19 @@ import threading
 from pathlib import Path
 from typing import List, Optional
 from fastapi import FastAPI, HTTPException
-from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 import tkinter as tk
 from tkinter import filedialog
 
 app = FastAPI(title="P2IS Tool Backend")
 
+from labs.commun.cors import configurer_cors
 from labs.commun.serveur import lancer, servir_interface
 
 
 
 
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=["*"],
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
-)
+configurer_cors(app, 8000)
 
 from p2is.core.iso import (
     extract_cpk_from_iso,

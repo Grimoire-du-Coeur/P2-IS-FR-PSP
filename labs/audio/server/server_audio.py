@@ -7,20 +7,14 @@ if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 
 from fastapi import FastAPI, HTTPException
-from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from fastapi.responses import FileResponse
 from labs.audio.server.api.routes import router
+from labs.commun.cors import PORTS_VITE, configurer_cors
 
 app = FastAPI(title="P2IS Audio Web Tool")
 
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=["*"],
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
-)
+configurer_cors(app, 8001, PORTS_VITE)
 
 app.include_router(router, prefix="/api")
 

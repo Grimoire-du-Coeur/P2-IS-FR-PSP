@@ -4,7 +4,7 @@ import struct
 import logging
 
 # Importer cpk_tool (qui doit se trouver dans le meme dossier)
-from p2is.core.cpk_image import build_cpk
+from p2is.core.cpk import build_cpk
 
 logger = logging.getLogger("api")
 
