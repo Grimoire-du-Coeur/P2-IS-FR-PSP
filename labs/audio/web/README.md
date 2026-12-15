@@ -9,6 +9,9 @@ npm install
 npm run build
 ```
 
+`npm run lint` (oxlint) vérifie le code. La CI (`.github/workflows/web.yml`) lance `npm ci`,
+`npm run lint` et `npm run build` sur chaque PR qui touche ce dossier.
+
 Tous les textes affichés sont dans `src/dict.js` (FR et EN) et passent par `t('clé')`.
 Une chaîne écrite en dur dans un composant ne change pas de langue avec le bouton FR/EN.
 

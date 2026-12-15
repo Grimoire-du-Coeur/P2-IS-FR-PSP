@@ -15,10 +15,12 @@ repos:
       - id: check-added-large-files
         args: ["--maxkb=2048"]
 
+  # Source unique de la version de ruff : la CI (qualite.yml) lit ce rev.
+  # Pour monter de version : pre-commit autoupdate --repo https://github.com/astral-sh/ruff-pre-commit
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.8.6
+    rev: v0.17.7
     hooks:
-      - id: ruff
+      - id: ruff-check
         args: [--fix]
 
   - repo: local
