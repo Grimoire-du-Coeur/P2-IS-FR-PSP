@@ -324,11 +324,11 @@ def validate_all_scripts(scripts_json_dir: str, log_fn=None, progress_fn=None) -
 
 
 def scan_bnp_bin(data: bytes, stem: str, out_dir: Path, log_fn) -> int:
-    from p2is.parsers.fbe_parser import scan_fbe_bnp
+    from p2is.parsers.tm_eve_parser import scan_tm_eve
 
     """Extrait les dialogues d'un BNP/BIN (route vers le décodeur spécial si F_BE/TM_EVE)."""
     if stem.lower() in ("f_be", "tm_eve"):
-        return scan_fbe_bnp(data, stem, out_dir, log_fn)
+        return scan_tm_eve(data, stem, out_dir, log_fn)
     all_dlgs = find_dialogs(data)
     pos = gz_n = 0
     while gz_n < 200:

@@ -92,7 +92,7 @@ def fichiers(args):
     #
     #   - EBOOT_decoupe/ n'a pas de bloc `_term` et passe par un autre
     #     encodeur (voir audit_eboot.py) : pres de 6 000 faux depassements ;
-    #   - MMAP01-06, F_BE et TM_EVE passent par mmap_encoder et fbe_encoder,
+    #   - MMAP01-06, F_BE et TM_EVE passent par mmap_encoder et tm_eve_encoder,
     #     qui ont leur propre budget et rognent deja le texte eux-memes :
     #     741 lignes de bruit, pour 16 vrais depassements dans les scripts.
     #

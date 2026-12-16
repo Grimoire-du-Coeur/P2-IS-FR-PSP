@@ -12,7 +12,7 @@ utilise reellement :
     encode_bin_from_json   -> CD_SHOP.BIN et les scripts d'evenement
     encode_bnp_from_json   -> MMAP01-06 (entrees sans bloc gzip)
     encode_fbe_bnp_from_json -> F_BE.BNP et TM_EVE.BNP (couvert en detail
-                                dans test_fbe_encoder.py)
+                                dans test_tm_eve_encoder.py)
 
 Le controle est un aller-retour : on encode, puis on relit avec le parseur du
 projet et on compare le texte decode. Comparer des octets bruts ne marcherait

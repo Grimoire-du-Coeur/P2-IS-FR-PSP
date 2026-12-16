@@ -24,7 +24,7 @@ from p2is.core.iso import (
     rebuild_event_bin,
 )
 from p2is.encoders.bin_encoder import encode_bin_from_json, encode_bnp_from_json
-from p2is.encoders.fbe_encoder import encode_fbe_bnp_from_json
+from p2is.encoders.tm_eve_encoder import encode_fbe_bnp_from_json
 from p2is.encoders.lz_bnp_encoder import encode_lz_bnp_from_json
 from p2is.parsers.lz_bnp_parser import FICHIERS_LZ
 from p2is.parsers.messages_parser import appliquer_messages
@@ -85,7 +85,7 @@ def encode_all(
                 # Conteneur compressé (DNGSCN, P_DEMO) : blocs recompressés à taille fixe
                 encode_lz_bnp_from_json(str(op), str(jp), log_fn, out_path=str(out / fn))
             elif stem in ("f_be", "tm_eve"):
-                # Format spécial F_BE/TM_EVE : bytes d'animation intercalés
+                # F_BE/TM_EVE : blocs RLE décompressés, texte remplacé, recompressés
                 encode_fbe_bnp_from_json(
                     str(op), str(jp), log_fn, out_path=str(out / fn)
                 )

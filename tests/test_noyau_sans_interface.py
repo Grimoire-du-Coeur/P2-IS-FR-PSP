@@ -23,7 +23,7 @@ MODULES_NOYAU = [
     "p2is.core.compression",
     "p2is.core.pmf",
     "p2is.parsers.bin_parser",
-    "p2is.parsers.fbe_parser",
+    "p2is.parsers.tm_eve_parser",
     "p2is.encoders.bin_encoder",
     "p2is.encoders.mmap_encoder",
     "p2is.outils.check_overflows",
