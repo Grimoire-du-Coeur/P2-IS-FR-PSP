@@ -962,7 +962,7 @@
     "nom_orig": "Saleswoman",
     "texte_orig": "Hm?[SP]You're[SP]a[SP]high[SP]school[SP]student...[SP]Sevens,\nright?[SP]Ah...[SP]I[SP]see...[SP]Oh,[SP]I[SP]was[SP]just\nappreciating[SP]how[SP]cute[SP]you[SP]are.",
     "nom_fr": "Vendeuse",
-    "texte_fr": "Hm? You're a high school student...\nSeven, right? Ah... I see... Oh, I was\njust appreciating how cute you are."
+    "texte_fr": "Hm? Vous êtes lycéen... à Seven, non?\nAh... Je vois... Oh, je me disais juste\nque vous étiez mignon."
   },
   {
     "id": 59,
@@ -2327,7 +2327,7 @@
     "nom_orig": "Akemi",
     "texte_orig": "Did[SP]you[SP]know[SP]those[SP]Muses[SP]girls[SP]are[SP]recording\nat[SP]Mu[SP]right[SP]now?[SP]Looks[SP]like[SP]there's[SP]tons[SP]of\npricks[SP]there...[SP]Heheheheh.[E1][E2]\n\n[E3][E4][NULL][NULL]\"Akemi\nI'm[SP]not[SP]really[SP]friends[SP]with[SP]those[SP]girls.\nAll[SP]girls[SP]nowadays[SP]are[SP]like[SP]that,[SP]huh?[SP]They\nact[SP]like[SP]they[SP]like[SP]you...[SP]but[SP]they[SP]don't...",
     "nom_fr": "Akemi",
-    "texte_fr": "Muses enregistre à Mu? Il y a des tonnes de\nconnards là-bas... Héhé.[E1][E2]\n\n[E3][E4][NULL][NULL]\"Akemi\nI'm not really friends with those girls.\nAll girlsnowadays are like that, huh? They\nact like they like you... but they don't..."
+    "texte_fr": "Tu savais que les Muses enregistrent au Mu\nen ce moment? Y a plein de connards là-bas...\nHéhéhé.[E1][E2]\n\n[E3][E4][NULL][NULL]\"Akemi\nJe suis pas vraiment amie avec elles.\nLes filles de nos jours sont toutes comme ça.\nElles font semblant de t'aimer... mais non..."
   },
   {
     "id": 150,
@@ -2607,7 +2607,7 @@
     "nom_orig": "Saleswoman",
     "texte_orig": "All[SP]right,[SP]let[SP]me[SP]explain[SP]how[SP]we[SP]do[SP]things.",
     "nom_fr": "Vendeuse",
-    "texte_fr": "All right, let me explain how we do things."
+    "texte_fr": "Bien, je vous explique comment ça marche."
   },
   {
     "id": 168,
@@ -2622,7 +2622,7 @@
     "nom_orig": "Saleswoman",
     "texte_orig": "First,[SP]you[SP]should[SP]know[SP]that[SP]you[SP]can[SP]buy[SP]armor\nhere[SP]by[SP]selecting[SP][1432][NULL][NULL][0014]Buy[SP]armor.[1432][NULL][NULL][0014]",
     "nom_fr": "Vendeuse",
-    "texte_fr": "First, you should know that you can\nbuy armor here by selecting [1432][NULL][NULL][0014]Buy armor.[1432][NULL][NULL][0014]"
+    "texte_fr": "D'abord, vous pouvez acheter des armures\nici en choisissant [1432][NULL][NULL][0014]Acheter armure.[1432][NULL][NULL][0014]"
   },
   {
     "id": 169,
@@ -2637,7 +2637,7 @@
     "nom_orig": "Saleswoman",
     "texte_orig": "Some[SP]armor[SP]can[SP]only[SP]be[SP]equipped[SP]by[SP]certain\npeople,[SP]so[SP]make[SP]sure[SP]to[SP]check[SP]before[SP]you[SP]buy.",
     "nom_fr": "Vendeuse",
-    "texte_fr": "Some armor can only be equipped by certain\npeople, so make sure to check before you\nbuy."
+    "texte_fr": "Certaines armures ne vont qu'à certaines\npersonnes : vérifiez avant d'acheter."
   },
   {
     "id": 170,
@@ -2652,7 +2652,7 @@
     "nom_orig": "Saleswoman",
     "texte_orig": "Next,[SP]selling.[SP]Choose[SP][1432][NULL][NULL][0014]Sell[SP]items[1432][NULL][NULL][0014][SP]and[SP]you'll\nbe[SP]prompted[SP]to[SP]select[SP]an[SP]item[SP]type.[SP]After[SP]that,\nchoose[SP]which[SP]item[SP]you[SP]want[SP]to[SP]sell.",
     "nom_fr": "Vendeuse",
-    "texte_fr": "Next, selling. Choose [1432][NULL][NULL][0014]Sell items[1432][NULL][NULL][0014] and you'll\nbe prompted to select an item type. After\nthat, choose which item you want to sell."
+    "texte_fr": "Ensuite, la vente. Choisissez [1432][NULL][NULL][0014]Vendre[1432][NULL][NULL][0014], puis\nle type d'objet. Ensuite, choisissez\nl'objet que vous voulez vendre."
   },
   {
     "id": 171,
@@ -2667,7 +2667,7 @@
     "nom_orig": "Saleswoman",
     "texte_orig": "We[SP]normally[SP]pay[SP]around[SP]half[SP]the[SP]original[SP]price\nfor[SP]things[SP]you[SP]sell[SP]us.[SP]We[SP]don't[SP]take[SP]equipped\nitems[SP]or[SP]special[SP]items.",
     "nom_fr": "Vendeuse",
-    "texte_fr": "We normally pay around half the original\nprice for things you sell us. We don't\ntake equipped items or special items."
+    "texte_fr": "Nous rachetons en général à moitié prix.\nNous ne prenons ni les objets équipés,\nni les objets spéciaux."
   },
   {
     "id": 172,
@@ -2682,7 +2682,7 @@
     "nom_orig": "Saleswoman",
     "texte_orig": "I[SP]think[SP]that[SP]covers[SP]everything.",
     "nom_fr": "Vendeuse",
-    "texte_fr": "I think that covers everything."
+    "texte_fr": "Je crois que c'est tout."
   },
   {
     "id": 173,
@@ -2697,7 +2697,7 @@
     "nom_orig": "Saleswoman",
     "texte_orig": "All[SP]right,[SP]let[SP]me[SP]explain[SP]how[SP]we[SP]do[SP]things.",
     "nom_fr": "Vendeuse",
-    "texte_fr": "All right, let me explain how we do things."
+    "texte_fr": "Bien, je vous explique comment ça marche."
   },
   {
     "id": 174,
@@ -2712,7 +2712,7 @@
     "nom_orig": "Saleswoman",
     "texte_orig": "First,[SP]you[SP]should[SP]know[SP]that[SP]you[SP]can[SP]buy[SP]armor\nhere[SP]by[SP]selecting[SP][1432][NULL][NULL][0014]Buy[SP]armor.[1432][NULL][NULL][0014]",
     "nom_fr": "Vendeuse",
-    "texte_fr": "First, you should know that you can\nbuy armor here by selecting [1432][NULL][NULL][0014]Buy armor.[1432][NULL][NULL][0014]"
+    "texte_fr": "D'abord, vous pouvez acheter des armures\nici en choisissant [1432][NULL][NULL][0014]Acheter armure.[1432][NULL][NULL][0014]"
   },
   {
     "id": 175,
@@ -2727,7 +2727,7 @@
     "nom_orig": "Saleswoman",
     "texte_orig": "Some[SP]armor[SP]can[SP]only[SP]be[SP]equipped[SP]by[SP]certain\npeople,[SP]so[SP]make[SP]sure[SP]to[SP]check[SP]before[SP]you[SP]buy.",
     "nom_fr": "Vendeuse",
-    "texte_fr": "Some armor can only be equipped by certain\npeople, so make sure to check before you\nbuy."
+    "texte_fr": "Certaines armures ne vont qu'à certaines\npersonnes : vérifiez avant d'acheter."
   },
   {
     "id": 176,
@@ -2757,7 +2757,7 @@
     "nom_orig": "Saleswoman",
     "texte_orig": "Be[SP]careful,[SP]since[SP]there[SP]are[SP]restrictions[SP]on\nwho[SP]can[SP]equip[SP]certain[SP]accessories.",
     "nom_fr": "Vendeuse",
-    "texte_fr": "Be careful, since there are restrictions\non who can equip certain accessories."
+    "texte_fr": "Attention, certains accessoires ne\nconviennent qu'à certaines personnes."
   },
   {
     "id": 178,
@@ -2772,7 +2772,7 @@
     "nom_orig": "Saleswoman",
     "texte_orig": "Last,[SP]selling.[SP]Choose[SP][1432][NULL][NULL][0014]Sell[SP]items[1432][NULL][NULL][0014][SP]and[SP]you'll\nbe[SP]prompted[SP]to[SP]select[SP]an[SP]item[SP]type.[SP]After[SP]that,\nchoose[SP]which[SP]item[SP]you[SP]want[SP]to[SP]sell.",
     "nom_fr": "Vendeuse",
-    "texte_fr": "Last, selling. Choose [1432][NULL][NULL][0014]Sell items[1432][NULL][NULL][0014] and you'll\nbe prompted to select an item type. After\nthat, choose which item you want to sell."
+    "texte_fr": "Enfin, la vente. Choisissez [1432][NULL][NULL][0014]Vendre[1432][NULL][NULL][0014], puis\nle type d'objet. Ensuite, choisissez\nl'objet que vous voulez vendre."
   },
   {
     "id": 179,
@@ -2787,7 +2787,7 @@
     "nom_orig": "Saleswoman",
     "texte_orig": "We[SP]normally[SP]pay[SP]around[SP]half[SP]the[SP]original[SP]price\nfor[SP]things[SP]you[SP]sell[SP]us.[SP]We[SP]don't[SP]take[SP]equipped\nitems[SP]or[SP]special[SP]items.",
     "nom_fr": "Vendeuse",
-    "texte_fr": "We normally pay around half the original\nprice for things you sell us. We don't\ntake equipped items or special items."
+    "texte_fr": "Nous rachetons en général à moitié prix.\nNous ne prenons ni les objets équipés,\nni les objets spéciaux."
   },
   {
     "id": 180,
@@ -2802,7 +2802,7 @@
     "nom_orig": "Saleswoman",
     "texte_orig": "I[SP]think[SP]that[SP]covers[SP]everything.",
     "nom_fr": "Vendeuse",
-    "texte_fr": "I think that covers everything."
+    "texte_fr": "Je crois que c'est tout."
   },
   {
     "id": 181,

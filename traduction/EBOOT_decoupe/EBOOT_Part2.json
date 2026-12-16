@@ -3181,7 +3181,7 @@
         "data_size": 52,
         "slot_size": 52,
         "texte_orig": "Absorb[SP]HP[SP]from[SP]one[SP]enemy<0004><FF03>",
-        "texte_fr": "Absorb[SP]HP[SP]from[SP]one[SP]enemy<0004><FF03>"
+        "texte_fr": "Absorbe PV d'un ennemi<0004><FF03>"
     },
     {
         "id": 1398,
@@ -3189,7 +3189,7 @@
         "data_size": 88,
         "slot_size": 88,
         "texte_orig": "Sacrifice[SP]self[SP]to[SP]instantly[SP]kill<FF03>one[SP]enemy<0004><FF03>",
-        "texte_fr": "Sacrifice[SP]self[SP]to[SP]instantly[SP]kill<FF03>one[SP]enemy<0004><FF03>"
+        "texte_fr": "Se sacrifie pour tuer<FF03>un ennemi net<0004><FF03>"
     },
     {
         "id": 1399,
@@ -3197,7 +3197,7 @@
         "data_size": 110,
         "slot_size": 110,
         "texte_orig": "Enter[SP]an[SP]enemy&s[SP]body[SP]to[SP]deal[SP]high<FF03>damage[SP]and[SP]possess<0004><FF03>",
-        "texte_fr": "Enter[SP]an[SP]enemy&s[SP]body[SP]to[SP]deal[SP]high<FF03>damage[SP]and[SP]possess<0004><FF03>"
+        "texte_fr": "Entre dans un ennemi : gros<FF03>dégâts et possession<0004><FF03>"
     },
     {
         "id": 1400,
@@ -3205,7 +3205,7 @@
         "data_size": 124,
         "slot_size": 124,
         "texte_orig": "Sacrifice[SP]self[SP]to[SP]deal[SP]high[SP]damage[SP]to<FF03>all[SP]allies[SP]and[SP]enemies<0004><FF03>",
-        "texte_fr": "Sacrifice[SP]self[SP]to[SP]deal[SP]high[SP]damage[SP]to<FF03>all[SP]allies[SP]and[SP]enemies<0004><FF03>"
+        "texte_fr": "Se sacrifie : gros dégâts à<FF03>tous, alliés et ennemis<0004><FF03>"
     },
     {
         "id": 1401,
@@ -3213,7 +3213,7 @@
         "data_size": 102,
         "slot_size": 102,
         "texte_orig": "Sacrifice[SP]self[SP]to[SP]deal[SP]high[SP]damage[SP]to<FF03>all[SP]enemies<0004><FF03>",
-        "texte_fr": "Sacrifice[SP]self[SP]to[SP]deal[SP]high[SP]damage[SP]to<FF03>all[SP]enemies<0004><FF03>"
+        "texte_fr": "Se sacrifie : gros dégâts à<FF03>tous les ennemis<0004><FF03>"
     },
     {
         "id": 1402,
@@ -3269,7 +3269,7 @@
         "data_size": 106,
         "slot_size": 106,
         "texte_orig": "Deal[SP]low[SP]Havoc;Nerve[SP]damage[SP]to[SP]one<FF03>enemy<0004>[SP]May[SP]sleep<0004><FF03>",
-        "texte_fr": "Deal[SP]low[SP]Havoc;Nerve[SP]damage[SP]to[SP]one<FF03>enemy<0004>[SP]May[SP]sleep<0004><FF03>"
+        "texte_fr": "Dégâts Chaos/Nerfs faibles a 1 ennemi.<FF03>Peut endormir<FF03>"
     },
     {
         "id": 1409,
@@ -3293,7 +3293,7 @@
         "data_size": 106,
         "slot_size": 106,
         "texte_orig": "Deal[SP]low[SP]Havoc;Nerve[SP]damage[SP]to[SP]one<FF03>enemy<0004>[SP]May[SP]sleep<0004><FF03>",
-        "texte_fr": "Deal[SP]low[SP]Havoc;Nerve[SP]damage[SP]to[SP]one<FF03>enemy<0004>[SP]May[SP]sleep<0004><FF03>"
+        "texte_fr": "Dégâts Chaos/Nerfs faibles a 1 ennemi.<FF03>Peut endormir<FF03>"
     },
     {
         "id": 1412,
@@ -3589,7 +3589,7 @@
         "data_size": 110,
         "slot_size": 110,
         "texte_orig": "Sacrifice[SP]self[SP]to[SP]reduce[SP]all[SP]enemy<FF03>Personas[SP]to[SP]rank[SP]1<0004><FF03>",
-        "texte_fr": "Sacrifice[SP]self[SP]to[SP]reduce[SP]all[SP]enemy<FF03>Personas[SP]to[SP]rank[SP]1<0004><FF03>"
+        "texte_fr": "Se sacrifie : Personas ennemis<FF03>ramenés au rang 1<0004><FF03>"
     },
     {
         "id": 1449,
@@ -3605,7 +3605,7 @@
         "data_size": 104,
         "slot_size": 104,
         "texte_orig": "Prevents[SP]user[SP]from[SP]being[SP]targeted[SP]by<FF03>enemy[SP]attacks<0004><FF03>",
-        "texte_fr": "Prevents[SP]user[SP]from[SP]being[SP]targeted[SP]by<FF03>enemy[SP]attacks<0004><FF03>"
+        "texte_fr": "L'utilisateur ne peut plus<FF03>être ciblé par l'ennemi<0004><FF03>"
     },
     {
         "id": 1451,
@@ -3789,7 +3789,7 @@
         "data_size": 118,
         "slot_size": 118,
         "texte_orig": "Deal[SP]Almighty[SP]mute[SP]and[SP]Mind[SP]panic<FF03>ailments[SP]to[SP]all[SP]enemies<0004><FF03>",
-        "texte_fr": "Deal[SP]Almighty[SP]mute[SP]and[SP]Mind[SP]panic<FF03>ailments[SP]to[SP]all[SP]enemies<0004><FF03>"
+        "texte_fr": "Mutisme Divin et panique Esprit<FF03>sur tous les ennemis<0004><FF03>"
     },
     {
         "id": 1474,
@@ -3869,7 +3869,7 @@
         "data_size": 158,
         "slot_size": 158,
         "texte_orig": "Deal[SP]instant[SP]Dark[SP]kill[SP]to[SP]all[SP]enemies<0003><FF03>1[SP]per[SP]turn<0003>[SP]starting[SP]with[SP]lowest[SP]level<0004><FF03>",
-        "texte_fr": "Deal[SP]instant[SP]Dark[SP]kill[SP]to[SP]all[SP]enemies<0003><FF03>1[SP]per[SP]turn<0003>[SP]starting[SP]with[SP]lowest[SP]level<0004><FF03>"
+        "texte_fr": "Mort instantanée Ténèbres à tous<0003><FF03>1 par tour<0003> du plus faible niveau<0004><FF03>"
     },
     {
         "id": 1484,
@@ -3909,7 +3909,7 @@
         "data_size": 140,
         "slot_size": 140,
         "texte_orig": "Deal[SP]Light[SP]damage[SP]dependent[SP]on[SP]the<FF03>Persona&s[SP]strength[SP]to[SP]all[SP]enemies<0004><FF03>",
-        "texte_fr": "Deal[SP]Light[SP]damage[SP]dependent[SP]on[SP]the<FF03>Persona&s[SP]strength[SP]to[SP]all[SP]enemies<0004><FF03>"
+        "texte_fr": "Dégâts Lumière selon la force<FF03>du Persona à tous les ennemis<0004><FF03>"
     },
     {
         "id": 1489,
@@ -4125,7 +4125,7 @@
         "data_size": 120,
         "slot_size": 120,
         "texte_orig": "Sacrifice[SP]self[SP]to[SP]revive[SP]and[SP]recover[SP]full<FF03>HP[SP]to[SP]all[SP]allies<0004><FF03>",
-        "texte_fr": "Sacrifice[SP]self[SP]to[SP]revive[SP]and[SP]recover[SP]full<FF03>HP[SP]to[SP]all[SP]allies<0004><FF03>"
+        "texte_fr": "Se sacrifie : ranime les alliés<FF03>et rend tous leurs PV<0004><FF03>"
     },
     {
         "id": 1516,
@@ -4245,7 +4245,7 @@
         "data_size": 94,
         "slot_size": 94,
         "texte_orig": "Nullify[SP]one[SP]Light[SP]or[SP]Dark[SP]attack[SP]for<FF03>one[SP]ally<0004><FF03>",
-        "texte_fr": "Nullify[SP]one[SP]Light[SP]or[SP]Dark[SP]attack[SP]for<FF03>one[SP]ally<0004><FF03>"
+        "texte_fr": "Annule 1 attaque Lum./Tén.<FF03>pour un allié<0004><FF03>"
     },
     {
         "id": 1531,
@@ -4933,7 +4933,7 @@
         "data_size": 28,
         "slot_size": 28,
         "texte_orig": "Golden[SP]Goddess",
-        "texte_fr": "Doré[SP]Déesse"
+        "texte_fr": "Déesse dorée"
     },
     {
         "id": 1617,
@@ -5069,7 +5069,7 @@
         "data_size": 24,
         "slot_size": 24,
         "texte_orig": "Heroic[SP]Pumps",
-        "texte_fr": "Heroic[SP]Pumps"
+        "texte_fr": "Escarp. héro"
     },
     {
         "id": 1634,
@@ -5077,7 +5077,7 @@
         "data_size": 22,
         "slot_size": 22,
         "texte_orig": "Quick[SP]Pumps",
-        "texte_fr": "Quick[SP]Pumps"
+        "texte_fr": "Escarp. vif"
     },
     {
         "id": 1635,
@@ -5149,7 +5149,7 @@
         "data_size": 20,
         "slot_size": 20,
         "texte_orig": "Leg[SP]Plates",
-        "texte_fr": "Plates"
+        "texte_fr": "Cuissards"
     },
     {
         "id": 1644,
@@ -5157,7 +5157,7 @@
         "data_size": 20,
         "slot_size": 20,
         "texte_orig": "Egg[SP]Plates",
-        "texte_fr": "Plates"
+        "texte_fr": "Coquilles"
     },
     {
         "id": 1645,
@@ -5237,7 +5237,7 @@
         "data_size": 16,
         "slot_size": 16,
         "texte_orig": "Sneakers",
-        "texte_fr": "Sneakers"
+        "texte_fr": "Baskets"
     },
     {
         "id": 1655,
@@ -5293,7 +5293,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Purple[SP]Jacket",
-        "texte_fr": "Purple[SP]Jacket"
+        "texte_fr": "Veste pourpre"
     },
     {
         "id": 1662,
@@ -5477,7 +5477,7 @@
         "data_size": 30,
         "slot_size": 30,
         "texte_orig": "Endless[SP]Empress",
-        "texte_fr": "Endless[SP]Empress"
+        "texte_fr": "Impératrice"
     },
     {
         "id": 1685,
@@ -5485,7 +5485,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Empress[SP]Dress",
-        "texte_fr": "Empress[SP]Dress"
+        "texte_fr": "Robe impérat."
     },
     {
         "id": 1686,
@@ -5493,7 +5493,7 @@
         "data_size": 28,
         "slot_size": 28,
         "texte_orig": "Hempless[SP]Dress",
-        "texte_fr": "Hempless[SP]Dress"
+        "texte_fr": "Robe sans lin"
     },
     {
         "id": 1687,
@@ -5573,7 +5573,7 @@
         "data_size": 22,
         "slot_size": 22,
         "texte_orig": "Black[SP]Crows",
-        "texte_fr": "Black[SP]Crows"
+        "texte_fr": "Corbeaux"
     },
     {
         "id": 1697,
@@ -5613,7 +5613,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Prodigy[SP]Apron",
-        "texte_fr": "Prodigy[SP]Apron"
+        "texte_fr": "Tablier prod."
     },
     {
         "id": 1702,
@@ -5621,7 +5621,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Hellion[SP]Apron",
-        "texte_fr": "Hellion[SP]Apron"
+        "texte_fr": "Tablier démon"
     },
     {
         "id": 1703,
@@ -5661,7 +5661,7 @@
         "data_size": 34,
         "slot_size": 34,
         "texte_orig": "Heavy[SP]Breastplate",
-        "texte_fr": "Breastplate"
+        "texte_fr": "Plastron lourd"
     },
     {
         "id": 1708,
@@ -5669,7 +5669,7 @@
         "data_size": 22,
         "slot_size": 22,
         "texte_orig": "Breastplate",
-        "texte_fr": "Breastplate"
+        "texte_fr": "Plastron"
     },
     {
         "id": 1709,
@@ -5677,7 +5677,7 @@
         "data_size": 20,
         "slot_size": 20,
         "texte_orig": "Breadplate",
-        "texte_fr": "Breadplate"
+        "texte_fr": "Plastrain"
     },
     {
         "id": 1710,
@@ -5701,7 +5701,7 @@
         "data_size": 24,
         "slot_size": 24,
         "texte_orig": "Chain[SP]Letter",
-        "texte_fr": "Chain[SP]Letter"
+        "texte_fr": "Cotte poste"
     },
     {
         "id": 1713,
@@ -5821,7 +5821,7 @@
         "data_size": 24,
         "slot_size": 24,
         "texte_orig": "Shining[SP]Helm",
-        "texte_fr": "Shining[SP]Helm"
+        "texte_fr": "Casque éclat"
     },
     {
         "id": 1728,
@@ -5829,7 +5829,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Heavenly[SP]Helm",
-        "texte_fr": "Heavenly[SP]Helm"
+        "texte_fr": "Casque divin"
     },
     {
         "id": 1729,
@@ -5837,7 +5837,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Achilles[SP]Helm",
-        "texte_fr": "Achilles[SP]Helm"
+        "texte_fr": "Casq. Achille"
     },
     {
         "id": 1730,
@@ -5885,7 +5885,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Eternity[SP]Helm",
-        "texte_fr": "Eternity[SP]Helm"
+        "texte_fr": "Casq. éternel"
     },
     {
         "id": 1736,
@@ -5893,7 +5893,7 @@
         "data_size": 24,
         "slot_size": 24,
         "texte_orig": "Forever[SP]Helm",
-        "texte_fr": "Forever[SP]Helm"
+        "texte_fr": "Casque à vie"
     },
     {
         "id": 1737,
@@ -5901,7 +5901,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Whenever[SP]Helm",
-        "texte_fr": "Whenever[SP]Helm"
+        "texte_fr": "Casq. parfois"
     },
     {
         "id": 1738,
@@ -5933,7 +5933,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Universe[SP]Helm",
-        "texte_fr": "Universe[SP]Helm"
+        "texte_fr": "Casq. univers"
     },
     {
         "id": 1742,
@@ -5941,7 +5941,7 @@
         "data_size": 22,
         "slot_size": 22,
         "texte_orig": "Galaxy[SP]Helm",
-        "texte_fr": "Galaxy[SP]Helm"
+        "texte_fr": "Casque nova"
     },
     {
         "id": 1743,
@@ -5949,7 +5949,7 @@
         "data_size": 22,
         "slot_size": 22,
         "texte_orig": "Galley[SP]Helm",
-        "texte_fr": "Galley[SP]Helm"
+        "texte_fr": "Casq.galère"
     },
     {
         "id": 1744,
@@ -5965,7 +5965,7 @@
         "data_size": 22,
         "slot_size": 22,
         "texte_orig": "Fluted[SP]Helm",
-        "texte_fr": "Fluted[SP]Helm"
+        "texte_fr": "Casq. strié"
     },
     {
         "id": 1746,
@@ -5973,7 +5973,7 @@
         "data_size": 24,
         "slot_size": 24,
         "texte_orig": "Fruited[SP]Helm",
-        "texte_fr": "Fruited[SP]Helm"
+        "texte_fr": "Casq. fruité"
     },
     {
         "id": 1747,
@@ -6029,7 +6029,7 @@
         "data_size": 32,
         "slot_size": 32,
         "texte_orig": "King[SP]Tigron[SP]Mask",
-        "texte_fr": "King[SP]Tigron[SP]Mask"
+        "texte_fr": "Masque Tigron"
     },
     {
         "id": 1754,
@@ -6061,7 +6061,7 @@
         "data_size": 28,
         "slot_size": 28,
         "texte_orig": "Amazon[SP]Hairpin",
-        "texte_fr": "Amazon[SP]Hairpin"
+        "texte_fr": "Épingle amaz."
     },
     {
         "id": 1758,
@@ -6117,7 +6117,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Great[SP]Spangen",
-        "texte_fr": "Great[SP]Spangen"
+        "texte_fr": "Grand Spangen"
     },
     {
         "id": 1765,
@@ -6133,7 +6133,7 @@
         "data_size": 24,
         "slot_size": 24,
         "texte_orig": "Spangly[SP]Helm",
-        "texte_fr": "Spangly[SP]Helm"
+        "texte_fr": "Casq.paillet"
     },
     {
         "id": 1767,
@@ -6189,7 +6189,7 @@
         "data_size": 22,
         "slot_size": 22,
         "texte_orig": "Kettle[SP]Helm",
-        "texte_fr": "Kettle[SP]Helm"
+        "texte_fr": "Chapel fer"
     },
     {
         "id": 1774,
@@ -6237,7 +6237,7 @@
         "data_size": 30,
         "slot_size": 30,
         "texte_orig": "Metal[SP]Faceguard",
-        "texte_fr": "Faceguard"
+        "texte_fr": "Visière métal"
     },
     {
         "id": 1780,
@@ -6245,7 +6245,7 @@
         "data_size": 34,
         "slot_size": 34,
         "texte_orig": "Leather[SP]Faceguard",
-        "texte_fr": "Cuir[SP]Faceguard"
+        "texte_fr": "Visière cuir"
     },
     {
         "id": 1781,
@@ -6253,7 +6253,7 @@
         "data_size": 28,
         "slot_size": 28,
         "texte_orig": "Silk[SP]Faceguard",
-        "texte_fr": "Faceguard"
+        "texte_fr": "Visière soie"
     },
     {
         "id": 1782,
@@ -6309,7 +6309,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Ostrich[SP]Beret",
-        "texte_fr": "Ostrich[SP]Beret"
+        "texte_fr": "Béret plumes"
     },
     {
         "id": 1789,
@@ -6317,7 +6317,7 @@
         "data_size": 14,
         "slot_size": 14,
         "texte_orig": "Hairpin",
-        "texte_fr": "Hairpin"
+        "texte_fr": "Épingle"
     },
     {
         "id": 1790,
@@ -6325,7 +6325,7 @@
         "data_size": 22,
         "slot_size": 22,
         "texte_orig": "Storm[SP]Bloom",
-        "texte_fr": "Storm[SP]Bloom"
+        "texte_fr": "Fleur orage"
     },
     {
         "id": 1791,
@@ -6445,7 +6445,7 @@
         "data_size": 20,
         "slot_size": 20,
         "texte_orig": "Rage[SP]Flora",
-        "texte_fr": "Rage[SP]Flora"
+        "texte_fr": "Flore rage"
     },
     {
         "id": 1806,
@@ -6469,7 +6469,7 @@
         "data_size": 32,
         "slot_size": 32,
         "texte_orig": "Sukhavati[SP]Flower",
-        "texte_fr": "Sukhavati[SP]Flower"
+        "texte_fr": "Fleur Sukhavati"
     },
     {
         "id": 1809,
@@ -6477,7 +6477,7 @@
         "data_size": 30,
         "slot_size": 30,
         "texte_orig": "Maserati[SP]Flower",
-        "texte_fr": "Maserati[SP]Flower"
+        "texte_fr": "Fleur Maserati"
     },
     {
         "id": 1810,
@@ -6501,7 +6501,7 @@
         "data_size": 18,
         "slot_size": 18,
         "texte_orig": "Hell[SP]Rose",
-        "texte_fr": "Hell[SP]Rose"
+        "texte_fr": "Rose mort"
     },
     {
         "id": 1813,
@@ -6509,7 +6509,7 @@
         "data_size": 20,
         "slot_size": 20,
         "texte_orig": "Smell[SP]Rose",
-        "texte_fr": "Smell[SP]Rose"
+        "texte_fr": "Rose odeur"
     },
     {
         "id": 1814,
@@ -6541,7 +6541,7 @@
         "data_size": 22,
         "slot_size": 22,
         "texte_orig": "Purple[SP]Rose",
-        "texte_fr": "Purple[SP]Rose"
+        "texte_fr": "Rose mauve"
     },
     {
         "id": 1818,
@@ -6549,7 +6549,7 @@
         "data_size": 24,
         "slot_size": 24,
         "texte_orig": "Revenge[SP]Leak",
-        "texte_fr": "Revenge[SP]Leak"
+        "texte_fr": "Fuite vengée"
     },
     {
         "id": 1819,
@@ -6557,7 +6557,7 @@
         "data_size": 24,
         "slot_size": 24,
         "texte_orig": "Silver[SP]Wheel",
-        "texte_fr": "Silver[SP]Wheel"
+        "texte_fr": "Roue argent"
     },
     {
         "id": 1820,
@@ -6565,7 +6565,7 @@
         "data_size": 24,
         "slot_size": 24,
         "texte_orig": "Moebius[SP]Ring",
-        "texte_fr": "Moebius[SP]Ring"
+        "texte_fr": "Ann. Moebius"
     },
     {
         "id": 1821,
@@ -6581,7 +6581,7 @@
         "data_size": 32,
         "slot_size": 32,
         "texte_orig": "High<End[SP]Chakram",
-        "texte_fr": "High<End[SP]Chakram"
+        "texte_fr": "Chakram luxe"
     },
     {
         "id": 1823,
@@ -6621,7 +6621,7 @@
         "data_size": 34,
         "slot_size": 34,
         "texte_orig": "Darkness[SP]Shuriken",
-        "texte_fr": "Darkness[SP]Shuriken"
+        "texte_fr": "Shuriken sombre"
     },
     {
         "id": 1828,
@@ -6661,7 +6661,7 @@
         "data_size": 20,
         "slot_size": 20,
         "texte_orig": "Twin[SP]Beard",
-        "texte_fr": "Twin[SP]Beard"
+        "texte_fr": "Barbes"
     },
     {
         "id": 1833,
@@ -6709,7 +6709,7 @@
         "data_size": 20,
         "slot_size": 20,
         "texte_orig": "Crane[SP]Edge",
-        "texte_fr": "Crane[SP]Edge"
+        "texte_fr": "Lame grue"
     },
     {
         "id": 1839,
@@ -6717,7 +6717,7 @@
         "data_size": 22,
         "slot_size": 22,
         "texte_orig": "Crane[SP]Razor",
-        "texte_fr": "Crane[SP]Razor"
+        "texte_fr": "Rasoir grue"
     },
     {
         "id": 1840,
@@ -6725,7 +6725,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Ladies&[SP]Razor",
-        "texte_fr": "Ladies&[SP]Razor"
+        "texte_fr": "Rasoir dames"
     },
     {
         "id": 1841,
@@ -6741,7 +6741,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Demon[SP]Tathlum",
-        "texte_fr": "Demon[SP]Tathlum"
+        "texte_fr": "Tathlum démon"
     },
     {
         "id": 1843,
@@ -6765,7 +6765,7 @@
         "data_size": 22,
         "slot_size": 22,
         "texte_orig": "King[SP]Falcon",
-        "texte_fr": "King[SP]Falcon"
+        "texte_fr": "Faucon roi"
     },
     {
         "id": 1846,
@@ -6773,7 +6773,7 @@
         "data_size": 16,
         "slot_size": 16,
         "texte_orig": "Pipe[SP]Fox",
-        "texte_fr": "Pipe[SP]Fox"
+        "texte_fr": "Renard"
     },
     {
         "id": 1847,
@@ -6781,7 +6781,7 @@
         "data_size": 22,
         "slot_size": 22,
         "texte_orig": "Megido[SP]Fire",
-        "texte_fr": "Megido[SP]Fire"
+        "texte_fr": "Feu Megido"
     },
     {
         "id": 1848,
@@ -7181,7 +7181,7 @@
         "data_size": 30,
         "slot_size": 30,
         "texte_orig": "Demolition[SP]Hand",
-        "texte_fr": "Demolition[SP]Hand"
+        "texte_fr": "Main démolition"
     },
     {
         "id": 1898,
@@ -7197,7 +7197,7 @@
         "data_size": 18,
         "slot_size": 18,
         "texte_orig": "Cat[SP]Punch",
-        "texte_fr": "Cat[SP]Punch"
+        "texte_fr": "Coup chat"
     },
     {
         "id": 1900,
@@ -7213,7 +7213,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Thousand[SP]Arms",
-        "texte_fr": "Thousand[SP]Arms"
+        "texte_fr": "Mille bras"
     },
     {
         "id": 1902,
@@ -7229,7 +7229,7 @@
         "data_size": 22,
         "slot_size": 22,
         "texte_orig": "Kitty[SP]Claws",
-        "texte_fr": "Kitty[SP]Claws"
+        "texte_fr": "Pattes chat"
     },
     {
         "id": 1904,
@@ -7237,7 +7237,7 @@
         "data_size": 18,
         "slot_size": 18,
         "texte_orig": "Hell[SP]Hand",
-        "texte_fr": "Hell[SP]Hand"
+        "texte_fr": "Main mort"
     },
     {
         "id": 1905,
@@ -7301,7 +7301,7 @@
         "data_size": 32,
         "slot_size": 32,
         "texte_orig": "Legendary[SP]Gloves",
-        "texte_fr": "Légend.[SP]Gants"
+        "texte_fr": "Gants légend."
     },
     {
         "id": 1913,
@@ -7309,7 +7309,7 @@
         "data_size": 40,
         "slot_size": 40,
         "texte_orig": "Turbo[SP]Beating[SP]Device",
-        "texte_fr": "Turbo[SP]Beating[SP]Device"
+        "texte_fr": "Frappeur turbo"
     },
     {
         "id": 1914,
@@ -7317,7 +7317,7 @@
         "data_size": 28,
         "slot_size": 28,
         "texte_orig": "Beating[SP]Device",
-        "texte_fr": "Beating[SP]Device"
+        "texte_fr": "Frappeur"
     },
     {
         "id": 1915,
@@ -7325,7 +7325,7 @@
         "data_size": 30,
         "slot_size": 30,
         "texte_orig": "Smacking[SP]Device",
-        "texte_fr": "Smacking[SP]Device"
+        "texte_fr": "Claqueur"
     },
     {
         "id": 1916,
@@ -7333,7 +7333,7 @@
         "data_size": 32,
         "slot_size": 32,
         "texte_orig": "High[SP]Jet[SP]Knuckle",
-        "texte_fr": "High[SP]Jet[SP]Knuckle"
+        "texte_fr": "Poing jet sup."
     },
     {
         "id": 1917,
@@ -7341,7 +7341,7 @@
         "data_size": 22,
         "slot_size": 22,
         "texte_orig": "Jet[SP]Knuckle",
-        "texte_fr": "Knuckle"
+        "texte_fr": "Poing jet"
     },
     {
         "id": 1918,
@@ -7349,7 +7349,7 @@
         "data_size": 16,
         "slot_size": 16,
         "texte_orig": "Jet[SP]Nail",
-        "texte_fr": "Jet[SP]Nail"
+        "texte_fr": "Clou jet"
     },
     {
         "id": 1919,
@@ -7389,7 +7389,7 @@
         "data_size": 36,
         "slot_size": 36,
         "texte_orig": "Valley[SP]of[SP]Darkness",
-        "texte_fr": "Valley[SP]of[SP]Darkness"
+        "texte_fr": "Vallée ténèbres"
     },
     {
         "id": 1924,
@@ -7397,7 +7397,7 @@
         "data_size": 36,
         "slot_size": 36,
         "texte_orig": "Stroke[SP]of[SP]Darkness",
-        "texte_fr": "Stroke[SP]of[SP]Darkness"
+        "texte_fr": "Frappe ténèbres"
     },
     {
         "id": 1925,
@@ -7405,7 +7405,7 @@
         "data_size": 34,
         "slot_size": 34,
         "texte_orig": "Spoke[SP]of[SP]Darkness",
-        "texte_fr": "Spoke[SP]of[SP]Darkness"
+        "texte_fr": "Rayon ténèbres"
     },
     {
         "id": 1926,
@@ -7413,7 +7413,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Megaten[SP]Glove",
-        "texte_fr": "Megaten[SP]Glove"
+        "texte_fr": "Gant Megaten"
     },
     {
         "id": 1927,
@@ -7421,7 +7421,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Megaton[SP]Glove",
-        "texte_fr": "Megaton[SP]Glove"
+        "texte_fr": "Gant Megaton"
     },
     {
         "id": 1928,
@@ -7429,7 +7429,7 @@
         "data_size": 30,
         "slot_size": 30,
         "texte_orig": "Megaphone[SP]Glove",
-        "texte_fr": "Megaphone[SP]Glove"
+        "texte_fr": "Gant mégaphone"
     },
     {
         "id": 1929,
@@ -7437,7 +7437,7 @@
         "data_size": 24,
         "slot_size": 24,
         "texte_orig": "Jamadhar[SP]Set",
-        "texte_fr": "Jamadhar[SP]Set"
+        "texte_fr": "Lot Jamadhar"
     },
     {
         "id": 1930,
@@ -7453,7 +7453,7 @@
         "data_size": 22,
         "slot_size": 22,
         "texte_orig": "Jammed[SP]Door",
-        "texte_fr": "Jammed[SP]Door"
+        "texte_fr": "Porte close"
     },
     {
         "id": 1932,
@@ -7461,7 +7461,7 @@
         "data_size": 32,
         "slot_size": 32,
         "texte_orig": "Guardian[SP]Knuckle",
-        "texte_fr": "Guardian[SP]Knuckle"
+        "texte_fr": "Poing gardien"
     },
     {
         "id": 1933,
@@ -7469,7 +7469,7 @@
         "data_size": 18,
         "slot_size": 18,
         "texte_orig": "Rage[SP]Claw",
-        "texte_fr": "Rage[SP]Claw"
+        "texte_fr": "Croc rage"
     },
     {
         "id": 1934,
@@ -7525,7 +7525,7 @@
         "data_size": 22,
         "slot_size": 22,
         "texte_orig": "Mail[SP]Duster",
-        "texte_fr": "Mail[SP]Duster"
+        "texte_fr": "Poing poste"
     },
     {
         "id": 1941,
@@ -7533,7 +7533,7 @@
         "data_size": 30,
         "slot_size": 30,
         "texte_orig": "Knuckle[SP]Dusters",
-        "texte_fr": "Knuckle[SP]Dusters"
+        "texte_fr": "Poing américain"
     },
     {
         "id": 1942,
@@ -7541,7 +7541,7 @@
         "data_size": 28,
         "slot_size": 28,
         "texte_orig": "Knuckle[SP]Biters",
-        "texte_fr": "Knuckle[SP]Biters"
+        "texte_fr": "Poing mordant"
     },
     {
         "id": 1943,
@@ -7565,7 +7565,7 @@
         "data_size": 20,
         "slot_size": 20,
         "texte_orig": "Clog[SP]Loves",
-        "texte_fr": "Clog[SP]Loves"
+        "texte_fr": "Sabots"
     },
     {
         "id": 1946,
@@ -7605,7 +7605,7 @@
         "data_size": 28,
         "slot_size": 28,
         "texte_orig": "Leather[SP]Gloves",
-        "texte_fr": "Cuir[SP]Gants"
+        "texte_fr": "Gants cuir"
     },
     {
         "id": 1951,
@@ -7645,7 +7645,7 @@
         "data_size": 20,
         "slot_size": 20,
         "texte_orig": "Antimatter",
-        "texte_fr": "Antimatter"
+        "texte_fr": "Antimat."
     },
     {
         "id": 1956,
@@ -7661,7 +7661,7 @@
         "data_size": 20,
         "slot_size": 20,
         "texte_orig": "True[SP]Force",
-        "texte_fr": "True[SP]Force"
+        "texte_fr": "Force pure"
     },
     {
         "id": 1958,
@@ -7669,7 +7669,7 @@
         "data_size": 38,
         "slot_size": 38,
         "texte_orig": "Legendary[SP]Supercase",
-        "texte_fr": "Legendary[SP]Supercase"
+        "texte_fr": "Super étui légend."
     },
     {
         "id": 1959,
@@ -7741,7 +7741,7 @@
         "data_size": 14,
         "slot_size": 14,
         "texte_orig": "The[SP]And",
-        "texte_fr": "The[SP]And"
+        "texte_fr": "Faim"
     },
     {
         "id": 1968,
@@ -7749,7 +7749,7 @@
         "data_size": 30,
         "slot_size": 30,
         "texte_orig": "Quasar[SP]Launcher",
-        "texte_fr": "Quasar[SP]Launcher"
+        "texte_fr": "Lanceur quasar"
     },
     {
         "id": 1969,
@@ -7757,7 +7757,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Quasar[SP]Cannon",
-        "texte_fr": "Quasar[SP]Cannon"
+        "texte_fr": "Canon quasar"
     },
     {
         "id": 1970,
@@ -7765,7 +7765,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Queasy[SP]Cannon",
-        "texte_fr": "Queasy[SP]Cannon"
+        "texte_fr": "Canon nausée"
     },
     {
         "id": 1971,
@@ -7773,7 +7773,7 @@
         "data_size": 28,
         "slot_size": 28,
         "texte_orig": "Power[SP]Graviton",
-        "texte_fr": "Power[SP]Graviton"
+        "texte_fr": "Graviton+"
     },
     {
         "id": 1972,
@@ -7805,7 +7805,7 @@
         "data_size": 38,
         "slot_size": 38,
         "texte_orig": "Full<Power[SP]Launcher",
-        "texte_fr": "Full<Power[SP]Launcher"
+        "texte_fr": "Lanceur max"
     },
     {
         "id": 1976,
@@ -7813,7 +7813,7 @@
         "data_size": 28,
         "slot_size": 28,
         "texte_orig": "Power[SP]Launcher",
-        "texte_fr": "Power[SP]Launcher"
+        "texte_fr": "Lanceur puiss."
     },
     {
         "id": 1977,
@@ -7821,7 +7821,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Power[SP]Luncher",
-        "texte_fr": "Power[SP]Luncher"
+        "texte_fr": "Panier repas"
     },
     {
         "id": 1978,
@@ -7917,7 +7917,7 @@
         "data_size": 30,
         "slot_size": 30,
         "texte_orig": "Special[SP]Mission",
-        "texte_fr": "Special[SP]Mission"
+        "texte_fr": "Mission spé."
     },
     {
         "id": 1990,
