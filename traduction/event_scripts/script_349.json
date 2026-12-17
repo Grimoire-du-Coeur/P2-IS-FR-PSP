@@ -834,7 +834,7 @@
     "nom_orig": "Garcon[SP]Soejima",
     "texte_orig": "What[SP]was[SP]it[SP]you[SP]wanted[SP]to[SP]ask?\n[1208][0004]Make[SP]small[SP]talk\n[1210][U+03BC]Ask[SP]about[SP]shopping\nAsk[SP]about[SP]dining[SP]in\n[1210][B_00][U+5501][B_00]ndisplayed[SP]selection",
     "nom_fr": "Garçon Soejima",
-    "texte_fr": "Que vouliez-vous demander?\n[1208][0004]Bavarder\n[1210][U+03BC]Parler boutique\nParler du repas[SP][SP][SP][SP][SP][SP][SP][SP]\n[1210][B_00][U+5501][B_00]Sélection cachée[03BC][SP][SP][SP]",
+    "texte_fr": "Que vouliez-vous demander?\n[1208][0004]Bavarder\n[1210][U+03BC]Parler boutique\nParler du repas[SP][SP][SP][SP][SP][SP][SP][SP]\n[1210][B_00][U+5501][B_00]ndisplayed[SP]selection",
     "question_orig": "What[SP]was[SP]it[SP]you[SP]wanted[SP]to[SP]ask?",
     "choix_orig": [
       "Make[SP]small[SP]talk",
@@ -906,7 +906,7 @@
     "nom_orig": "Garcon[SP]Soejima",
     "texte_orig": "The[SP]Full[SP]Metal[SP]Roar.",
     "nom_fr": "Garçon Soejima",
-    "texte_fr": "Le FullMetal Roar."
+    "texte_fr": "Le Full Metal Roar."
   },
   {
     "id": 55,
@@ -1026,7 +1026,7 @@
     "nom_orig": "Garcon[SP]Soejima",
     "texte_orig": "Au[SP]revoir...[1205][000F][SP]I[SP]shall[SP]await[SP]your[SP]return.",
     "nom_fr": "Garçon Soejima",
-    "texte_fr": "Au revoirJ'attendrai votre retour."
+    "texte_fr": "Au revoir...[1205][000F] J'attendrai votre retour."
   },
   {
     "id": 63,
