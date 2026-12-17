@@ -9,7 +9,7 @@ import struct
 
 import pytest
 
-from p2is.core.bnp_blocs import (lire_blocs, reconstruire, rle_compresser,
+from p2is.core.bnp_blocs import (lire_blocs, reconstruire, rle_allonger, rle_compresser,
                                  rle_decompresser, table_messages)
 from p2is.core.text import text_to_bytes
 from p2is.encoders.tm_eve_encoder import encoder_f_be, encoder_tm_eve, valider
@@ -126,3 +126,26 @@ def test_traductions_livrees_valides(fichier):
             if pb:
                 erreurs.append(f"{e['id']} : {', '.join(pb)}")
     assert not erreurs, f"{len(erreurs)} répliques refusées :\n" + "\n".join(erreurs[:30])
+
+def test_rle_allonger_garde_le_contenu():
+    data = b"ab" * 300 + bytes(40) + b"xyz" * 20
+    comp = rle_compresser(data)
+    for cible in (len(comp), len(comp) + 1, len(comp) + 37, len(comp) + 200):
+        long = rle_allonger(comp, cible)
+        assert len(long) == cible and rle_decompresser(long) == data
+    with pytest.raises(ValueError):
+        rle_allonger(comp, len(comp) - 1)
+
+
+def test_bloc_plus_court_ne_rompt_pas_la_chaine():
+    """Un bloc qui rétrécit garde sa taille : le bloc suivant reste à
+    l'alignement de pos + taille (sinon lire_blocs, comme le jeu, s'arrête)."""
+    gros = bytes(range(256)) * 12
+    d = (_bloc(0, bytes(0x40), typ=0) + _bloc(3, gros, place="juste")
+         + bytes((-(0x800 + 12 + len(rle_compresser(gros)))) % 0x800)
+         + _bloc(5, b"suite" * 50))
+    avant = lire_blocs(d)
+    out = reconstruire(d, {avant[1]["pos"]: bytes(len(gros))})  # se compresse en presque rien
+    apres = lire_blocs(out)
+    assert [(b["pos"], b["num"]) for b in apres] == [(b["pos"], b["num"]) for b in avant]
+    assert apres[1]["data"] == bytes(len(gros)) and apres[2]["data"] == b"suite" * 50

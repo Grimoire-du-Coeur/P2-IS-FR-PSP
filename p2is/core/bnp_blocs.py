@@ -11,8 +11,8 @@ Compression (RLE, différente du LZ des conteneurs « 01 02 ») :
   octet c >= 0x80 -> l'octet suivant, répété (c & 0x7F) + 3 fois.
 
 Le texte se trouve dans les blocs compressés. On ne le modifie JAMAIS dans le
-flux compressé : une copie LZ plus loin peut pointer sur les octets changés,
-et tout ce qui suit (texte et code) serait abîmé, d'où des plantages. On
+flux compressé : une réplique qui change de taille, ou qui coupe une séquence
+répétée, décale ou abîme tout ce qui suit (texte et code), d'où des plantages. On
 décompresse le bloc, on remplace le texte, on recompresse, et le bloc garde sa
 place dans le fichier (la taille du fichier ne change pas).
 """
@@ -61,6 +61,67 @@ def rle_compresser(data: bytes) -> bytes:
     vider()
     return bytes(out)
 
+def _couper(toks: list, manque: int):
+    """Coupe des littéraux en deux (+1 octet) et des répétitions >= 6 (+2)."""
+    res = []
+    for t in toks:
+        if t[0] == "L":
+            lit = t[1]
+            while manque and len(lit) >= 2:
+                res.append(("L", lit[:1]))
+                lit = lit[1:]
+                manque -= 1
+            res.append(("L", lit))
+        else:
+            n = t[1]
+            while manque >= 2 and n >= 6:
+                res.append(("R", 3, t[2]))
+                n -= 3
+                manque -= 2
+            res.append(("R", n, t[2]))
+    return res, manque
+
+
+def rle_allonger(comp: bytes, cible: int) -> bytes:
+    """Allonge un flux RLE jusqu'à exactement `cible` octets sans changer ce qu'il
+    décompresse : couper une suite de littéraux en deux ajoute 1 octet, couper une
+    répétition (>= 6) en deux en ajoute 2. ValueError si c'est impossible."""
+    if len(comp) > cible:
+        raise ValueError(f"trop gros : {len(comp)} > {cible} octets")
+    toks, pos = [], 0
+    while pos < len(comp):
+        c = comp[pos]
+        if c < 0x80:
+            toks.append(("L", bytes(comp[pos + 1:pos + 2 + c])))
+            pos += c + 2
+        else:
+            toks.append(("R", (c & 0x7F) + 3, comp[pos + 1]))
+            pos += 2
+    manque = cible - len(comp)
+    res, manque = _couper(toks, manque)
+    if manque:
+        # Bloc fait surtout de répétitions : on en écrit en littéraux (une
+        # répétition de n octets, 2 octets, devient n + 1 octets), puis on coupe.
+        conv = []
+        for t in res:
+            if t[0] == "R" and t[1] <= 128 and t[1] - 1 <= manque:
+                conv.append(("L", bytes([t[2]]) * t[1]))
+                manque -= t[1] - 1
+            else:
+                conv.append(t)
+        res, manque = _couper(conv, manque)
+    if manque:
+        raise ValueError(f"impossible d'allonger le flux de {manque} octet(s)")
+    out = bytearray()
+    for t in res:
+        if t[0] == "L":
+            out.append(len(t[1]) - 1)
+            out += t[1]
+        else:
+            out += bytes([0x80 | (t[1] - 3), t[2]])
+    return bytes(out)
+
+
 ENTETE = 12
 ALIGN = 0x800
 
@@ -95,6 +156,11 @@ def reconstruire(d: bytes, nouveaux: dict) -> bytes:
             raise ValueError(f"bloc 0x{b['pos']:x} non compressé")
         data = nouveaux[b["pos"]]
         comp = rle_compresser(data)
+        # Le bloc suivant se trouve à l'alignement de pos + taille totale : un bloc
+        # devenu plus court déplacerait ce calcul et la chaîne serait rompue (le
+        # jeu ne trouverait plus les blocs suivants). On garde donc au moins la
+        # taille d'origine en allongeant le flux, sans changer son contenu.
+        comp = rle_allonger(comp, max(len(comp), b["tot"] - ENTETE))
         if rle_decompresser(comp) != data:
             raise ValueError(f"bloc 0x{b['pos']:x} : recompression incorrecte")
         tot = ENTETE + len(comp)

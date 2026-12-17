@@ -76,8 +76,10 @@ def valider(en: str, fr: str) -> list:
         return [f"encodage : {e}"]
     if len(b_fr) % 2:
         return ["octet isolé ([B_xx])"]
+    en_unites = set(_unites(b_en))
     for u in _unites(b_fr):
-        if 0x7F <= u < 0x1100 and u not in _CODES_ACCENTS:
+        # un code présent dans l'anglais (symbole spécial) est permis
+        if 0x7F <= u < 0x1100 and u not in _CODES_ACCENTS and u not in en_unites:
             pb.append(f"caractère hors police U+{u:04X}")
             break
     c_en, c_fr = commandes(b_en), commandes(b_fr)
