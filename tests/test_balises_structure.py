@@ -6,8 +6,7 @@
 - [1113] / [1114] sont les noms des héros.
 
 Les menus ([1208]) sont reconstruits par l'encodeur à partir de choix_fr : exclus.
-F_BE et TM_EVE ont leur propre encodeur par segments, où [E4] est un marqueur
-d'animation géré à part : seuls les noms de héros y sont vérifiés.
+F_BE et TM_EVE sont en plus vérifiés par leur encodeur (voir test_tm_eve_encoder).
 """
 import glob
 import json
@@ -39,7 +38,6 @@ def test_balises_de_structure_conservees():
         for f, i, o, fr in _entrees()
         for b in BALISES
         if o.count(b) != fr.count(b)
-        and not (b in ("[E4]", "[1432]") and f in ("F_BE.json", "TM_EVE.json"))
     ]
     if erreurs:
         pytest.fail(f"{len(erreurs)} balise(s) perdue(s) :\n" + "\n".join(erreurs[:40]))

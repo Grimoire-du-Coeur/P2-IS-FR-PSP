@@ -102,7 +102,7 @@
     "nom_orig": "Rumormonger[SP]Chikarin",
     "texte_orig": "She[SP]found[SP]out[SP]the[SP]Cuss[SP]High[SP]guys[SP]who[SP]spread[SP]the\nrumor[SP]about[SP]the[SP]disease[SP]were[SP]at[SP]Zodiac,[SP]so[SP]she\nwent[SP]to[SP]infiltrate[SP]the[SP]club[SP]and[SP]talk[SP]to[SP]them.",
     "nom_fr": "Commère Chikarin",
-    "texte_fr": "Elle a découvert que les gars de Kakasu\nrépandant la rumeur de la maladie étaient\nau Zodiac, et est partieinfiltrer le club\npour leur parler."
+    "texte_fr": "Les gars de Kakasu qui répandent la rumeur de\nla maladie sont au Zodiac. Elle est partie\ninfiltrer le club pour leur parler."
   },
   {
     "id": 7,
@@ -702,7 +702,7 @@
     "nom_orig": "Ginko",
     "texte_orig": "Hmm,[SP]will[SP]a[SP]volcano[SP]erupt?[1205][000F][SP]A[SP]huge[SP]earthquake?[1205][000A]\nA[SP]tsunami?[1205][000A][SP]Meteors?[1205][000A][SP]Nuclear[SP]missiles?[1205][000A][SP]How's\nthe[SP]Earth[SP]gonna[SP]be[SP]destroyed?",
     "nom_fr": "Ginko",
-    "texte_fr": "Hmm, une éruption volcanique? [1205][000F] Un séisme?\n[000A]Tsunami? Météorites? Missiles nucléaires?\nComment la Terre va être détruite?"
+    "texte_fr": "Hmm, une éruption volcanique? [1205][000F] Un séisme?\nTsunami? Météorites? Missiles nucléaires?\nComment la Terre va être détruite?"
   },
   {
     "id": 47,
@@ -1513,7 +1513,7 @@
     "nom_orig": "Rumormonger[SP]Chikarin",
     "texte_orig": "Hmm?[SP]The[SP]Undie[SP]Boss[SP]at[SP]Kasugayama[SP]High[SP]is\nstepping[SP]down?[1205][000F][SP]That's[SP]amazing![SP]We[SP]can[SP]always\nuse[SP]rumors[SP]about[SP]Cuss[SP]High![SP]Now[SP]for[SP]yours...",
     "nom_fr": "Commère Chikarin",
-    "texte_fr": "Hmm? Le Boss des Calbutes du lycée Kakasu\nprend sa retraite? [1205][000F] Excellent! Ça sert\ntoujours, une rumeur sur Kakasu! Quant à\nlatienne..."
+    "texte_fr": "Hmm? Le Boss des Calbutes de Kakasu prend\nsa retraite?[1205][000F] Excellent! Une rumeur sur\nKakasu, ça sert toujours! Quant à la tienne..."
   },
   {
     "id": 97,
@@ -2233,7 +2233,7 @@
     "nom_orig": "Kazuya",
     "texte_orig": "But[SP]the[SP]kids[SP]who[SP]were[SP]just[SP]here[SP]said[SP]the[SP]five[SP]guys\nin[SP]the[SP]composite[SP]sketches[SP]were[SP]heroes[SP]fighting\nthe[SP]Masked[SP]Circle.[1205][000F][SP]Could[SP]they[SP]be[SP]innocent?",
     "nom_fr": "Kazuya",
-    "texte_fr": "Mais les mômes juste avant ont dit que les\ncinq gars des portraits-robots sont des héros\naffrontant le [1205][000F] Cercle Masqué.\nSont-ilsinnocents?"
+    "texte_fr": "Mais les mômes juste avant ont dit que les cinq\ngars des portraits-robots sont des héros\naffrontant le [1205][000F] Cercle Masqué. Sont-ilsinnocents?"
   },
   {
     "id": 145,
@@ -2398,7 +2398,7 @@
     "nom_orig": "Yukiko",
     "texte_orig": "They[SP]released[SP]composite[SP]sketches[SP]of[SP]the[SP]culprits,\nso[SP]we[SP]can[SP]rest[SP]easy.[SP]They'll[SP]be[SP]arrested[SP]soon\nenough.[SP]Whew...[SP]my[SP]appetite's[SP]coming[SP]back.",
     "nom_fr": "Yukiko",
-    "texte_fr": "Ils ont publié les portraits-robots des\ncoupables, donc on peut se relaxer. Ils se\nferont arrêter d'ici peu. Fiou... mon\nappétitrevient."
+    "texte_fr": "Ils ont publié les portraits-robots des\ncoupables, donc on peut se relaxer. Ils se feront\narrêter d'ici peu. Fiou... mon appétitrevient."
   },
   {
     "id": 156,
@@ -2905,7 +2905,7 @@
     "nom_orig": "Fuyuko",
     "texte_orig": "If[SP]you[SP]take[SP]my[SP]point,[SP]try[SP]one[SP]more[SP]time.[SP]I'll\ngive[SP]you[SP]this[SP][E4][NULL][NULL][0004][U+1433][NULL][NULL][0004]Mediarama[SP]Card[E4][NULL][NULL][0002][SP]anyway,[SP]but\nnext[SP]time,[SP]bring[SP]back[SP]a[SP][E4][NULL][NULL][0006]Yacht[SP]Hat[E4][NULL][NULL][0002]!",
     "nom_fr": "Fuyuko",
-    "texte_fr": "Si tu comprends, réessaye. Je te donnerais\ncette [E4][NULL][NULL][0004][NULL][NULL][0004]Carte Mediarama[E4][NULL][NULL][0002], mais la prochaine\nfois, amène-moi un [E4][NULL][NULL][0006]Chapeau de Yacht[E4][NULL][NULL][0002]!"
+    "texte_fr": "Si tu comprends, réessaye. Je te donnerais\ncette [E4][NULL][NULL][0004][U+1433][NULL][NULL][0004]Carte Mediarama[E4][NULL][NULL][0002], mais la prochaine\nfois, amène-moi un [E4][NULL][NULL][0006]Chapeau de Yacht[E4][NULL][NULL][0002]!"
   },
   {
     "id": 188,
@@ -2950,7 +2950,7 @@
     "nom_orig": "Fuyuko",
     "texte_orig": "Thank[SP]you[SP]so[SP]much,[SP][1113]-kun![1205][000F][SP]Here,[SP]this\n[E4][NULL][NULL][0004][U+1433][NULL][NULL][0004]Sacrifice[SP]Card[E4][NULL][NULL][0002][SP]is[SP]yours.[SP]Put[SP]it[SP]to[SP]good\nuse...[1205][000F][SP]Bleheheheheh.",
     "nom_fr": "Fuyuko",
-    "texte_fr": "Merci beaucoup, [1113]! Tiens, [1205][000F] cette\n[E4][NULL][NULL][0004][NULL][NULL][0004]Carte de Sacrifice[E4][NULL][NULL][0002] est à toi.\nFais-en bon usage... Bléhéhéhéhé."
+    "texte_fr": "Merci beaucoup, [1113]-kun![1205][000F] Tiens, cette\n[E4][NULL][NULL][0004][U+1433][NULL][NULL][0004]Carte Sacrifice[E4][NULL][NULL][0002] est à toi.\nFais-en bon usage...[1205][000F] Bléhéhéhéhé."
   },
   {
     "id": 191,

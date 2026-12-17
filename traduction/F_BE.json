@@ -1,2342 +1,1143 @@
 [
     {
-        "id": 0,
-        "offset": 61728,
-        "data_size": 324,
-        "slot_size": 324,
-        "_sub_offset": 0,
-        "_sub_len": 274,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Rhadamanthus",
-        "texte_orig": "I[SP]am[SP][E4][B_81][B_00][B_1B][0005]Rhadamanthus[E4][B_81][B_00][B_7F][0002]...[SP]the[SP]judge[SP]of[SP]the\nnetherworld.[SP]I[SP]shall[SP]sever[SP]your[SP]foes'[SP]sins[U+0143][U+7711][B_00]ith[SP]my[SP]blade[SP]of[SP]judgement!\n[1107][E1][E2][E3][E4][B_81][B_00][B_33]",
-        "nom_fr": "Rhadamanthus",
-        "texte_fr": "Je suis [0005]Rhadamanthus... [0002]le juge\ndes enfers. Je romprais les péchés\nde tes ennemis avec ma lame!\n[1107][E4][B_81][B_00][B_1B][E4][B_81][B_00][B_7F][0143][7711][B_00][E1][E2][E3][E4][B_81][B_00][B_33]"
-    },
-    {
-        "id": 1,
-        "offset": 61728,
-        "data_size": 324,
-        "slot_size": 324,
-        "_sub_offset": 274,
-        "_sub_len": 50,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Lisa",
-        "texte_orig": "Aaaaaaaagh...!\n[1107][E1][E2][E3]",
-        "nom_fr": "Lisa",
-        "texte_fr": "Aaaaaarrgh...!\n[1107][E1][E2][E3]"
-    },
-    {
-        "id": 2,
-        "offset": 62122,
-        "data_size": 318,
-        "slot_size": 318,
-        "_sub_offset": 0,
-        "_sub_len": 234,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Eros",
-        "texte_orig": "I[SP]am[SP][E4][B_81][B_00][B_0B][0005]Eros[E4][B_81][B_00][B_7F][0002]...[SP]My[SP]golden[SP]arrows[SP]kindle\nlove's[SP]flames...[SP]I[SP]shall[SP]be[SP]your[SP]st[U+723B][B_00]ength,\nmy[SP]other[SP]self...\n[1107][E1][E2][E3][E4][B_81][B_00][B_55]",
-        "nom_fr": "Eros",
-        "texte_fr": "Je suis [0005]Eros[0002]... Mes flèches d'or\nallument l'amour... Je serai ta force,\nmon autre moi...\n[1107][E4][B_81][B_00][B_0B][E4][B_81][B_00][B_7F][723B][B_00][E1][E2][E3][E4][B_81][B_00][B_55]"
-    },
-    {
-        "id": 3,
-        "offset": 62122,
-        "data_size": 318,
-        "slot_size": 318,
-        "_sub_offset": 234,
-        "_sub_len": 84,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Eikichi",
-        "texte_orig": "H-H-How[SP]can[SP]you[SP]use[SP]it[SP]too!?\n[1107][E1][E2][E3]",
-        "nom_fr": "Eikichi",
-        "texte_fr": "C-C-Quoi, toi aussi!?\n[1107][SP][SP][SP][SP][SP][E1][E2][E3]"
-    },
-    {
-        "id": 4,
-        "offset": 123394,
-        "data_size": 282,
-        "slot_size": 282,
-        "_sub_offset": 0,
-        "_sub_len": 204,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Joker",
-        "texte_orig": "As[SP]a[SP]parting[SP]gift,[SP]I'll[SP]show[SP]you[SP]something\ninteresting...[U+2047][U+4E11][B_00]ot[SP]Personas,[SP]but[SP]true[SP]demons!\n[E1][E2][E3][E4][B_81][B_00][B_4F]",
-        "nom_fr": "Joker",
-        "texte_fr": "Cadeau d'adieu: je vais te montrer\nmieux que des Personae.\nDe vrais démons!\n[SP][SP][SP][SP][SP][SP][SP][2047][4E11][B_00][SP][SP][SP][SP][E1][E2][E3][E4][B_81][B_00][B_4F]"
-    },
-    {
-        "id": 5,
-        "offset": 123394,
-        "data_size": 282,
-        "slot_size": 282,
-        "_sub_offset": 204,
-        "_sub_len": 78,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Lisa",
-        "texte_orig": "Wh-What[SP]are[SP]those[SP]things...!?\n[E1][E2][E3]",
-        "nom_fr": "Lisa",
-        "texte_fr": "C-C'est quoi ça...!?\n[SP][SP][SP][E1][E2][E3]"
-    },
+        "id": "e000:1240",
+        "taille": 42,
+        "nom": "Eikichi",
+        "texte_orig": "Come,[SP]Deathbringer!\n[1107]",
+        "texte_fr": "Viens Deathbringer!\n[1107]"
+    },
+    {
+        "id": "e000:1292",
+        "taille": 236,
+        "nom": "Rhadamanthus",
+        "texte_orig": "I[SP]am[SP][E4][NULL][NULL][0005]Rhadamanthus[E4][NULL][NULL][0002]...[SP]the[SP]judge[SP]of[SP]the\nnetherworld.[SP]I[SP]shall[SP]sever[SP]your[SP]foes'[SP]sins\nwith[SP]my[SP]blade[SP]of[SP]judgement!\n[1107]",
+        "texte_fr": "Je suis [E4][NULL][NULL][0005]Rhadamanthus[E4][NULL][NULL][0002]... le juge\ndes enfers. Je trancherai les péchés\nde tes ennemis avec ma lame!\n[1107]"
+    },
+    {
+        "id": "e000:1396",
+        "taille": 32,
+        "nom": "Lisa",
+        "texte_orig": "Aaaaaaaagh...!\n[1107]",
+        "texte_fr": "Aaaaaarrgh...!\n[1107]"
+    },
+    {
+        "id": "e000:13ce",
+        "taille": 42,
+        "nom": "Lisa",
+        "texte_orig": "Haime...[SP]Seriously?\n[1107]",
+        "texte_fr": "Haime... Sérieux?\n[1107]"
+    },
+    {
+        "id": "e000:1410",
+        "taille": 212,
+        "nom": "Eros",
+        "texte_orig": "I[SP]am[SP][E4][NULL][NULL][0005]Eros[E4][NULL][NULL][0002]...[SP]My[SP]golden[SP]arrows[SP]kindle\nlove's[SP]flames...[SP]I[SP]shall[SP]be[SP]your[SP]strength,\nmy[SP]other[SP]self...\n[1107]",
+        "texte_fr": "Je suis [E4][NULL][NULL][0005]Eros[E4][NULL][NULL][0002]... Mes flèches d'or\nallument l'amour... Je serai ta force,\nmon autre moi...\n[1107]"
+    },
+    {
+        "id": "e000:1502",
+        "taille": 60,
+        "nom": "Eikichi",
+        "texte_orig": "H-H-How[SP]can[SP]you[SP]use[SP]it[SP]too!?\n[1107]",
+        "texte_fr": "C-C-Quoi, toi aussi!?\n[1107]"
+    },
+    {
+        "id": "e000:1568",
+        "taille": 58,
+        "nom": "Unknown[SP]voice",
+        "texte_orig": "Fear[SP]not...[SP]Take[SP]my[SP]hand...\n[1107]",
+        "texte_fr": "Viens... Prends ma main...\n[1107]"
+    },
+    {
+        "id": "e000:15b4",
+        "taille": 18,
+        "nom": "[1113]",
+        "texte_orig": "......!\n[1107]",
+        "texte_fr": "......\n[1107]"
+    },
+    {
+        "id": "e000:15e6",
+        "taille": 270,
+        "nom": "Vulcanus",
+        "texte_orig": "I[SP]am[SP]thou...[SP]Thou[SP]art[SP]I...[SP]From[SP]the[SP]sea[SP]of\nthy[SP]soul[SP]I[SP]cometh...[SP]The[SP]bearer[SP]of[SP]the\ninferno[SP]that[SP]burns[SP]away[SP]impurity,[SP][E4][NULL][NULL][0005]Vulcanus[E4][NULL][NULL][0002]!\n[1107]",
+        "texte_fr": "Je suis toi... Tu es moi... De l'océan de\nton âme, je viens... Porteur du brasier\nqui consume l'impureté, [E4][NULL][NULL][0005]Vulcanus[E4][NULL][NULL][0002]!\n[1107]"
+    },
+    {
+        "id": "1d000:1438",
+        "taille": 176,
+        "nom": "Joker",
+        "texte_orig": "As[SP]a[SP]parting[SP]gift,[SP]I'll[SP]show[SP]you[SP]something\ninteresting...[SP]Not[SP]Personas,[SP]but[SP]true[SP]demons!",
+        "texte_fr": "Cadeau d'adieu: voici bien mieux que\ndes Personae... De vrais démons![SP]"
+    },
+    {
+        "id": "1d000:1502",
+        "taille": 58,
+        "nom": "Lisa",
+        "texte_orig": "Wh-What[SP]are[SP]those[SP]things...!?",
+        "texte_fr": "C-C'est quoi ça...!?\n"
+    },
+    {
+        "id": "1d000:1550",
+        "taille": 14,
+        "nom": "[1113]",
+        "texte_orig": "......!",
+        "texte_fr": "......"
+    },
+    {
+        "id": "1d000:1578",
+        "taille": 116,
+        "nom": "Lisa",
+        "texte_orig": "Fanna...![SP]There's[SP]no[SP]way[SP]I'm[SP]letting[SP]those\nthings[SP]kill[SP]me!",
+        "texte_fr": "Fanna...! Pas question que ces\nchoses me tuent!\n"
+    },
+    {
+        "id": "1d000:160c",
+        "taille": 168,
+        "nom": "Eikichi",
+        "texte_orig": "You[SP]guys![SP]Work[SP]with[SP]me[SP]here![SP]If[SP]we[SP]all[SP]attack\ntogether,[SP]we[SP]just[SP]might[SP]pull[SP]this[SP]off!",
+        "texte_fr": "Hé, vous! Aidez-moi un peu! Si on attaque\ntous ensemble, on peut s'en sortir!\n"
+    },
+    {
+        "id": "1d000:16d0",
+        "taille": 214,
+        "nom": "Joker",
+        "texte_orig": "A[SP]Fusion[SP]Spell...[SP]A[SP]laudable[SP]idea,[SP]but[SP]it's\nmuch[SP]too[SP]weak.[SP]You'll[SP]never[SP]best[SP]me[SP]with\nsuch[SP]a[SP]paltry[SP]offense.",
+        "texte_fr": "Un Sort de Fusion... Louable idée,\nmais bien trop faible. Jamais tu ne\nme vaincras avec si piètre attaque.[SP]"
+    },
+    {
+        "id": "1d000:17c2",
+        "taille": 240,
+        "nom": "Joker",
+        "texte_orig": "Eikichi[SP]Mishina...[SP]Lisa[SP]Silverman...[SP]And[SP]you,\nthe[SP]Thief...[SP]It's[SP]time[SP]you[SP]died![SP]You[SP]cannot\nescape[SP]the[SP]wheel[SP]of[SP]fortune!\n[1107]",
+        "texte_fr": "Eikichi Mishina... Lisa Silverman... Et toi,\nle Voleur... Votre heure est venue! Nul\nn'échappe à la roue du destin!\n[1107]"
+    },
+    {
+        "id": "2c000:1e84",
+        "taille": 76,
+        "nom": "Eikichi",
+        "texte_orig": "Look[SP]out![SP]You[SP]gotta[SP]stay[SP]back,[SP]ladies!",
+        "texte_fr": "Attention! Derrière moi,\nles filles!"
+    },
+    {
+        "id": "2c000:1ee8",
+        "taille": 136,
+        "nom": "Maya",
+        "texte_orig": "What[SP]was[SP]that[SP]for!?[SP]School[SP]violence[SP]is\nso[SP]passe,[SP]I'll[SP]have[SP]you[SP]know!",
+        "texte_fr": "Ça va pas!? La violence à l'école,\nc'est tellement dépassé!"
+    },
+    {
+        "id": "2c000:1f8c",
+        "taille": 150,
+        "nom": "Yukino",
+        "texte_orig": "Maya-san,[SP]these[SP]guys[SP]aren't[SP]human[SP]anymore!\nThey're[SP]demons![SP]You[SP]have[SP]to[SP]run!",
+        "texte_fr": "Maya-san, ils ne sont plus humains!\nCe sont des démons! Fuyez!"
+    },
+    {
+        "id": "2c000:203c",
+        "taille": 64,
+        "nom": "Ginko",
+        "texte_orig": "H-How[SP]do[SP]you[SP]know[SP]about[SP]demons!?",
+        "texte_fr": "T-Tu connais les démons!?"
+    },
+    {
+        "id": "2c000:2094",
+        "taille": 66,
+        "nom": "Maya",
+        "texte_orig": "D...[SP]Demons!?[1205][001E][SP]B-But[SP]if[SP]I[SP]run...",
+        "texte_fr": "D...[1205][001E] Démons!? Si je fuis..."
+    },
+    {
+        "id": "2c000:20f2",
+        "taille": 160,
+        "nom": "Yukino",
+        "texte_orig": "I'll[SP]handle[SP]this,[SP]so[SP]get[SP]going![1205][001E][SP]Let's[SP]see,\nit's[SP]been[SP]a[SP]while...[SP]but[SP]here[SP]goes!",
+        "texte_fr": "Je m'en occupe, filez![1205][001E] Voyons voir,\nça fait un bail... mais allons-y!"
+    },
+    {
+        "id": "2c000:21aa",
+        "taille": 120,
+        "nom": "Maya",
+        "texte_orig": "You[SP]can[SP]hear[SP]me,[SP]right?[SP]My[SP]guardian[SP]angel...[1205][001E]\nCome[SP]to[SP]me!\n[1107]",
+        "texte_fr": "Tu m'entends, hein? Mon ange gardien...[1205][001E]\nViens à moi!\n[1107]"
+    },
+    {
+        "id": "2c000:223a",
+        "taille": 238,
+        "nom": "Maia",
+        "texte_orig": "I[SP]am[SP][E4][NULL][NULL][0005]Maia[E4][NULL][NULL][0002]...[1205][001E][SP]The[SP]workings[SP]of[SP]the[SP]Pleiades\nshining[SP]in[SP]the[SP]heavens[SP]shall[SP]be[SP]yours,\nbearer[SP]of[SP]the[SP]full[SP]moon...\n[1107]",
+        "texte_fr": "Je suis [E4][NULL][NULL][0005]Maia[E4][NULL][NULL][0002]...[1205][001E] L'œuvre des Pléiades qui\nbrillent au firmament sera tienne,\nporteuse de la pleine lune...\n[1107]"
+    },
+    {
+        "id": "2c000:2344",
+        "taille": 36,
+        "nom": "Yukino",
+        "texte_orig": "...P...[SP]Persona!\n[1107]",
+        "texte_fr": "...P...Persona!\n[1107]"
+    },
+    {
+        "id": "2c000:2382",
+        "taille": 260,
+        "nom": "Vesta",
+        "texte_orig": "I[SP]am[SP][E4][NULL][NULL][0005]Vesta[E4][NULL][NULL][0002]...[1205][001E][SP]In[SP]your[SP]destiny[SP]to[SP]accompany\nyour[SP]true[SP]love[SP]and[SP]lead[SP]the[SP]lost[SP]ones,[SP]I[SP]shall\nprotect[SP]you[SP]with[SP]my[SP]flame...\n[1107]",
+        "texte_fr": "Je suis [E4][NULL][NULL][0005]Vesta[E4][NULL][NULL][0002]...[1205][001E] Toi qui dois suivre ton\nvéritable amour et guider les égarés,\nma flamme te protégera...\n[1107]"
+    },
+    {
+        "id": "3b800:44c",
+        "taille": 86,
+        "nom": "Ginko",
+        "texte_orig": "Kehhei![SP]And[SP]you[SP]call[SP]yourself[SP]a[SP]teacher!?\n[1107]",
+        "texte_fr": "Kehhei! Et tu te dis professeur!?\n[1107]"
+    },
+    {
+        "id": "3b800:4d0",
+        "taille": 232,
+        "nom": "Principal[SP]Hanya",
+        "texte_orig": "Tough[SP]love[SP]must[SP]be[SP]applied[SP]to[SP]delinquent\nstudents.[SP]I'll[SP]teach[SP]you[SP]the[SP]dignity[SP]and\nauthority[SP]of[SP]a[SP]proper[SP]principal!\n[1107]",
+        "texte_fr": "Les délinquants méritent la main de fer.\nJe vais t'apprendre l'autorité\nd'un vrai proviseur!\n[1107]"
+    },
+    {
+        "id": "49800:80a",
+        "taille": 82,
+        "nom": "Leader",
+        "texte_orig": "I'll[SP]kill[SP]you[SP]all[SP]with[SP]my[SP]Deathbringer!\n[1107]",
+        "texte_fr": "Ma Deathbringer va tous vous tuer!\n[1107]"
+    },
+    {
+        "id": "49800:87a",
+        "taille": 58,
+        "nom": "Eikichi",
+        "texte_orig": "Stay[SP]outta[SP]this![SP]He's[SP]mine!\n[1107]",
+        "texte_fr": "Pas touche! Il est à moi!\n[1107]"
+    },
+    {
+        "id": "49800:8cc",
+        "taille": 110,
+        "nom": "Maya",
+        "texte_orig": "Calm[SP]down,[SP]Eikichi-kun![SP]You[SP]can't[SP]win[SP]this\none[SP]alone!\n[1107]",
+        "texte_fr": "Du calme, Eikichi! Tu ne peux pas\ngagner seul!\n[1107]"
+    },
+    {
+        "id": "58000:3fc",
+        "taille": 106,
+        "nom": "Yasuo",
+        "texte_orig": "I-I[SP]won't[SP]let[SP]anyone[SP]interfere[SP]with[SP]my[SP]dream!\nEver!\n[1107]",
+        "texte_fr": "J-Je ne laisserai personne gâcher mon rêve!\nJamais!\n[1107]"
+    },
+    {
+        "id": "58000:484",
+        "taille": 108,
+        "nom": "Eikichi",
+        "texte_orig": "You[SP]son[SP]of[SP]a[SP]bitch...[SP]I'll[SP]beat[SP]some[SP]sense\ninto[SP]you!\n[1107]",
+        "texte_fr": "Enfoiré... Je vais te remettre\nles idées en place!\n[1107]"
+    },
+    {
+        "id": "66000:408",
+        "taille": 232,
+        "nom": "Prince[SP]Taurus",
+        "texte_orig": "Lisa,[SP]you're[SP]the[SP]only[SP]woman[SP]who[SP]didn't\nfall[SP]for[SP]me...[SP]All[SP]right,[SP]then.[SP]I[SP]don't[SP]mind\nusing[SP]force[SP]where[SP]appropriate.\n[1107]",
+        "texte_fr": "Lisa, toi seule as résisté à mon charme...\nSoit. La force ne me dérange pas\ns'il le faut.\n[1107]"
+    },
+    {
+        "id": "66000:50a",
+        "taille": 120,
+        "nom": "Ginko",
+        "texte_orig": "Whatever![SP]Don't[SP]underestimate[SP]the[SP]power[SP]of\na[SP]girl[SP]in[SP]love!\n[1107]",
+        "texte_fr": "Bref! Ne sous-estime pas la\nforce d'une fille amoureuse!\n[1107]"
+    },
+    {
+        "id": "74000:a16",
+        "taille": 62,
+        "nom": "Maya",
+        "texte_orig": "Sorry[SP]for[SP]the[SP]wait,[SP]everyone!\n[1107]",
+        "texte_fr": "Désolée pour l'attente!\n[1107]"
+    },
+    {
+        "id": "74000:a70",
+        "taille": 100,
+        "nom": "Yukino",
+        "texte_orig": "How[SP]dare[SP]you[SP]do[SP]this[SP]to[SP]her...\nYou're[SP]gonna[SP]pay!\n[1107]",
+        "texte_fr": "Comment osez-vous lui faire\nça... Vous paierez!\n[1107]"
+    },
+    {
+        "id": "74000:afe",
+        "taille": 130,
+        "nom": "Prince[SP]Taurus",
+        "texte_orig": "Hah...[SP]I[SP]have[SP]a[SP]fondness[SP]for[SP]strong-minded\nwomen[SP]as[SP]well.[SP]Come.\n[1107]",
+        "texte_fr": "Hah... J'aime aussi les femmes de\ncaractère. Approche.\n[1107]"
+    },
+    {
+        "id": "74000:b98",
+        "taille": 60,
+        "nom": "Maya",
+        "texte_orig": "Ciaaao,[SP]Lisa![SP]Are[SP]you[SP]okay!?\n[1107]",
+        "texte_fr": "Ciaaao, Lisa! Ça va!?\n[1107]"
+    },
+    {
+        "id": "74000:bee",
+        "taille": 96,
+        "nom": "Ginko",
+        "texte_orig": "Arrrgh,[SP]I've[SP]been[SP]waiting[SP]for[SP]you[SP]to[SP]get[SP]here!\n[1107]",
+        "texte_fr": "Arrrgh, j'attendais que tu arrives ici!\n[1107]"
+    },
+    {
+        "id": "74000:c78",
+        "taille": 120,
+        "nom": "Prince[SP]Taurus",
+        "texte_orig": "Hah...[SP]It[SP]doesn't[SP]matter[SP]how[SP]many[SP]of[SP]you\nstand[SP]against[SP]me!\n[1107]",
+        "texte_fr": "Hah... Peu importe combien vous\nêtes à me défier!\n[1107]"
+    },
+    {
+        "id": "82800:5f0",
+        "taille": 132,
+        "nom": "Prince[SP]Taurus",
+        "texte_orig": "Ngh...[SP]You[SP]are[SP]indeed[SP]the[SP]Cursed[SP]Star...\nI[SP]didn't[SP]expect[SP]this...\n[1107]",
+        "texte_fr": "Ngh... Tu es bien l'Étoile Maudite...\nInattendu...\n[1107]"
+    },
+    {
+        "id": "82800:68c",
+        "taille": 118,
+        "nom": "Maya",
+        "texte_orig": "Sorry[SP]to[SP]keep[SP]you[SP]waiting,[SP]everyone!\n...Wait,[SP]is[SP]it[SP]over?\n[1107]",
+        "texte_fr": "Désolée pour l'attente!\n...C'est déjà fini?\n[1107]"
+    },
+    {
+        "id": "82800:71e",
+        "taille": 88,
+        "nom": "Yukino",
+        "texte_orig": "I[SP]don't[SP]even[SP]get[SP]a[SP]turn?[SP]Man,[SP]what[SP]a[SP]wimp.\n[1107]",
+        "texte_fr": "Même pas un tour? Quelle lavette.\n[1107]"
+    },
+    {
+        "id": "90800:5c0",
+        "taille": 210,
+        "nom": "Prince[SP]Taurus",
+        "texte_orig": "Haha...[SP]Now[SP]what,[SP]Lisa?[SP]If[SP]you[SP]don't[SP]hurry\nand[SP]defeat[SP]me,[SP]you'll[SP]burn[SP]to[SP]death[SP]along\nwith[SP]your[SP]friends.\n[1107]",
+        "texte_fr": "Haha... Et maintenant, Lisa? Si tu tardes\nà me vaincre, tu brûleras\navec tes amis.\n[1107]"
+    },
+    {
+        "id": "90800:6ac",
+        "taille": 166,
+        "nom": "Ginko",
+        "texte_orig": "Oh,[SP]I'll[SP]protect[SP]Sheba[SP]and[SP]Mee-ho[SP]all[SP]right!\nAnd[SP]I[SP]WILL[SP]beat[SP]the[SP]crap[SP]out[SP]of[SP]you!\n[1107]",
+        "texte_fr": "Je vais les protéger, Sheba et Mee-ho!\nEt te mettre une raclée!\n[1107]"
+    },
+    {
+        "id": "90800:76e",
+        "taille": 66,
+        "nom": "Yukino",
+        "texte_orig": "Lisa![SP]Let's[SP]get[SP]this[SP]over[SP]with!\n[1107]",
+        "texte_fr": "Lisa! Finissons-en!\n[1107]"
+    },
+    {
+        "id": "9e800:218",
+        "taille": 130,
+        "nom": "Prince[SP]Taurus",
+        "texte_orig": "Ngh...[SP]You[SP]are[SP]indeed[SP]the[SP]Cursed[SP]Star...\nI[SP]let[SP]my[SP]guard[SP]down...\n[1107]",
+        "texte_fr": "Ngh... Tu es bien l'Étoile Maudite...\nJ'ai baissé ma garde...\n[1107]"
+    },
+    {
+        "id": "ac800:582",
+        "taille": 84,
+        "nom": "Maya",
+        "texte_orig": "I[SP]think[SP]someone[SP]needs[SP]a[SP]good[SP]spanking...\n[1107]",
+        "texte_fr": "Quelqu'un mérite une\nbonne raclée...\n[1107]"
+    },
+    {
+        "id": "ac800:600",
+        "taille": 44,
+        "nom": "Maya[SP]&[SP]Ixquic",
+        "texte_orig": "It's[SP]whoop-ass[SP]time!\n[1107]",
+        "texte_fr": "À la raclée!\n[1107]"
+    },
+    {
+        "id": "ac800:648",
+        "taille": 84,
+        "nom": "Ixquic",
+        "texte_orig": "Hey![SP]Copycat![SP]I[SP]came[SP]up[SP]with[SP]that[SP]first!\n[1107]",
+        "texte_fr": "Hé! Copieur! C'était mon idée!\n[1107]"
+    },
+    {
+        "id": "ba800:38c",
+        "taille": 232,
+        "nom": "Tatsuya[SP]Sudou",
+        "texte_orig": "Hyaaahaha![SP]Silence,[SP]witch![SP]I'll[SP]kill[SP]you!\nI'll[SP]burn[SP]you[SP]all[SP]to[SP]ashes![SP]This[SP]painful[SP]burn\nfuels[SP]my[SP]rage[SP]against[SP]you!\n[1107]",
+        "texte_fr": "Hyaaahaha! Silence, sorcière! Je vous tuerai!\nJe vous réduirai en cendres! Cette brûlure\nnourrit ma rage!\n[1107]"
+    },
+    {
+        "id": "ba800:48c",
+        "taille": 110,
+        "nom": "Maya",
+        "texte_orig": "I[SP]won't[SP]let[SP]my[SP]fear[SP]get[SP]the[SP]best[SP]of[SP]me...\never[SP]again!\n[1107]",
+        "texte_fr": "Je ne me laisserai plus jamais\nvaincre par la peur!\n[1107]"
+    },
+    {
+        "id": "c8800:34e0",
+        "taille": 176,
+        "nom": "Tatsuya[SP]Sudou",
+        "texte_orig": "Hee...[SP]Hyahaha...[SP]This[SP]ship[SP]will[SP]crash[SP]soon...\nNot[SP]just[SP]me...[SP]You're[SP]all[SP]gonna[SP]die...!\n[1107]",
+        "texte_fr": "Hee... Hyahaha... Ce bateau va s'écraser...\nPas que moi... Vous allez tous mourir...!\n[1107]"
+    },
+    {
+        "id": "c8800:35a8",
+        "taille": 80,
+        "nom": "Maya",
+        "texte_orig": "Answer[SP]me![SP]Who[SP]is[SP]Joker!?[SP]Tell[SP]me[SP]now!\n[1107]",
+        "texte_fr": "Réponds! Qui est Joker!? Vite!\n[1107]"
+    },
+    {
+        "id": "c8800:3622",
+        "taille": 174,
+        "nom": "Tatsuya[SP]Sudou",
+        "texte_orig": "Hee...[SP]Hyahahaha...[SP]This[SP]ship[SP]will[SP]crash\nsoon...[SP]Not[SP]just[SP]me...[SP]You're[SP]all[SP]gonna[SP]die!\n[1107]",
+        "texte_fr": "Hee... Hyahahaha... Ce bateau va s'écraser...\nPas que moi... Vous allez tous mourir!\n[1107]"
+    },
+    {
+        "id": "c8800:36e8",
+        "taille": 80,
+        "nom": "Maya",
+        "texte_orig": "Answer[SP]me![SP]Who[SP]is[SP]Joker!?[SP]Tell[SP]me[SP]now!\n[1107]",
+        "texte_fr": "Réponds! Qui est Joker!? Vite!\n[1107]"
+    },
+    {
+        "id": "c8800:3762",
+        "taille": 174,
+        "nom": "Tatsuya[SP]Sudou",
+        "texte_orig": "Hee...[SP]Hyahahaha...[SP]This[SP]ship[SP]will[SP]crash\nsoon...[SP]Not[SP]just[SP]me...[SP]You're[SP]all[SP]gonna[SP]die!\n[1107]",
+        "texte_fr": "Hee... Hyahahaha... Ce bateau va s'écraser...\nPas que moi... Vous allez tous mourir!\n[1107]"
+    },
+    {
+        "id": "c8800:383a",
+        "taille": 224,
+        "nom": "Tatsuya[SP]Sudou",
+        "texte_orig": "Goddamn[SP]brat...[SP]Always...[SP]getting[SP]in[SP]my[SP]way...\nBecause[SP]you[SP]were[SP]there...[SP]that[SP]day...\nmy[SP]life...[SP]was[SP]ruined...!\n[1107]",
+        "texte_fr": "Sale gamine... Toujours dans mes pattes...\nParce que tu étais là, ce jour-là...\nma vie a été gâchée...!\n[1107]"
+    },
+    {
+        "id": "c8800:392c",
+        "taille": 16,
+        "nom": "[1113]",
+        "texte_orig": "......\n[1107]",
+        "texte_fr": "......\n[1107]"
+    },
+    {
+        "id": "c8800:3966",
+        "taille": 150,
+        "nom": "Tatsuya[SP]Sudou",
+        "texte_orig": "Hyaaaahahahaha![SP]This[SP]ship[SP]will[SP]crash[SP]soon...\nYou[SP]can't[SP]protect[SP]anyone...!\n[1107]",
+        "texte_fr": "Hyaaaahahahaha! Ce bateau va s'écraser...\nTu ne protégeras personne...!\n[1107]"
+    },
+    {
+        "id": "c8800:3a14",
+        "taille": 80,
+        "nom": "Maya",
+        "texte_orig": "Answer[SP]me![SP]Who[SP]is[SP]Joker!?[SP]Tell[SP]me[SP]now!\n[1107]",
+        "texte_fr": "Réponds! Qui est Joker!? Vite!\n[1107]"
+    },
+    {
+        "id": "c8800:3a8e",
+        "taille": 224,
+        "nom": "Tatsuya[SP]Sudou",
+        "texte_orig": "Goddamn[SP]brat...[SP]Always...[SP]getting[SP]in[SP]my[SP]way...\nBecause[SP]you[SP]were[SP]there...[SP]that[SP]day...\nmy[SP]life...[SP]was[SP]ruined...!\n[1107]",
+        "texte_fr": "Sale gamine... Toujours dans mes pattes...\nParce que tu étais là, ce jour-là...\nma vie a été gâchée...!\n[1107]"
+    },
+    {
+        "id": "c8800:3b80",
+        "taille": 16,
+        "nom": "[1113]",
+        "texte_orig": "......\n[1107]",
+        "texte_fr": "......\n[1107]"
+    },
+    {
+        "id": "c8800:3bba",
+        "taille": 150,
+        "nom": "Tatsuya[SP]Sudou",
+        "texte_orig": "Hyaaaahahahaha![SP]This[SP]ship[SP]will[SP]crash[SP]soon...\nYou[SP]can't[SP]protect[SP]anyone...!\n[1107]",
+        "texte_fr": "Hyaaaahahahaha! Ce bateau va s'écraser...\nTu ne protégeras personne...!\n[1107]"
+    },
+    {
+        "id": "c8800:3c7a",
+        "taille": 174,
+        "nom": "Tatsuya[SP]Sudou",
+        "texte_orig": "Hee...[SP]Hyahahaha...[SP]This[SP]ship[SP]will[SP]crash\nsoon...[SP]Not[SP]just[SP]me...[SP]You're[SP]all[SP]gonna[SP]die!\n[1107]",
+        "texte_fr": "Hee... Hyahahaha... Ce bateau va s'écraser...\nPas que moi... Vous allez tous mourir!\n[1107]"
+    },
+    {
+        "id": "c8800:3d40",
+        "taille": 80,
+        "nom": "Maya",
+        "texte_orig": "Answer[SP]me![SP]Who[SP]is[SP]Joker!?[SP]Tell[SP]me[SP]now!\n[1107]",
+        "texte_fr": "Réponds! Qui est Joker!? Vite!\n[1107]"
+    },
+    {
+        "id": "c8800:3dba",
+        "taille": 174,
+        "nom": "Tatsuya[SP]Sudou",
+        "texte_orig": "Hee...[SP]Hyahahaha...[SP]This[SP]ship[SP]will[SP]crash\nsoon...[SP]Not[SP]just[SP]me...[SP]You're[SP]all[SP]gonna[SP]die!\n[1107]",
+        "texte_fr": "Hee... Hyahahaha... Ce bateau va s'écraser...\nPas que moi... Vous allez tous mourir!\n[1107]"
+    },
+    {
+        "id": "da000:458",
+        "taille": 274,
+        "nom": "Shadow[SP]Maya",
+        "texte_orig": "Things[SP]aren't[SP]going[SP]to[SP]plan,[SP]but[SP]all[SP]I[SP]have[SP]to\ndo[SP]is[SP]kill[SP]everyone[SP]along[SP]with[SP]you,[SP]Maya[SP]Amano.\nShame[SP]to[SP]waste[SP]the[SP]boy's[SP]life,[SP]though...\n[1107]",
+        "texte_fr": "Rien ne va comme prévu, mais je n'ai qu'à\ntuer ceux qui sont avec toi, Maya Amano.\nDommage pour la vie de ce garçon...\n[1107]"
+    },
+    {
+        "id": "da000:582",
+        "taille": 170,
+        "nom": "Maya",
+        "texte_orig": "Don't[SP]think[SP]it'll[SP]be[SP]that[SP]easy![SP]I'm[SP]going\nto[SP]protect[SP]these[SP]kids...[SP]and[SP]Jun-kun[SP]too!\n[1107]",
+        "texte_fr": "Ne crois pas que ce sera facile! Je vais\nprotéger ces jeunes... et Jun-kun aussi!\n[1107]"
+    },
+    {
+        "id": "e8000:8a0",
+        "taille": 92,
+        "nom": "Shadow[SP]Maya",
+        "texte_orig": "This[SP]can't[SP]be...[SP]You[SP]were[SP]so[SP]eager[SP]to[SP]die...\n[1107]",
+        "texte_fr": "Impossible... Tu voulais\ntant mourir...\n[1107]"
+    },
+    {
+        "id": "e8000:914",
+        "taille": 100,
+        "nom": "Maya",
+        "texte_orig": "You[SP]couldn't[SP]be[SP]more[SP]wrong...\nBye,[SP]Ms.[SP]Impostor.\n[1107]",
+        "texte_fr": "Tu as tout faux...\nAdieu, Mme l'Imposteur.\n[1107]"
+    },
+    {
+        "id": "f6800:3ba",
+        "taille": 122,
+        "nom": "Yukino",
+        "texte_orig": "I'm[SP]in[SP]a[SP]rush[SP]here![SP]Whoever[SP]wants[SP]to[SP]die\nfirst,[SP]step[SP]on[SP]up!\n[1107]",
+        "texte_fr": "Je suis pressée! Qui veut mourir\nen premier? Avancez!\n[1107]"
+    },
+    {
+        "id": "f6800:452",
+        "taille": 134,
+        "nom": "Eikichi",
+        "texte_orig": "Yo,[SP]guys![SP]I[SP]hope[SP]you're[SP]ready,[SP]'cause\nYukino-san's[SP]on[SP]fire[SP]today!\n[1107]",
+        "texte_fr": "Hé! Préparez-vous, Yukino-san\nest en feu aujourd'hui!\n[1107]"
+    },
+    {
+        "id": "112800:516",
+        "taille": 170,
+        "nom": "Longinus[SP]#13",
+        "texte_orig": "Heeheehee![SP]You[SP]dare[SP]fight[SP]me[SP]alone,[SP]child!?\nYour[SP]bravery,[SP]at[SP]least,[SP]is[SP]commendable!\n[1107]",
+        "texte_fr": "Hahaha! Tu oses m'affronter seul, gamin!?\nAu moins, ton courage est louable!\n[1107]"
+    },
+    {
+        "id": "112800:5d2",
+        "taille": 16,
+        "nom": "[1113]",
+        "texte_orig": "......\n[1107]",
+        "texte_fr": "......\n[1107]"
+    },
+    {
+        "id": "112800:60a",
+        "taille": 250,
+        "nom": "Longinus[SP]#13",
+        "texte_orig": "You[SP]dare[SP]mock[SP]me!?[SP]The[SP]Spear[SP]of[SP]Destiny[SP]can\nseal[SP]a[SP]Persona-user's[SP]power![SP]This[SP]may[SP]only[SP]be\na[SP]replica,[SP]but[SP]it's[SP]not[SP]for[SP]show!\n[1107]",
+        "texte_fr": "Tu oses me railler!? La Lance du Destin\npeut sceller le pouvoir d'un Persona!\nCe n'est qu'une copie, mais elle frappe!\n[1107]"
+    },
+    {
+        "id": "120800:462",
+        "taille": 120,
+        "nom": "Longinus[SP]#11",
+        "texte_orig": "Woman![SP]You[SP]dare[SP]suggest[SP]that[SP]two[SP]against\none[SP]will[SP]suffice?\n[1107]",
+        "texte_fr": "Femme! Tu crois que deux contre un\nsuffira?\n[1107]"
+    },
+    {
+        "id": "120800:4f2",
+        "taille": 94,
+        "nom": "Maya",
+        "texte_orig": "Careful![SP]I[SP]don't[SP]like[SP]the[SP]look[SP]of[SP]that[SP]spear!\n[1107]",
+        "texte_fr": "Attention! Cette lance ne me\ndit rien de bon!\n[1107]"
+    },
+    {
+        "id": "12e800:562",
+        "taille": 112,
+        "nom": "Longinus[SP]#11",
+        "texte_orig": "I[SP]am[SP]pitted[SP]against[SP]two[SP]monkeys,[SP]hm...?\nHow[SP]very[SP]dull.\n[1107]",
+        "texte_fr": "Je dois affronter deux singes, hm...?\nQuel ennui.\n[1107]"
+    },
+    {
+        "id": "12e800:5f0",
+        "taille": 154,
+        "nom": "Eikichi",
+        "texte_orig": "You'd[SP]call[SP]someone[SP]as[SP]beautiful[SP]as[SP]moi\na[SP]monkey!?[SP]I'll[SP]turn[SP]you[SP]into[SP]scrap!\n[1107]",
+        "texte_fr": "Tu traites un être aussi beau que moi\nde singe!? Je vais te démolir!\n[1107]"
+    },
+    {
+        "id": "12e800:6b2",
+        "taille": 180,
+        "nom": "Longinus[SP]#11",
+        "texte_orig": "Ahh,[SP]a[SP]conceited[SP]monkey...[SP]Behold[SP]the[SP]power\nof[SP]the[SP]Spear[SP]of[SP]Destiny[SP]that[SP]seals[SP]Personas!\n[1107]",
+        "texte_fr": "Ahh, un singe vaniteux... Contemple la\nLance du Destin qui scelle les Personae!\n[1107]"
+    },
+    {
+        "id": "13c800:42e",
+        "taille": 160,
+        "nom": "Longinus[SP]#12",
+        "texte_orig": "A[SP]girl[SP]you[SP]may[SP]be,[SP]but[SP]I'll[SP]show[SP]no[SP]mercy.\nThat[SP]is[SP]the[SP]law[SP]of[SP]the[SP]battlefield!\n[1107]",
+        "texte_fr": "Tu es peut-être une fille, mais je serai\nsans pitié. C'est la loi du combat!\n[1107]"
+    },
+    {
+        "id": "13c800:4e8",
+        "taille": 138,
+        "nom": "Ginko",
+        "texte_orig": "Be[SP]careful,[SP]Chinyan![SP]I[SP]think[SP]she's[SP]up[SP]to\nsomething[SP]with[SP]that[SP]spear!\n[1107]",
+        "texte_fr": "Attention, Chinyan! Elle prépare un\nsale coup avec cette lance!\n[1107]"
+    },
+    {
+        "id": "14a800:556",
+        "taille": 60,
+        "nom": "Yukino",
+        "texte_orig": "Shunsuke-san![SP]Where[SP]are[SP]you?\n[1107]",
+        "texte_fr": "Shunsuke-san! Où êtes-vous?\n[1107]"
+    },
+    {
+        "id": "14a800:5ba",
+        "taille": 224,
+        "nom": "Longinus[SP]#12",
+        "texte_orig": "You[SP]panic[SP]as[SP]though[SP]you[SP]were[SP]a[SP]blushing[SP]bride.\nIn[SP]the[SP]heat[SP]of[SP]battle[SP]is[SP]no[SP]time[SP]to[SP]rediscover\nyour[SP]femininity!\n[1107]",
+        "texte_fr": "Tu paniques comme une jeune mariée.\nLe combat n'est pas le moment de\nredécouvrir ta féminité!\n[1107]"
+    },
+    {
+        "id": "14a800:6b6",
+        "taille": 72,
+        "nom": "Yukino",
+        "texte_orig": "You're[SP]a[SP]woman[SP]yourself,[SP]you[SP]know!\n[1107]",
+        "texte_fr": "T'es une femme toi aussi, hein!\n[1107]"
+    },
+    {
+        "id": "158800:6bc",
+        "taille": 254,
+        "nom": "Longinus[SP]#8",
+        "texte_orig": "Hmph![SP]The[SP]mere[SP]notion[SP]of[SP]grasping[SP]a[SP]star[SP]is\npreposterous![SP]Vermin[SP]who[SP]crawl[SP]on[SP]the[SP]ground\nare[SP]destined[SP]to[SP]return[SP]to[SP]the[SP]earth!\n[1107]",
+        "texte_fr": "Hmph! Croire qu'on peut saisir une étoile\nest absurde! La vermine qui rampe au sol\nest destinée à retourner à la terre!\n[1107]"
+    },
+    {
+        "id": "158800:7d4",
+        "taille": 90,
+        "nom": "Ginko",
+        "texte_orig": "How[SP]do[SP]these[SP]guys[SP]know[SP]about[SP]Fujii-san...!?\n[1107]",
+        "texte_fr": "Comment savent-ils pour\nFujii-san...!?\n[1107]"
+    },
+    {
+        "id": "158800:84a",
+        "taille": 100,
+        "nom": "Yukino",
+        "texte_orig": "The[SP]hell[SP]did[SP]you[SP]just[SP]say...?\nYOU[SP]PIECE[SP]OF[SP]SHIT!\n[1107]",
+        "texte_fr": "Tu viens de dire quoi...?\nESPÈCE D'ORDURE!\n[1107]"
+    },
+    {
+        "id": "166800:556",
+        "taille": 74,
+        "nom": "Lady[SP]Scorpio",
+        "texte_orig": "Yukino...[SP]Should[SP]we[SP]break[SP]our[SP]toys?\n[1107]",
+        "texte_fr": "Yukino... On détruit nos jouets?\n[1107]"
+    },
+    {
+        "id": "166800:5ca",
+        "taille": 106,
+        "nom": "Shadow[SP]Yukino",
+        "texte_orig": "That's[SP]right,[SP]toys[SP]should[SP]be[SP]broken.\nSimple,[SP]right?\n[1107]",
+        "texte_fr": "C'est ça, les jouets, ça se casse.\nSimple, non?\n[1107]"
+    },
+    {
+        "id": "166800:64c",
+        "taille": 84,
+        "nom": "Maya",
+        "texte_orig": "I[SP]won't[SP]let[SP]you[SP]make[SP]a[SP]mockery[SP]of[SP]Yukki!\n[1107]",
+        "texte_fr": "Je ne te laisserai pas railler Yukki!\n[1107]"
+    },
+    {
+        "id": "174800:d64",
+        "taille": 172,
+        "nom": "Joker",
+        "texte_orig": "It's[SP]been[SP]a[SP]long[SP]ten[SP]years...[SP]Experience[SP]for\nyourself[SP]the[SP]pain[SP]and[SP]sorrow[SP]I[SP]endured!\n[1107]",
+        "texte_fr": "Dix longues années... Goûte à la\ndouleur et au chagrin que j'ai subis!\n[1107]"
+    },
+    {
+        "id": "174800:e3e",
+        "taille": 12,
+        "nom": "Eikichi[SP]&[SP]Ginko",
+        "texte_orig": "Jun!\n[1107]",
+        "texte_fr": "Jun!\n[1107]"
+    },
+    {
+        "id": "174800:e62",
+        "taille": 164,
+        "nom": "Maya",
+        "texte_orig": "Jun-kun,[SP]stop[SP]this![SP]I'm[SP]alive![SP]There's[SP]no\nreason[SP]for[SP]you[SP]two[SP]to[SP]fight[SP]like[SP]this!\n[1107]",
+        "texte_fr": "Jun-kun, arrête! Je suis vivante! Vous\nn'avez aucune raison de vous battre!\n[1107]"
+    },
+    {
+        "id": "174800:f18",
+        "taille": 16,
+        "nom": "[1113]",
+        "texte_orig": "......\n[1107]",
+        "texte_fr": "......\n[1107]"
+    },
+    {
+        "id": "183000:8fc",
+        "taille": 214,
+        "nom": "Devil[SP]Joker",
+        "texte_orig": "I[SP]am[SP]the[SP]mirror[SP]that[SP]reflects[SP]you[SP]puppets...\nI[SP]exist[SP]to[SP]return[SP]all[SP]to[SP]naught.[SP]And[SP]I[SP]shall\nbegin[SP]with[SP]you.\n[1107]",
+        "texte_fr": "Je suis le miroir qui reflète tes\npoupées... J'existe pour tout effacer.\nEt je commence par toi.\n[1107]"
+    },
+    {
+        "id": "183000:9f0",
+        "taille": 56,
+        "nom": "Eikichi",
+        "texte_orig": "What[SP]the[SP]hell's[SP]going[SP]on!?\n[1107]",
+        "texte_fr": "C'est quoi ce bordel!?\n[1107]"
+    },
+    {
+        "id": "183000:a40",
+        "taille": 80,
+        "nom": "Maya",
+        "texte_orig": "Jun-kun,[SP]please[SP]stop![SP]I'm[SP]begging[SP]you!\n[1107]",
+        "texte_fr": "Jun-kun, arrête, je t'en supplie!\n[1107]"
+    },
+    {
+        "id": "183000:aaa",
+        "taille": 80,
+        "nom": "Ginko",
+        "texte_orig": "Can[SP]we[SP]not[SP]save[SP]him[SP]anymore,[SP]Chinyan!?\n[1107]",
+        "texte_fr": "On ne peut plus le sauver, Chinyan!?\n[1107]"
+    },
+    {
+        "id": "183000:b0c",
+        "taille": 16,
+        "nom": "[1113]",
+        "texte_orig": "......\n[1107]",
+        "texte_fr": "......\n[1107]"
+    },
+    {
+        "id": "19f800:84c",
+        "taille": 208,
+        "nom": "Angel[SP]Joker",
+        "texte_orig": "I[SP]am[SP]the[SP]archangel[SP]of[SP]judgement...[SP]The[SP]corrupt\nsouls[SP]of[SP]man[SP]shall[SP]be[SP]cleaved[SP]with[SP]my[SP]sword\nof[SP]light...\n[1107]",
+        "texte_fr": "Je suis l'archange du jugement... Mon\népée de lumière tranchera les âmes\ncorrompues des hommes...\n[1107]"
+    },
+    {
+        "id": "19f800:936",
+        "taille": 58,
+        "nom": "Ginko",
+        "texte_orig": "What're[SP]we[SP]supposed[SP]to[SP]do!?\n[1107]",
+        "texte_fr": "On est censés faire quoi!?\n[1107]"
+    },
+    {
+        "id": "19f800:98e",
+        "taille": 76,
+        "nom": "Eikichi",
+        "texte_orig": "Dude,[SP]can't[SP]we[SP]do[SP]anything[SP]for[SP]him!?\n[1107]",
+        "texte_fr": "Mec, on peut plus rien pour lui!?\n[1107]"
+    },
+    {
+        "id": "19f800:9f2",
+        "taille": 80,
+        "nom": "Maya",
+        "texte_orig": "Jun-kun,[SP]please...[SP]Please[SP]stop[SP]this...\n[1107]",
+        "texte_fr": "Jun-kun, je t'en prie... Arrête ça...\n[1107]"
+    },
+    {
+        "id": "19f800:a54",
+        "taille": 16,
+        "nom": "[1113]",
+        "texte_orig": "......\n[1107]",
+        "texte_fr": "......\n[1107]"
+    },
+    {
+        "id": "1ae000:7a2",
+        "taille": 224,
+        "nom": "Shadow[SP][1113]",
+        "texte_orig": "You[SP]can[SP]never[SP]defeat[SP]me[SP]with[SP]such[SP]a[SP]weak\nPersona...[SP]I'll[SP]kill[SP]you[SP]and[SP]take[SP]your[SP]place.\nNow[SP]draw[SP]your[SP]weapon...\n[1107]",
+        "texte_fr": "Tu ne me vaincras jamais avec un Persona\naussi faible... Je vais te tuer et prendre\nta place. Dégaine...\n[1107]"
+    },
+    {
+        "id": "1ae000:894",
+        "taille": 16,
+        "nom": "[1113]",
+        "texte_orig": "......\n[1107]",
+        "texte_fr": "......\n[1107]"
+    },
+    {
+        "id": "1ae000:8c4",
+        "taille": 224,
+        "nom": "Shadow[SP][1113]",
+        "texte_orig": "I[SP]can[SP]sense[SP]it...[SP]You[SP]and[SP]your[SP]other[SP]you.\nI'm[SP]your[SP]shadow...[SP]Though[SP]visible,[SP]I[SP]cannot\nbe[SP]dismissed.[SP]However...\n[1107]",
+        "texte_fr": "Je le sens... Toi et ton autre toi. Je\nsuis ton ombre... Visible, mais je ne\npeux être rejeté. Cependant...\n[1107]"
+    },
+    {
+        "id": "1ae000:9d0",
+        "taille": 272,
+        "nom": "Reverse[SP]Apollo",
+        "texte_orig": "I[SP]can.[SP]The[SP]sun[SP]is[SP]irreplaceable[SP]because[SP]it\nis[SP]singular...[SP]I[SP]shall[SP]incinerate[SP]you[SP]with[SP]my\ndark[SP]flame,[SP]and[SP]make[SP]the[SP]power[SP]of[SP]light[SP]mine!\n[1107]",
+        "texte_fr": "Moi si. Le soleil est irremplaçable car\nil est unique... Je vais te réduire en\ncendres et prendre la lumière!\n[1107]"
+    },
+    {
+        "id": "1ae000:afc",
+        "taille": 256,
+        "nom": "Apollo",
+        "texte_orig": "True,[SP]it[SP]is[SP]the[SP]destiny[SP]of[SP]a[SP]shadow[SP]to[SP]vanish\ninto[SP]darkness.[SP]The[SP]time[SP]has[SP]come[SP]for[SP]my\nbright[SP]flame[SP]to[SP]bring[SP]about[SP]a[SP]true[SP]dawn!\n[1107]",
+        "texte_fr": "Certes, le destin d'une ombre est de\ndisparaître dans les ténèbres. Ma flamme\nva enfin faire naître une vraie aube!\n[1107]"
+    },
+    {
+        "id": "1ca800:cce",
+        "taille": 268,
+        "nom": "Shadow[SP][1113]",
+        "texte_orig": "Not[SP]bad...[SP]About[SP]what[SP]I'd[SP]expect[SP]from[SP]myself.\nBut[SP]even[SP]if[SP]you[SP]beat[SP]me,[SP]you[SP]can't[SP]get[SP]rid[SP]of\nyour[SP]own[SP]shadow.[SP]I'll[SP]always[SP]be[SP]there...\n[1107]",
+        "texte_fr": "Pas mal... C'est ce que j'attendais de moi.\nMais même si tu me bats, tu ne pourras\nchasser ton ombre. Je serai toujours là...\n[1107]"
+    },
+    {
+        "id": "1ca800:dfa",
+        "taille": 268,
+        "nom": "Shadow[SP][1113]",
+        "texte_orig": "Not[SP]bad...[SP]About[SP]what[SP]I'd[SP]expect[SP]from[SP]myself.\nBut[SP]even[SP]if[SP]you[SP]beat[SP]me,[SP]you[SP]can't[SP]get[SP]rid[SP]of\nyour[SP]own[SP]shadow.[SP]I'll[SP]always[SP]be[SP]there...\n[1107]",
+        "texte_fr": "Pas mal... C'est ce que j'attendais de moi.\nMais même si tu me bats, tu ne pourras\nchasser ton ombre. Je serai toujours là...\n[1107]"
+    },
+    {
+        "id": "1ca800:f22",
+        "taille": 248,
+        "nom": "Apollo",
+        "texte_orig": "My[SP]other[SP]self...[SP]The[SP]light[SP]of[SP]day[SP]now[SP]shines\nupon[SP]the[SP]vast[SP]lands[SP]within[SP]thee...[SP]No[SP]works\nof[SP]darkness[SP]shall[SP]bar[SP]our[SP]path...\n[1107]",
+        "texte_fr": "Mon autre moi... La lumière du jour brille\nsur tes vastes terres... Nulle œuvre\ndes ténèbres ne nous barrera la route...\n[1107]"
+    },
+    {
+        "id": "1d9000:b4a",
+        "taille": 258,
+        "nom": "Shadow[SP]Ginko",
+        "texte_orig": "Aiyah,[SP]what's[SP]with[SP]the[SP]lame[SP]Persona?[SP]You[SP]think\nyou[SP]can[SP]beat[SP]me[SP]with[SP]that?[SP]At[SP]this[SP]rate,[SP]I'll\nhave[SP]no[SP]problem[SP]taking[SP]your[SP]place!\n[1107]",
+        "texte_fr": "Aiyah, c'est quoi ce Persona minable? Tu\ncrois me battre avec ça? À ce rythme, je\nvais prendre ta place sans problème!\n[1107]"
+    },
+    {
+        "id": "1d9000:c66",
+        "taille": 88,
+        "nom": "Ginko",
+        "texte_orig": "No[SP]way![SP]My[SP]life[SP]is[SP]mine[SP]and[SP]no[SP]one[SP]else's!\n[1107]",
+        "texte_fr": "Impossible! Ma vie n'est\nqu'à moi!\n[1107]"
+    },
+    {
+        "id": "1d9000:ce6",
+        "taille": 202,
+        "nom": "Shadow[SP]Ginko",
+        "texte_orig": "I[SP]can[SP]sense[SP]you[SP]and[SP]your[SP]other[SP]self...[SP]It[SP]pisses\nme[SP]off![SP]You're[SP]just[SP]a[SP]speed[SP]bump[SP]in[SP]my[SP]way.\nSo...!\n[1107]",
+        "texte_fr": "Je te sens, toi et ton autre toi... Ça\nm'énerve! Tu n'es qu'un obstacle sur ma\nroute. Alors...!\n[1107]"
+    },
+    {
+        "id": "1d9000:ddc",
+        "taille": 242,
+        "nom": "Reverse[SP]Venus",
+        "texte_orig": "I[SP]shall[SP]return[SP]you[SP]to[SP]the[SP]soil...[SP]I[SP]am[SP]the\ngoddess[SP]of[SP]licentiousness[SP]and[SP]bewitchment...\nNow,[SP]come[SP]to[SP]death's[SP]embrace...\n[1107]",
+        "texte_fr": "Je vais te rendre à la terre... Je suis la\ndéesse de la luxure et de l'envoûtement...\nViens, que la mort t'étreigne...\n[1107]"
+    },
+    {
+        "id": "1d9000:ee8",
+        "taille": 34,
+        "nom": "Ginko",
+        "texte_orig": "That's[SP]my[SP]line!\n[1107]",
+        "texte_fr": "Ma réplique!\n[1107]"
+    },
+    {
+        "id": "1d9000:f24",
+        "taille": 204,
+        "nom": "Venus",
+        "texte_orig": "I[SP]am[SP]the[SP]goddess[SP]of[SP]beauty,[SP]virtue,\nand[SP]love...[1205][001E][SP]I[SP]am[SP]you...[SP]You[SP]are[SP]me...\nLet[SP]us[SP]now[SP]become[SP]one...\n[1107]",
+        "texte_fr": "Déesse de la beauté, de la vertu et de\nl'amour...[1205][001E] Je suis toi... Tu es moi...\nUnissons-nous...\n[1107]"
+    },
+    {
+        "id": "1d9000:1028",
+        "taille": 20,
+        "nom": "Ginko[SP]&[SP]Shadow[SP]Ginko",
+        "texte_orig": "Get[SP]her!\n[1107]",
+        "texte_fr": "Vas-y!\n[1107]"
+    },
+    {
+        "id": "1f5800:dc6",
+        "taille": 230,
+        "nom": "Shadow[SP]Ginko",
+        "texte_orig": "I'm[SP]sure[SP]you[SP]already[SP]know...[SP]But[SP]this[SP]isn't[SP]the\nend[SP]of[SP]me.[SP]Light[SP]and[SP]shadow...[SP]Neither[SP]can[SP]part\nwith[SP]the[SP]other...\n[1107]",
+        "texte_fr": "Tu le sais sûrement déjà... Mais ce\nn'est pas ma fin. Lumière et Ombre...\nL'une ne va pas sans l'autre...\n[1107]"
+    },
+    {
+        "id": "1f5800:ec6",
+        "taille": 140,
+        "nom": "Ginko",
+        "texte_orig": "I[SP]understand[SP]now.[SP]I[SP]admit[SP]it...[SP]That[SP]you[SP]have\na[SP]place[SP]in[SP]my[SP]heart...\n[1107]",
+        "texte_fr": "Je comprends. Je l'admets...\nTu as une place dans mon cœur...\n[1107]"
+    },
+    {
+        "id": "1f5800:f7a",
+        "taille": 230,
+        "nom": "Shadow[SP]Ginko",
+        "texte_orig": "I'm[SP]sure[SP]you[SP]already[SP]know...[SP]But[SP]this[SP]isn't[SP]the\nend[SP]of[SP]me.[SP]Light[SP]and[SP]shadow...[SP]Neither[SP]can[SP]part\nwith[SP]the[SP]other...\n[1107]",
+        "texte_fr": "Tu le sais sûrement déjà... Mais ce\nn'est pas ma fin. Lumière et Ombre...\nL'une ne va pas sans l'autre...\n[1107]"
+    },
+    {
+        "id": "1f5800:107a",
+        "taille": 140,
+        "nom": "Ginko",
+        "texte_orig": "I[SP]understand[SP]now.[SP]I[SP]admit[SP]it...[SP]That[SP]you[SP]have\na[SP]place[SP]in[SP]my[SP]heart...\n[1107]",
+        "texte_fr": "Je comprends. Je l'admets...\nTu as une place dans mon cœur...\n[1107]"
+    },
+    {
+        "id": "1f5800:1120",
+        "taille": 270,
+        "nom": "Venus",
+        "texte_orig": "My[SP]other[SP]self...[SP]Your[SP]inner[SP]garden[SP]has[SP]become\na[SP]place[SP]of[SP]radiant[SP]splendor.[SP]There[SP]is[SP]no[SP]need\nto[SP]fear[SP]the[SP]works[SP]of[SP]darkness[SP]any[SP]longer.\n[1107]",
+        "texte_fr": "Mon autre moi... Ton jardin intérieur est\ndevenu un lieu d'une splendeur éclatante.\nNul besoin de craindre l'obscurité désormais.\n[1107]"
+    },
+    {
+        "id": "204800:a9e",
+        "taille": 286,
+        "nom": "Shadow[SP]Eikichi",
+        "texte_orig": "You're[SP]gonna[SP]fight[SP]me[SP]with[SP]a[SP]Persona[SP]like[SP]that?\nHeh,[SP]that's[SP]fine.[SP]It'll[SP]only[SP]make[SP]it[SP]easier[SP]for\nme[SP]to[SP]become[SP]you.[SP]This[SP]is[SP]the[SP]end,[SP]my[SP]friend!\n[1107]",
+        "texte_fr": "Tu veux m'affronter avec un Persona pareil?\nHeh, très bien. Ce sera plus facile de\nprendre ta place. C'est la fin, mon pote!\n[1107]"
+    },
+    {
+        "id": "204800:bda",
+        "taille": 122,
+        "nom": "Eikichi",
+        "texte_orig": "I've[SP]had[SP]enough[SP]of[SP]your[SP]bullshit![SP]Put[SP]a[SP]sock\nin[SP]it[SP]already!\n[1107]",
+        "texte_fr": "J'en ai marre de tes\nconneries! Boucle-là un peu!\n[1107]"
+    },
+    {
+        "id": "204800:c80",
+        "taille": 180,
+        "nom": "Shadow[SP]Eikichi",
+        "texte_orig": "You[SP]know[SP]I'm[SP]bad![SP]You[SP]and[SP]the[SP]other[SP]self[SP]of\nyours[SP]really[SP]get[SP]on[SP]my[SP]nerves.[SP]Becaaaause...\n[1107]",
+        "texte_fr": "Je suis mauvais! Toi et ton autre toi\nm'agacez vraiment. Paaaarce que...\n[1107]"
+    },
+    {
+        "id": "204800:d5e",
+        "taille": 190,
+        "nom": "Reverse[SP]Hades",
+        "texte_orig": "Until[SP]you[SP]are[SP]bested,[SP]I[SP]cannot[SP]reign[SP]as\ntrue[SP]king[SP]of[SP]the[SP]netherworld.[SP]You[SP]shall\nnow[SP]perish...\n[1107]",
+        "texte_fr": "Tant que tu n'es pas vaincu, je ne peux\nrégner sur les enfers. Tu vas périr...\n[1107]"
+    },
+    {
+        "id": "204800:e3a",
+        "taille": 90,
+        "nom": "Eikichi",
+        "texte_orig": "Ha![SP]Like[SP]your[SP]face[SP]wasn't[SP]enough[SP]of[SP]a[SP]joke!\n[1107]",
+        "texte_fr": "Ha! Ta tête suffisait déjà!\n[1107]"
+    },
+    {
+        "id": "204800:eae",
+        "taille": 240,
+        "nom": "Hades",
+        "texte_orig": "For[SP]a[SP]mere[SP]shadow[SP]to[SP]best[SP]me[SP]is[SP]laughable[SP]in\nthe[SP]extreme.[SP]I[SP]am[SP]thou...[SP]Thou[SP]art[SP]I...\nLet[SP]us[SP]walk[SP]this[SP]path[SP]together...\n[1107]",
+        "texte_fr": "Qu'une simple ombre me vainque serait\nridicule. Je suis toi... Tu es moi...\nArpentons ce chemin ensemble...\n[1107]"
+    },
+    {
+        "id": "204800:fde",
+        "taille": 50,
+        "nom": "Eikichi[SP]&[SP]Shadow[SP]Eikichi",
+        "texte_orig": "Rrrrrrrrrrraaaaaaaaagh!\n[1107]",
+        "texte_fr": "Rrrrrrrrrraaaaaagh!\n[1107]"
+    },
+    {
+        "id": "221000:936",
+        "taille": 172,
+        "nom": "Shadow[SP]Eikichi",
+        "texte_orig": "You're[SP]unbelievable...[SP]But[SP]this[SP]isn't[SP]the[SP]end\nfor[SP]me.[SP]I'll[SP]always[SP]be[SP]watching[SP]you...\n[1107]",
+        "texte_fr": "Tu es fort... Mais ce n'est pas fini\npour moi. Je t'aurai toujours à l'œil...\n[1107]"
+    },
+    {
+        "id": "221000:a00",
+        "taille": 86,
+        "nom": "Eikichi",
+        "texte_orig": "Cool[SP]with[SP]me...[SP]I[SP]already[SP]know[SP]you're[SP]me.\n[1107]",
+        "texte_fr": "Ça me va... Je sais que tu es moi.\n[1107]"
+    },
+    {
+        "id": "221000:a70",
+        "taille": 234,
+        "nom": "Hades",
+        "texte_orig": "My[SP]other[SP]self...[SP]The[SP]two[SP]of[SP]me[SP]within[SP]you\nhave[SP]been[SP]made[SP]one.[SP]I[SP]thank[SP]you...[SP]I[SP]will\nprotect[SP]you[SP]as[SP]a[SP]unified[SP]whole.\n[1107]",
+        "texte_fr": "Mon autre moi... Les deux moi qui sont en\ntoi ne font plus qu'un. Merci... Je te\nprotégerai, désormais entier.\n[1107]"
+    },
+    {
+        "id": "22f800:568",
+        "taille": 150,
+        "nom": "Longinus[SP]#5",
+        "texte_orig": "Hahaha![SP]Do[SP]you[SP]think[SP]your[SP]full[SP]memories[SP]have\nreturned[SP]to[SP]you,[SP]marionette?\n[1107]",
+        "texte_fr": "Hahaha! Tu crois avoir retrouvé tous\ntes souvenirs, marionnette?\n[1107]"
+    },
+    {
+        "id": "22f800:614",
+        "taille": 204,
+        "nom": "Jun",
+        "texte_orig": "What[SP]do[SP]you[SP]mean[SP]by[SP]that!?[SP]I[SP]remember[SP]it[SP]all\nnow![SP]How[SP]I[SP]made[SP]everyone[SP]suffer...[SP]The[SP]things\nI[SP]did...!\n[1107]",
+        "texte_fr": "Que veux-tu dire!? Je me souviens de\ntout! Comme j'ai fait souffrir tout\nle monde... Mes actes...!\n[1107]"
+    },
+    {
+        "id": "22f800:706",
+        "taille": 148,
+        "nom": "Longinus[SP]#5",
+        "texte_orig": "Such[SP]rank[SP]foolishness...[SP]Wither[SP]and[SP]die\nalongside[SP]your[SP]precious[SP]flowers!\n[1107]",
+        "texte_fr": "Quelle bêtise... Fane et meurs avec\ntes précieuses fleurs!\n[1107]"
+    },
+    {
+        "id": "23d800:49c",
+        "taille": 266,
+        "nom": "Longinus[SP]#1",
+        "texte_orig": "Quite[SP]a[SP]showy[SP]display[SP]of[SP]bravado,[SP]young[SP]lion.\nThe[SP]ignorant[SP]overconfidence[SP]of[SP]youth[SP]often\nleads[SP]them[SP]to[SP]tragic[SP]mistakes...[SP]like[SP]now!\n[1107]",
+        "texte_fr": "Belle démonstration de bravoure, jeune lion.\nL'orgueil ignorant de la jeunesse mène\nsouvent à de tragiques erreurs... Comme là!\n[1107]"
+    },
+    {
+        "id": "24b800:57c",
+        "taille": 114,
+        "nom": "Longinus[SP]#1",
+        "texte_orig": "It's[SP]wise[SP]of[SP]you[SP]not[SP]to[SP]overestimate[SP]your\nown[SP]strength.\n[1107]",
+        "texte_fr": "Bien vu de ta part de ne pas\nsurestimer ta force\n[1107]"
+    },
+    {
+        "id": "24b800:606",
+        "taille": 76,
+        "nom": "Maya",
+        "texte_orig": "No![SP]You[SP]have[SP]to[SP]believe[SP]in[SP]yourself!\n[1107]",
+        "texte_fr": "Non! Tu dois croire en toi!\n[1107]"
+    },
+    {
+        "id": "24b800:678",
+        "taille": 40,
+        "nom": "Longinus[SP]#1",
+        "texte_orig": "It's[SP]too[SP]late[SP]now!\n[1107]",
+        "texte_fr": "Il est trop tard!\n[1107]"
+    },
+    {
+        "id": "267800:698",
+        "taille": 158,
+        "nom": "Metal[SP]Daddy",
+        "texte_orig": "Eikichi![SP]Stop[SP]wasting[SP]time[SP]here![SP]You[SP]should\nbe[SP]helping[SP]out[SP]at[SP]the[SP]restaurant!\n[1107]",
+        "texte_fr": "Eikichi! Ne traîne pas ici! Tu\ndevrais aider au restaurant!\n[1107]"
+    },
+    {
+        "id": "267800:754",
+        "taille": 106,
+        "nom": "Eikichi",
+        "texte_orig": "P-Pops![SP]L-Let's[SP]talk[SP]this[SP]over,[SP]okay!?\nAaaaaaaaaah!\n[1107]",
+        "texte_fr": "P-Papa! D-Discutons-en, d'accord!?\nAaaaaaaaaah!\n[1107]"
+    },
+    {
+        "id": "267800:7d8",
+        "taille": 246,
+        "nom": "Ginko",
+        "texte_orig": "Eikichi![SP]Your[SP]dad's[SP]not[SP]certified[SP]in[SP]anything\nscarier[SP]than[SP]an[SP]abacus,[SP]for[SP]God's[SP]sake!\nYou[SP]don't[SP]need[SP]to[SP]be[SP]afraid[SP]of[SP]him!\n[1107]",
+        "texte_fr": "Eikichi! Ton père n'a jamais manié rien de\npire qu'un boulier! Pas besoin\nd'avoir peur de lui!\n[1107]"
+    },
+    {
+        "id": "267800:8ec",
+        "taille": 34,
+        "nom": "Eikichi",
+        "texte_orig": "Y-You're[SP]lying!\n[1107]",
+        "texte_fr": "T-Tu mens!\n[1107]"
+    },
+    {
+        "id": "276000:708",
+        "taille": 54,
+        "nom": "Eikichi",
+        "texte_orig": "I[SP]did[SP]it![SP]I[SP]beat[SP]my[SP]Pops!\n[1107]",
+        "texte_fr": "J'ai battu mon vieux!\n[1107]"
+    },
+    {
+        "id": "284000:33e",
+        "taille": 86,
+        "nom": "Maya",
+        "texte_orig": "Jun-kun...![SP]Guys,[SP]we[SP]have[SP]to[SP]protect[SP]him!\n[1107]",
+        "texte_fr": "Jun-kun...! Les gars, protégeons-le!\n[1107]"
+    },
+    {
+        "id": "284000:3b8",
+        "taille": 132,
+        "nom": "Metal[SP]Mama",
+        "texte_orig": "Ahahaha![SP]Jun[SP]is[SP]MY[SP]child,[SP]and[SP]I[SP]can[SP]do\nwhatever[SP]I[SP]want[SP]with[SP]him!\n[1107]",
+        "texte_fr": "Ahahaha! Jun est MON enfant, et j'en\nfais ce que je veux!\n[1107]"
+    },
+    {
+        "id": "292000:4ea",
+        "taille": 140,
+        "nom": "Maya",
+        "texte_orig": "Jun-kun...[SP]No[SP]matter[SP]who[SP]else[SP]says[SP]they[SP]don't\nneed[SP]you,[SP]we[SP]need[SP]you.\n[1107]",
+        "texte_fr": "Jun-kun... Même si d'autres te rejettent,\nnous, on a besoin de toi.\n[1107]"
+    },
+    {
+        "id": "2a0000:6cc",
+        "taille": 36,
+        "nom": "Bolontiku",
+        "texte_orig": "Aha![SP]Food![SP]Food!\n[1107]",
+        "texte_fr": "Aha! Miam! Miam!\n[1107]"
+    },
+    {
+        "id": "2a0000:706",
+        "taille": 138,
+        "nom": "Jun",
+        "texte_orig": "Do[SP]you[SP]feel[SP]that?[SP]They[SP]have[SP]the[SP]same[SP]power[SP]of\nthe[SP]stars[SP]that[SP]we[SP]do!\n[1107]",
+        "texte_fr": "Vous sentez ça? Ils ont le même pouvoir\ndes étoiles que nous!\n[1107]"
+    },
+    {
+        "id": "2a0000:7a8",
+        "taille": 164,
+        "nom": "Maya",
+        "texte_orig": "Something[SP]about[SP]there[SP]being[SP]five[SP]of[SP]them\nseems[SP]like[SP]a[SP]bad[SP]sign...[SP]Careful,[SP]guys!\n[1107]",
+        "texte_fr": "Qu'ils soient cinq, ça ne me dit rien\nde bon... Faites attention!\n[1107]"
+    },
+    {
+        "id": "2a0000:864",
+        "taille": 186,
+        "nom": "Maya",
+        "texte_orig": "Wait...[SP]Does[SP]that[SP]mean...[SP]OH[SP]CRAP!\nGuys,[SP]we[SP]have[SP]to[SP]bring[SP]one[SP]of[SP]them[SP]down[SP]now,\nor[SP]else...!\n[1107]",
+        "texte_fr": "Attendez... Ça veut dire... OH NON! Les\ngars, abattons-en un tout de suite,\nsinon...!\n[1107]"
+    },
+    {
+        "id": "2ae800:4ea",
+        "taille": 250,
+        "nom": "Fuhrer",
+        "texte_orig": "If[SP]you[SP]want[SP]answers,[SP]you[SP]must[SP]defeat[SP]me.\nBut[SP]know[SP]that[SP]this[SP]Spear[SP]of[SP]Destiny[SP]and[SP]the\npower[SP]of[SP]Nyarlathotep[SP]are[SP]very[SP]real...\n[1107]",
+        "texte_fr": "Si tu veux des réponses, bats-moi. Mais\nsache que cette Lance du Destin et le pouvoir\nde Nyarlathotep sont bien réels...\n[1107]"
+    },
+    {
+        "id": "2ae800:5fc",
+        "taille": 124,
+        "nom": "Maya",
+        "texte_orig": "You[SP]don't[SP]need[SP]to[SP]tell[SP]us[SP]twice!\nOkay[SP]everyone,[SP]let's[SP]do[SP]it!\n[1107]",
+        "texte_fr": "Pas besoin de le répéter!\nAllez, tout le monde, on y va!\n[1107]"
+    },
+    {
+        "id": "2ae800:6b0",
+        "taille": 16,
+        "nom": "Jun,[SP]Eikichi[SP]&[SP]Ginko",
+        "texte_orig": "Right!\n[1107]",
+        "texte_fr": "Reçu!\n[1107]"
+    },
+    {
+        "id": "2bc800:3c6",
+        "taille": 268,
+        "nom": "Great[SP]Father",
+        "texte_orig": "It[SP]is[SP]a[SP]father's[SP]nature[SP]to[SP]be[SP]the[SP]ultimate\nobstacle[SP]to[SP]his[SP]child...[SP]Very[SP]well.[SP]Reach[SP]for\nyour[SP][1432][NULL][NULL][0014]future[1432][NULL][NULL][0014][SP]with[SP]all[SP]your[SP]strength!\n[1107]",
+        "texte_fr": "La nature d'un père est d'être l'obstacle\nultime de son enfant... Soit. Saisis ton\n[1432][NULL][NULL][0014]avenir[1432][NULL][NULL][0014] de toutes tes forces!\n[1107]"
+    },
+    {
+        "id": "2bc800:50a",
+        "taille": 60,
+        "nom": "Jun,[SP]Ginko[SP]&[SP]Eikichi",
+        "texte_orig": "We'll[SP]decide[SP]our[SP]own[SP]future!\n[1107]",
+        "texte_fr": "L'avenir, c'est nous!\n[1107]"
+    },
+    {
+        "id": "2bc800:55e",
+        "taille": 78,
+        "nom": "Maya",
+        "texte_orig": "And[SP]I[SP]won't[SP]let[SP]anyone[SP]say[SP]otherwise!\n[1107]",
+        "texte_fr": "Et personne ne dira le contraire!\n[1107]"
+    },
     {
-        "id": 6,
-        "offset": 186838,
-        "data_size": 100,
-        "slot_size": 100,
-        "_sub_offset": 0,
-        "_sub_len": 100,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Eikichi",
-        "texte_orig": "Look[SP]out![SP]You[SP]gotta[SP]stay[SP]back,[SP]ladies![E1][E2][E3]",
-        "nom_fr": "Eikichi",
-        "texte_fr": "Attention! Derrière moi,\nles filles![E1][E2][E3]"
-    },
-    {
-        "id": 7,
-        "offset": 187370,
-        "data_size": 84,
-        "slot_size": 84,
-        "_sub_offset": 0,
-        "_sub_len": 84,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Maya",
-        "texte_orig": "D...[SP]Demons!?[1205][001E][SP]B-But[SP]if[SP]I[SP]run...[E1][E2][E3]",
-        "nom_fr": "Maya",
-        "texte_fr": "D...[1205][001E] Démons!? Si je fuis...[E1][E2][E3]"
-    },
-    {
-        "id": 8,
-        "offset": 244764,
-        "data_size": 274,
-        "slot_size": 996,
-        "_sub_offset": 0,
-        "_sub_len": 274,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Principal[SP]Hanya",
-        "texte_orig": "Tough[SP]love[SP]must[SP]be[SP]applied[SP]to[SP]delinquent\nstuden[B_7F]ts.[SP]I'll[SP]teach[SP]you[SP]the[SP]dignity[SP]and\nauthority[SP]of[SP]a[SP]proper[SP]princip[U+610F][B_00]l!\n[1107][E1][E2][E3]",
-        "nom_fr": "Proviseur Hanya",
-        "texte_fr": "Les délinquants méritent la main de fer.\nJe vais t'apprendre l'autorité\nd'un vrai proviseur!\n[1107][SP][SP][SP][SP][SP][SP][B_7F][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][610F][B_00][E1][E2][E3]"
-    },
-    {
-        "id": 9,
-        "offset": 302916,
-        "data_size": 104,
-        "slot_size": 104,
-        "_sub_offset": 0,
-        "_sub_len": 104,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Leader",
-        "texte_orig": "I'll[SP]kill[SP]you[SP]all[SP]with[SP]my[SP]Deathbringer!\n[1107][E1][E2][E3]",
-        "nom_fr": "Leader",
-        "texte_fr": "Ma Deathbringer va tous vous tuer!\n[1107][E1][E2][E3]"
-    },
-    {
-        "id": 10,
-        "offset": 303112,
-        "data_size": 128,
-        "slot_size": 2040,
-        "_sub_offset": 0,
-        "_sub_len": 128,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Maya",
-        "texte_orig": "Calm[SP]down,[SP]Eikichi-kun![SP]You[SP]can't[SP]win[SP]this\none[SP]alone!\n[1107][E1][E2][E3]",
-        "nom_fr": "Maya",
-        "texte_fr": "Du calme, Eikichi! Tu ne peux pas\ngagner seul!\n[1107][SP][SP][SP][SP][SP][SP][SP][E1][E2][E3]"
-    },
-    {
-        "id": 11,
-        "offset": 418650,
-        "data_size": 270,
-        "slot_size": 270,
-        "_sub_offset": 0,
-        "_sub_len": 270,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Prince[SP]Taurus",
-        "texte_orig": "Lisa,[SP]you're[SP]the[SP]only[SP]woman[SP]who[SP]didn't\nfall[SP]for[SP]m[B_7F]e...[SP]All[SP]right,[SP]then.[SP]I[SP]don't[SP]mind\nusing[SP]force[SP]where[SP]appropriate[B_0D].\n[1107][E1][E2][E3]",
-        "nom_fr": "Prince Taurus",
-        "texte_fr": "Lisa, toi seule as résisté à mon charme...\nSoit. La force ne me dérange pas\ns'il le faut.\n[1107][B_7F][B_0D][E1][E2][E3]"
-    },
-    {
-        "id": 12,
-        "offset": 477522,
-        "data_size": 122,
-        "slot_size": 122,
-        "_sub_offset": 0,
-        "_sub_len": 122,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Yukino",
-        "texte_orig": "How[SP]dare[SP]you[SP]do[SP]this[SP]to[SP]her...\nYou're[SP]gonna[SP]pay!\n[1107][E1][E2][E3]",
-        "nom_fr": "Yukino",
-        "texte_fr": "Comment osez-vous lui faire\nça... Vous paierez!\n[1107][E1][E2][E3]"
-    },
-    {
-        "id": 13,
-        "offset": 477904,
-        "data_size": 116,
-        "slot_size": 116,
-        "_sub_offset": 0,
-        "_sub_len": 116,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Ginko",
-        "texte_orig": "Arrrgh,[SP]I've[SP]been[SP]waiting[SP]for[SP]you[SP]to[SP]get[SP]here!\n[1107][E1][E2][E3]",
-        "nom_fr": "Ginko",
-        "texte_fr": "Arrrgh, j'attendais que tu arrives ici!\n[1107][E1][E2][E3]"
-    },
-    {
-        "id": 14,
-        "offset": 535834,
-        "data_size": 426,
-        "slot_size": 742,
-        "_sub_offset": 0,
-        "_sub_len": 174,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Prince[SP]Taurus",
-        "texte_orig": "Ngh...[SP]You[SP]are[SP]indeed[SP]the[SP]Cursed[SP]Star...\nI[SP]didn't[U+2029][U+6511][B_00]xpect[SP]this...\n[1107][E1][E2][E3][E4][B_81][B_00][B_7F]",
-        "nom_fr": "Prince Taurus",
-        "texte_fr": "Ngh... Tu es bien l'Étoile Maudite...\nInattendu...\n[1107][SP][SP][SP][SP][SP][SP][SP][2029][6511][B_00][SP][E1][E2][E3][E4][B_81][B_00][B_7F]"
-    },
-    {
-        "id": 15,
-        "offset": 535834,
-        "data_size": 426,
-        "slot_size": 742,
-        "_sub_offset": 174,
-        "_sub_len": 142,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Maya",
-        "texte_orig": "Sorry[SP]to[SP]keep[SP]you[SP]waiting,[SP]everyone!\n...Wait,[SP]is[SP]it[SP]over?\n[B_09][1107][E1][E2][E3][E4][B_81][B_00][B_6D]",
-        "nom_fr": "Maya",
-        "texte_fr": "Désolée pour l'attente!\n...C'est déjà fini?\n[SP][SP][SP][SP][SP][SP][SP][SP][B_09][1107][E1][E2][E3][E4][B_81][B_00][B_6D]"
-    },
-    {
-        "id": 16,
-        "offset": 535834,
-        "data_size": 426,
-        "slot_size": 742,
-        "_sub_offset": 316,
-        "_sub_len": 110,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Yukino",
-        "texte_orig": "I[SP]don't[SP]even[SP]get[SP]a[SP]turn?[SP]Man,[SP]what[SP]a[SP]wimp.\n[1107][E1][E2][E3]",
-        "nom_fr": "Yukino",
-        "texte_fr": "Même pas un tour? Quelle lavette.\n[1107][SP][SP][SP][SP][SP][SP][SP][SP][SP][E1][E2][E3]"
-    },
-    {
-        "id": 17,
-        "offset": 593136,
-        "data_size": 532,
-        "slot_size": 784,
-        "_sub_offset": 0,
-        "_sub_len": 252,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Prince[SP]Taurus",
-        "texte_orig": "Haha...[SP]Now[SP]what,[SP]Lisa?[SP]If[SP]you[SP]don't[SP]hurry\nand[SP]de[U+6677][B_00]eat[SP]me,[SP]you'll[SP]burn[SP]to[SP]death[SP]along\nwith[SP]your[SP]friends.\n[1107][E1][E2][E3][E4][B_81][B_00][B_7F]",
-        "nom_fr": "Prince Taurus",
-        "texte_fr": "Haha... Et maintenant, Lisa? Si tu tardes\nà me vaincre, tu brûleras\navec tes amis.\n[1107][SP][SP][SP][SP][SP][SP][SP][SP][6677][B_00][SP][SP][SP][SP][SP][SP][SP][SP][E1][E2][E3][E4][B_81][B_00][B_7F]"
-    },
-    {
-        "id": 18,
-        "offset": 593136,
-        "data_size": 532,
-        "slot_size": 784,
-        "_sub_offset": 252,
-        "_sub_len": 192,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Ginko",
-        "texte_orig": "Oh,[SP]I'll[SP]protect[SP]Sheba[SP]and[SP]Mee-ho[SP]all[SP]right!\nAnd[SP]I[SP]WILL[SP]b[U+653B][B_00]at[SP]the[SP]crap[SP]out[SP]of[SP]you!\n[1107][E1][E2][E3][E4][B_81][B_00][B_57]",
-        "nom_fr": "Ginko",
-        "texte_fr": "Je vais les protéger, Sheba et Mee-ho!\nEt te mettre une raclée!\n[1107][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][653B][B_00][SP][SP][SP][SP][SP][E1][E2][E3][E4][B_81][B_00][B_57]"
-    },
-    {
-        "id": 19,
-        "offset": 593136,
-        "data_size": 532,
-        "slot_size": 784,
-        "_sub_offset": 444,
-        "_sub_len": 88,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Yukino",
-        "texte_orig": "Lisa![SP]Let's[SP]get[SP]this[SP]over[SP]with!\n[1107][E1][E2][E3]",
-        "nom_fr": "Yukino",
-        "texte_fr": "Lisa! Finissons-en!\n[1107][SP][SP][SP][SP][SP][E1][E2][E3]"
-    },
-    {
-        "id": 20,
-        "offset": 707772,
-        "data_size": 102,
-        "slot_size": 102,
-        "_sub_offset": 0,
-        "_sub_len": 102,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Maya",
-        "texte_orig": "I[SP]think[SP]someone[SP]needs[SP]a[SP]good[SP]spanking...\n[1107][E1][E2][E3]",
-        "nom_fr": "Maya",
-        "texte_fr": "Quelqu'un mérite une\nbonne raclée...\n[1107][E1][E2][E3]"
-    },
-    {
-        "id": 21,
-        "offset": 707964,
-        "data_size": 106,
-        "slot_size": 644,
-        "_sub_offset": 0,
-        "_sub_len": 106,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Ixquic",
-        "texte_orig": "Hey![SP]Copycat![SP]I[SP]came[SP]up[SP]with[SP]that[SP]first!\n[1107][E1][E2][E3]",
-        "nom_fr": "Ixquic",
-        "texte_fr": "Hé! Copieur! C'était mon idée!\n[1107][SP][SP][SP][SP][SP][SP][SP][E1][E2][E3]"
-    },
-    {
-        "id": 22,
-        "offset": 764662,
-        "data_size": 270,
-        "slot_size": 270,
-        "_sub_offset": 0,
-        "_sub_len": 270,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Tatsuya[SP]Sudou",
-        "texte_orig": "Hyaaahaha![SP]Silence,[SP]witch![SP]I'll[SP]kill[SP]you!\nI'll[SP]bu[B_7F]rn[SP]you[SP]all[SP]to[SP]ashes![SP]This[SP]painful[SP]burn\nfuels[SP]my[SP]rage[SP]against[SP]you[B_0D]!\n[1107][E1][E2][E3]",
-        "nom_fr": "Tatsuya Sudou",
-        "texte_fr": "Hyaaahaha! Silence, sorcière! Je vous tuerai!\nJe vous réduirai en cendres! Cette brûlure\nnourrit ma rage!\n[1107][B_7F][B_0D][E1][E2][E3]"
-    },
-    {
-        "id": 23,
-        "offset": 833646,
-        "data_size": 316,
-        "slot_size": 316,
-        "_sub_offset": 0,
-        "_sub_len": 218,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Tatsuya[SP]Sudou",
-        "texte_orig": "Hee...[SP]Hyahaha...[SP]This[SP]ship[SP]will[SP]crash[SP]soon...\nNo[U+7455][B_00][SP]just[SP]me...[SP]You're[SP]all[SP]gonna[SP]die...!\n[1107][E1][E2][E3][E4][B_81][B_00][B_63]",
-        "nom_fr": "Tatsuya Sudou",
-        "texte_fr": "Hee... Hyahaha... Ce bateau va\ns'écraser... Pas que moi...\nVous allez tous mourir...!\n[1107][7455][B_00][E1][E2][E3][E4][B_81][B_00][B_63]"
-    },
-    {
-        "id": 24,
-        "offset": 833646,
-        "data_size": 316,
-        "slot_size": 316,
-        "_sub_offset": 218,
-        "_sub_len": 98,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Maya",
-        "texte_orig": "Answer[SP]me![SP]Who[SP]is[SP]Joker!?[SP]Tell[SP]me[SP]now!\n[1107][E1][E2][E3]",
-        "nom_fr": "Maya",
-        "texte_fr": "Réponds! Qui est Joker!? Vite!\n[1107][SP][SP][SP][SP][SP][SP][SP][E1][E2][E3]"
-    },
-    {
-        "id": 25,
-        "offset": 834286,
-        "data_size": 806,
-        "slot_size": 806,
-        "_sub_offset": 0,
-        "_sub_len": 216,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Tatsuya[SP]Sudou",
-        "texte_orig": "Hee...[SP]Hyahahaha...[SP]This[SP]ship[SP]will[SP]crash\nsoon...[SP][U+4E53][B_00]ot[SP]just[SP]me...[SP]You're[SP]all[SP]gonna[SP]die!\n[1107][E1][E2][E3][E4][B_81][B_00][B_7F]",
-        "nom_fr": "Tatsuya Sudou",
-        "texte_fr": "Hee... Hyahahaha... Ce bateau va\ns'écraser... Vous allez tous mourir!\n[1107][SP][SP][SP][SP][SP][SP][4E53][B_00][SP][SP][SP][SP][SP][SP][E1][E2][E3][E4][B_81][B_00][B_7F]"
-    },
-    {
-        "id": 26,
-        "offset": 834286,
-        "data_size": 806,
-        "slot_size": 806,
-        "_sub_offset": 216,
-        "_sub_len": 300,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Tatsuya[SP]Sudou",
-        "texte_orig": "Goddamn[SP]brat...[SP]Always...[SP]getting[SP]in[SP]my[SP]way...\nBe[B_7F]cause[SP]you[SP]were[SP]there...[SP]that[SP]day...\nmy[SP]life...[SP]was[SP]ruined...!\n[1107][E1][B_05][E2][E3][E4][B_81][B_00][U+221D][B_00][1113]\n......\n[1107][E1][E2][E3][E4][B_81][B_00][B_7F]",
-        "nom_fr": "Tatsuya Sudou",
-        "texte_fr": "Sale gamine... Toujours dans mes pattes...\nParce que tu étais là, ce jour-là...\nma vie a été gâchée...!\n[1107][E1][E2][E3]\"[1113]\n......\n[1107][E1][E2][E3]"
-    },
-    {
-        "id": 27,
-        "offset": 834286,
-        "data_size": 806,
-        "slot_size": 806,
-        "_sub_offset": 516,
-        "_sub_len": 192,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Tatsuya[SP]Sudou",
-        "texte_orig": "Hyaaaahahahaha![SP]This[SP]ship[SP]will[SP]crash[SP]soon...\nYou[SP][U+633B][B_00]an't[SP]protect[SP]anyone...!\n[1107][E1][E2][E3][E4][B_81][B_00][B_63]",
-        "nom_fr": "Tatsuya Sudou",
-        "texte_fr": "Hyaaaahahahaha! Ce bateau va s'écraser...\nTu ne sauveras rien...!\n[1107][SP][SP][SP][SP][SP][SP][633B][B_00][SP][SP][E1][E2][E3][E4][B_81][B_00][B_63]"
-    },
-    {
-        "id": 28,
-        "offset": 834286,
-        "data_size": 806,
-        "slot_size": 806,
-        "_sub_offset": 708,
-        "_sub_len": 98,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Maya",
-        "texte_orig": "Answer[SP]me![SP]Who[SP]is[SP]Joker!?[SP]Tell[SP]me[SP]now!\n[1107][E1][E2][E3]",
-        "nom_fr": "Maya",
-        "texte_fr": "Réponds! Qui est Joker!? Vite!\n[1107][SP][SP][SP][SP][SP][SP][SP][E1][E2][E3]"
-    },
-    {
-        "id": 29,
-        "offset": 893894,
-        "data_size": 308,
-        "slot_size": 308,
-        "_sub_offset": 0,
-        "_sub_len": 308,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Shadow[SP]Maya",
-        "texte_orig": "Things[SP]aren't[SP]going[SP]to[SP]plan,[SP]but[SP]all[SP]I[SP]have[SP]to\ndo[SP]i[B_7F]s[SP]kill[SP]everyone[SP]along[SP]with[SP]you,[SP]Maya[SP]Amano.\nShame[SP]to[SP]waste[SP]the[SP]b[U+6F33][B_00]y's[SP]life,[SP]though...\n[1107][E1][E2][E3]",
-        "nom_fr": "Ombre de Maya",
-        "texte_fr": "Rien ne va comme prévu, mais je n'ai qu'à\ntuer ceux qui sont avec toi, Maya Amano.\nDommage pour la vie de ce garçon...\n[1107][B_7F][6F33][B_00][E1][E2][E3]"
-    },
-    {
-        "id": 30,
-        "offset": 952242,
-        "data_size": 124,
-        "slot_size": 124,
-        "_sub_offset": 0,
-        "_sub_len": 124,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Shadow[SP]Maya",
-        "texte_orig": "This[SP]can't[SP]be...[SP]You[SP]were[SP]so[SP]eager[SP]to[SP]die...\n[1107][E1][E2][E3]",
-        "nom_fr": "Ombre de Maya",
-        "texte_fr": "Impossible... Tu voulais\ntant mourir...\n[1107][E1][E2][E3]"
-    },
-    {
-        "id": 31,
-        "offset": 1125460,
-        "data_size": 238,
-        "slot_size": 238,
-        "_sub_offset": 0,
-        "_sub_len": 210,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Longinus[SP]#13",
-        "texte_orig": "Heeheehee![SP]You[SP]dare[SP]fight[SP]me[SP]alone,[SP]child!?\nYour[SP]b[U+724D][B_00]avery,[SP]at[SP]least,[SP]is[SP]commendable!\n[1107][E1][E2][E3][E4][B_81][B_00][B_1D]",
-        "nom_fr": "Longinus #13",
-        "texte_fr": "Hahaha! Tu oses m'affronter seul, gamin!?\nAu moins, ton courage est louable!\n[1107][724D][B_00][E1][E2][E3][E4][B_81][B_00][B_1D]"
-    },
-    {
-        "id": 32,
-        "offset": 1125460,
-        "data_size": 238,
-        "slot_size": 238,
-        "_sub_offset": 210,
-        "_sub_len": 28,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "[1113]",
-        "texte_orig": "......\n[1107][E1][E2][E3]",
-        "nom_fr": "[1113]",
-        "texte_fr": "......\n[1107][E1][E2][E3]"
-    },
-    {
-        "id": 33,
-        "offset": 1412874,
-        "data_size": 110,
-        "slot_size": 110,
-        "_sub_offset": 0,
-        "_sub_len": 110,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Ginko",
-        "texte_orig": "How[SP]do[SP]these[SP]guys[SP]know[SP]about[SP]Fujii-san...!?\n[1107][E1][E2][E3]",
-        "nom_fr": "Ginko",
-        "texte_fr": "Comment savent-ils pour\nFujii-san...!?\n[1107][E1][E2][E3]"
-    },
-    {
-        "id": 34,
-        "offset": 1469578,
-        "data_size": 108,
-        "slot_size": 108,
-        "_sub_offset": 0,
-        "_sub_len": 108,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Lady[SP]Scorpio",
-        "texte_orig": "Yukino...[SP]Should[SP]we[SP]break[SP]our[SP]toys?\n[1107][E1][E2][E3]",
-        "nom_fr": "Lady Scorpio",
-        "texte_fr": "Yukino... On détruit nos jouets?\n[1107][E1][E2][E3]"
-    },
-    {
-        "id": 35,
-        "offset": 1528906,
-        "data_size": 250,
-        "slot_size": 250,
-        "_sub_offset": 0,
-        "_sub_len": 198,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Joker",
-        "texte_orig": "It's[SP]been[SP]a[SP]long[SP]ten[SP]years...[SP]Experience[SP]for\nyourself[SP]the[U+2041][U+7011][B_00]ain[SP]and[SP]sorrow[SP]I[SP]endured!\n[1107][E1][E2][E3][E4][B_81][B_00][B_35]",
-        "nom_fr": "Joker",
-        "texte_fr": "Dix longues années... Goûte à la\ndouleur et au chagrin que j'ai subis!\n[1107][2041][7011][B_00][E1][E2][E3][E4][B_81][B_00][B_35]"
-    },
-    {
-        "id": 36,
-        "offset": 1528906,
-        "data_size": 250,
-        "slot_size": 250,
-        "_sub_offset": 198,
-        "_sub_len": 52,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Eikichi[SP]&[SP]Ginko",
-        "texte_orig": "Jun!\n[1107][E1][E2][E3]",
-        "nom_fr": "Eikichi & Ginko",
-        "texte_fr": "Jun!\n[1107][E1][E2][E3]"
-    },
-    {
-        "id": 37,
-        "offset": 1587230,
-        "data_size": 332,
-        "slot_size": 332,
-        "_sub_offset": 0,
-        "_sub_len": 252,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Devil[SP]Joker",
-        "texte_orig": "I[SP]am[SP]the[SP]mirror[SP]that[SP]reflects[SP]you[SP]puppets...\nI[SP]exis[U+7477][B_00][SP]to[SP]return[SP]all[SP]to[SP]naught.[SP]And[SP]I[SP]shall\nbegin[SP]with[SP]you.\n[1107][E1][E2][E3][E4][B_81][B_00][B_51]",
-        "nom_fr": "Devil Joker",
-        "texte_fr": "Je suis le miroir qui reflète tes\npoupées... J'existe pour tout effacer.\nEt je commence par toi.\n[1107][7477][B_00][E1][E2][E3][E4][B_81][B_00][B_51]"
-    },
-    {
-        "id": 38,
-        "offset": 1587230,
-        "data_size": 332,
-        "slot_size": 332,
-        "_sub_offset": 252,
-        "_sub_len": 80,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Eikichi",
-        "texte_orig": "What[SP]the[SP]hell's[SP]going[SP]on!?\n[1107][E1][E2][E3]",
-        "nom_fr": "Eikichi",
-        "texte_fr": "C'est quoi ce bordel!?\n[1107][SP][SP][SP][SP][E1][E2][E3]"
-    },
-    {
-        "id": 39,
-        "offset": 1587670,
-        "data_size": 100,
-        "slot_size": 100,
-        "_sub_offset": 0,
-        "_sub_len": 100,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Ginko",
-        "texte_orig": "Can[SP]we[SP]not[SP]save[SP]him[SP]anymore,[SP]Chinyan!?\n[1107][E1][E2][E3]",
-        "nom_fr": "Ginko",
-        "texte_fr": "On ne peut plus le sauver, Chinyan!?\n[1107][E1][E2][E3]"
-    },
-    {
-        "id": 40,
-        "offset": 1704110,
-        "data_size": 100,
-        "slot_size": 100,
-        "_sub_offset": 0,
-        "_sub_len": 100,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Eikichi",
-        "texte_orig": "Dude,[SP]can't[SP]we[SP]do[SP]anything[SP]for[SP]him!?\n[1107][E1][E2][E3]",
-        "nom_fr": "Eikichi",
-        "texte_fr": "Mec, on peut plus rien pour lui!?\n[1107][E1][E2][E3]"
-    },
-    {
-        "id": 41,
-        "offset": 1763316,
-        "data_size": 568,
-        "slot_size": 568,
-        "_sub_offset": 0,
-        "_sub_len": 256,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Shadow[SP][1113]",
-        "texte_orig": "I[SP]can[SP]sense[SP]it...[SP]You[SP]and[SP]your[SP]other[SP]you.\nI'm[SP]your[SP]sha[B_7B]dow...[SP]Though[SP]visible,[SP]I[SP]cannot\nbe[SP]dismissed.[SP]However...\n[1107][E1][E2][E3][E4][B_81][B_00][B_7F]",
-        "nom_fr": "Ombre de [1113]",
-        "texte_fr": "Je le sens... Toi et ton autre toi. Je\nsuis ton ombre... Visible, mais je ne\npeux être rejeté. Cependant...\n[1107][E1][E2][E3]"
-    },
-    {
-        "id": 42,
-        "offset": 1763316,
-        "data_size": 568,
-        "slot_size": 568,
-        "_sub_offset": 256,
-        "_sub_len": 312,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Reverse[SP]Apollo",
-        "texte_orig": "I[SP]can.[SP]The[SP]sun[SP]is[SP]irreplaceable[SP]because[SP]it\nis[SP]si[B_7F]ngular...[SP]I[SP]shall[SP]incinerate[SP]you[SP]with[SP]my\ndark[SP]flame,[SP]and[SP]make[SP]th[U+6537][B_00][SP]power[SP]of[SP]light[SP]mine!\n[1107][E1][E2][E3]",
-        "nom_fr": "Reverse Apollo",
-        "texte_fr": "Moi si. Le soleil est irremplaçable car\nil est unique... Je vais te réduire en\ncendres et prendre la lumière!\n[1107][SP][SP][SP][SP][SP][SP][SP][SP][B_7F][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][6537][B_00][SP][SP][SP][SP][E1][E2][E3]"
-    },
-    {
-        "id": 43,
-        "offset": 1881058,
-        "data_size": 296,
-        "slot_size": 296,
-        "_sub_offset": 0,
-        "_sub_len": 296,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Shadow[SP][1113]",
-        "texte_orig": "Not[SP]bad...[SP]About[SP]what[SP]I'd[SP]expect[SP]from[SP]myself.\nBut[SP]even[B_7F][SP]if[SP]you[SP]beat[SP]me,[SP]you[SP]can't[SP]get[SP]rid[SP]of\nyour[SP]own[SP]shadow.[SP]I'll[SP]alwa[B_27]ys[SP]be[SP]there...\n[1107][E1][E2][E3]",
-        "nom_fr": "Ombre de [1113]",
-        "texte_fr": "Pas mal... C'est ce que j'attendais de moi.\nMais même si tu me bats, tu ne pourras\nchasser ton ombre. Je serai toujours là...\n[1107][E1][E2][E3]"
-    },
-    {
-        "id": 44,
-        "offset": 1940306,
-        "data_size": 108,
-        "slot_size": 108,
-        "_sub_offset": 0,
-        "_sub_len": 108,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Ginko",
-        "texte_orig": "No[SP]way![SP]My[SP]life[SP]is[SP]mine[SP]and[SP]no[SP]one[SP]else's!\n[1107][E1][E2][E3]",
-        "nom_fr": "Ginko",
-        "texte_fr": "Impossible! Ma vie n'est\nqu'à moi!\n[1107][E1][E2][E3]"
-    },
-    {
-        "id": 45,
-        "offset": 1940948,
-        "data_size": 54,
-        "slot_size": 54,
-        "_sub_offset": 0,
-        "_sub_len": 54,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Ginko",
-        "texte_orig": "That's[SP]my[SP]line!\n[1107][E1][E2][E3]",
-        "nom_fr": "Ginko",
-        "texte_fr": "Ma réplique!\n[1107][E1][E2][E3]"
-    },
-    {
-        "id": 46,
-        "offset": 2057302,
-        "data_size": 266,
-        "slot_size": 266,
-        "_sub_offset": 0,
-        "_sub_len": 266,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Shadow[SP]Ginko",
-        "texte_orig": "I'm[SP]sure[SP]you[SP]already[SP]know...[SP]But[SP]this[SP]isn't[SP]the\nen[B_7F]d[SP]of[SP]me.[SP]Light[SP]and[SP]shadow...[SP]Neither[SP]can[SP]part\nwith[SP]the[SP]other...\n[B_09][1107][E1][E2][E3]",
-        "nom_fr": "Ombre de Ginko",
-        "texte_fr": "Tu le sais sûrement déjà... Mais ce\nn'est pas ma fin. Lumière et Ombre...\nL'une ne va pas sans l'autre...\n[1107][B_7F][B_09][E1][E2][E3]"
-    },
-    {
-        "id": 47,
-        "offset": 2058010,
-        "data_size": 458,
-        "slot_size": 2278,
-        "_sub_offset": 0,
-        "_sub_len": 166,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Ginko",
-        "texte_orig": "I[SP]understand[SP]now.[SP]I[SP]admit[SP]it...[SP]That[SP]you[SP]have\na[SP]place[SP]in[SP][U+6D21][B_00]y[SP]heart...\n[1107][E1][E2][E3][E4][B_81][B_00][B_7F]",
-        "nom_fr": "Ginko",
-        "texte_fr": "Je comprends. Je l'admets...\nTu as une place dans mon cœur...\n[1107][6D21][B_00][E1][E2][E3][E4][B_81][B_00][B_7F]"
-    },
-    {
-        "id": 48,
-        "offset": 2058010,
-        "data_size": 458,
-        "slot_size": 2278,
-        "_sub_offset": 166,
-        "_sub_len": 292,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Venus",
-        "texte_orig": "My[SP]other[SP]self...[SP]Your[SP]inner[SP]garden[SP]has[SP]become\na[SP]place[SP]of[SP][B_7F]radiant[SP]splendor.[SP]There[SP]is[SP]no[SP]need\nto[SP]fear[SP]the[SP]works[SP]of[SP]darkness[U+2021][U+6111][B_00]ny[SP]longer.\n[1107][E1][E2][E3]",
-        "nom_fr": "Venus",
-        "texte_fr": "Mon autre moi... Ton jardin intérieur est\ndevenu un lieu d'une splendeur éclatante.\nNul besoin de craindre l'obscurité désormais.\n[1107][B_7F][2021][6111][B_00][E1][E2][E3]"
-    },
-    {
-        "id": 49,
-        "offset": 2118344,
-        "data_size": 722,
-        "slot_size": 722,
-        "_sub_offset": 0,
-        "_sub_len": 152,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Eikichi",
-        "texte_orig": "I've[SP]had[SP]enough[SP]of[SP]your[SP]bullshit![SP]Put[SP]a[SP]sock\nin[SP]it[SP]alre[U+6113][B_00]dy!\n[1107][E1][E2][E3][E4][B_81][B_00][B_7F]",
-        "nom_fr": "Eikichi",
-        "texte_fr": "J'en ai marre de tes\nconneries! Boucle-là un peu!\n[1107][6113][B_00][E1][E2][E3][E4][B_81][B_00][B_7F]"
-    },
-    {
-        "id": 50,
-        "offset": 2118344,
-        "data_size": 722,
-        "slot_size": 722,
-        "_sub_offset": 152,
-        "_sub_len": 224,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Shadow[SP]Eikichi",
-        "texte_orig": "You[SP]know[SP]I'm[SP]bad![SP]You[SP]and[SP]the[SP]other[SP]self[SP]of\nyour[U+735B][B_00][SP]really[SP]get[SP]on[SP]my[SP]nerves.[SP]Becaaaause...\n[1107][E1][E2][E3][E4][B_81][B_00][B_7F]",
-        "nom_fr": "Ombre Eikichi",
-        "texte_fr": "Je suis mauvais! Toi et ton autre toi\nm'agacez vraiment. Paaaarce que...\n[1107][SP][SP][SP][SP][SP][SP][SP][SP][SP][735B][B_00][SP][SP][SP][SP][SP][SP][E1][E2][E3][E4][B_81][B_00][B_7F]"
-    },
-    {
-        "id": 51,
-        "offset": 2118344,
-        "data_size": 722,
-        "slot_size": 722,
-        "_sub_offset": 376,
-        "_sub_len": 232,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Reverse[SP]Hades",
-        "texte_orig": "Until[SP]you[SP]are[SP]bested,[SP]I[SP]cannot[SP]reign[SP]as\ntrue[SP]king[U+2063][U+6F11][B_00]f[SP]the[SP]netherworld.[SP]You[SP]shall\nnow[SP]perish...\n[1107][E1][E2][E3][E4][B_81][B_00][B_73]",
-        "nom_fr": "Reverse Hades",
-        "texte_fr": "Tant que tu n'es pas vaincu, je ne peux\nrégner sur les enfers. Tu vas périr...\n[1107][SP][SP][SP][SP][SP][SP][SP][SP][2063][6F11][B_00][SP][SP][SP][SP][SP][E1][E2][E3][E4][B_81][B_00][B_73]"
-    },
-    {
-        "id": 52,
-        "offset": 2118344,
-        "data_size": 722,
-        "slot_size": 722,
-        "_sub_offset": 608,
-        "_sub_len": 114,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Eikichi",
-        "texte_orig": "Ha![SP]Like[SP]your[SP]face[SP]wasn't[SP]enough[SP]of[SP]a[SP]joke!\n[1107][E1][E2][E3]",
-        "nom_fr": "Eikichi",
-        "texte_fr": "Ha! Ta tête suffisait déjà!\n[1107][SP][SP][SP][SP][SP][SP][SP][SP][E1][E2][E3]"
-    },
-    {
-        "id": 53,
-        "offset": 2119338,
-        "data_size": 108,
-        "slot_size": 342,
-        "_sub_offset": 0,
-        "_sub_len": 108,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Eikichi[SP]&[SP]Shadow[SP]Eikichi",
-        "texte_orig": "Rrrrrrrrrrraaaaaaaaagh!\n[1107][E1][E2][E3]",
-        "nom_fr": "Eikichi & Ombre Eikichi",
-        "texte_fr": "Rrrrrrrrrraaaaaagh !\n[1107][E1][E2][E3]"
-    },
-    {
-        "id": 54,
-        "offset": 2234392,
-        "data_size": 326,
-        "slot_size": 326,
-        "_sub_offset": 0,
-        "_sub_len": 216,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Shadow[SP]Eikichi",
-        "texte_orig": "You're[SP]unbelievable...[SP]But[SP]this[SP]isn't[SP]the[SP]end\nfo[U+7253][B_00][SP]me.[SP]I'll[SP]always[SP]be[SP]watching[SP]you...\n[1107][E1][E2][E3][E4][B_81][B_00][B_6F]",
-        "nom_fr": "Ombre de Eikichi",
-        "texte_fr": "Tu es fort... Mais ce n'est pas fini\npour moi. Je t'aurai toujours à l'œil...\n[1107][7253][B_00][E1][E2][E3][E4][B_81][B_00][B_6F]"
-    },
-    {
-        "id": 55,
-        "offset": 2234392,
-        "data_size": 326,
-        "slot_size": 326,
-        "_sub_offset": 216,
-        "_sub_len": 110,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Eikichi",
-        "texte_orig": "Cool[SP]with[SP]me...[SP]I[SP]already[SP]know[SP]you're[SP]me.\n[1107][E1][E2][E3]",
-        "nom_fr": "Eikichi",
-        "texte_fr": "Ça me va... Je sais que tu es moi.\n[1107][SP][SP][SP][SP][SP][SP][SP][E1][E2][E3]"
-    },
-    {
-        "id": 56,
-        "offset": 2407612,
-        "data_size": 246,
-        "slot_size": 246,
-        "_sub_offset": 0,
-        "_sub_len": 152,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Longinus[SP]#1",
-        "texte_orig": "It's[SP]wise[SP]of[SP]you[SP]not[SP]to[SP]overestimate[SP]your\nown[SP]stren[U+6713][B_00]th.\n[1107][E1][E2][E3][E4][B_81][B_00][B_5F]",
-        "nom_fr": "Longinus #1",
-        "texte_fr": "Bien vu de ta part de ne pas\nsurestimer ta force\n[1107][6713][B_00][E1][E2][E3][E4][B_81][B_00][B_5F]"
-    },
-    {
-        "id": 57,
-        "offset": 2407612,
-        "data_size": 246,
-        "slot_size": 246,
-        "_sub_offset": 152,
-        "_sub_len": 94,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Maya",
-        "texte_orig": "No![SP]You[SP]have[SP]to[SP]believe[SP]in[SP]yourself!\n[1107][E1][E2][E3]",
-        "nom_fr": "Maya",
-        "texte_fr": "Non! Tu dois croire en toi!\n[1107][SP][SP][SP][SP][SP][SP][E1][E2][E3]"
-    },
-    {
-        "id": 58,
-        "offset": 2522576,
-        "data_size": 600,
-        "slot_size": 600,
-        "_sub_offset": 0,
-        "_sub_len": 196,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Metal[SP]Daddy",
-        "texte_orig": "Eikichi![SP]Stop[SP]wasting[SP]time[SP]here![SP]You[SP]should\nbe[SP]help[U+693F][B_00]ng[SP]out[SP]at[SP]the[SP]restaurant!\n[1107][E1][E2][E3][E4][B_81][B_00][B_7F]",
-        "nom_fr": "Papa Métal",
-        "texte_fr": "Eikichi! Ne traîne pas ici! Tu\ndevrais aider au restaurant!\n[1107][693F][B_00][E1][E2][E3][E4][B_81][B_00][B_7F]"
-    },
-    {
-        "id": 59,
-        "offset": 2522576,
-        "data_size": 600,
-        "slot_size": 600,
-        "_sub_offset": 196,
-        "_sub_len": 136,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Eikichi",
-        "texte_orig": "P-Pops![SP]L-Let's[SP]talk[SP]this[SP]over,[SP]okay!?\nAaaaaaaaaah!\n[1107][E1][E2][U+0303][U+3111][U+8114][B_00][B_7F]",
-        "nom_fr": "Eikichi",
-        "texte_fr": "P-Papa! D-Discutons-en, d'accord!?\nAaaaaaaaaah!\n[1107][E1][E2][E3]"
-    },
-    {
-        "id": 60,
-        "offset": 2522576,
-        "data_size": 600,
-        "slot_size": 600,
-        "_sub_offset": 332,
-        "_sub_len": 268,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Ginko",
-        "texte_orig": "Eikichi![SP]Your[SP]dad's[SP]not[SP]certified[SP]in[SP]anything\nscarier[SP]tha[B_7F]n[SP]an[SP]abacus,[SP]for[SP]God's[SP]sake!\nYou[SP]don't[SP]need[SP]to[SP]be[SP]afraid[SP]of[SP]him![B_0B]\n[1107][E1][E2][E3]",
-        "nom_fr": "Ginko",
-        "texte_fr": "Eikichi! Ton père n'a jamais manié rien de\npire qu'un boulier! Pas besoin\nd'avoir peur de lui!\n[1107][SP][SP][SP][SP][SP][SP][SP][B_7F][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][B_0B][E1][E2][E3]"
-    },
-    {
-        "id": 61,
-        "offset": 2813276,
-        "data_size": 214,
-        "slot_size": 676,
-        "_sub_offset": 0,
-        "_sub_len": 148,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Maya",
-        "texte_orig": "You[SP]don't[SP]need[SP]to[SP]tell[SP]us[SP]twice!\nOkay[SP]everyone,[SP]let's[SP]do[SP]i[U+740F][B_00]!\n[1107][E1][E2][E3][E4][B_81][B_00][B_41]",
-        "nom_fr": "Maya",
-        "texte_fr": "Pas besoin de le répéter!\nAllez, tout le monde, on y va!\n[1107][740F][B_00][E1][E2][E3][E4][B_81][B_00][B_41]"
-    },
-    {
-        "id": 62,
-        "offset": 2813276,
-        "data_size": 214,
-        "slot_size": 676,
-        "_sub_offset": 148,
-        "_sub_len": 66,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Jun,[SP]Eikichi[SP]&[SP]Ginko",
-        "texte_orig": "Right!\n[1107][E1][E2][E3]",
-        "nom_fr": "Jun, Eikichi & Ginko",
-        "texte_fr": "Reçu!\n[1107][E1][E2][E3]"
-    },
-    {
-        "id": 63,
-        "offset": 2870062,
-        "data_size": 416,
-        "slot_size": 416,
-        "_sub_offset": 0,
-        "_sub_len": 306,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Great[SP]Father",
-        "texte_orig": "It[SP]is[SP]a[SP]father's[SP]nature[SP]to[SP]be[SP]the[SP]ultimate\nobstacl[U+6559][B_00][SP]to[SP]his[SP]child...[SP]Very[SP]well.[SP]Reach[SP]for\nyour[SP][1432][B_81][B_00][U+140F][B_00]future[1432][B_81][B_00][U+143D][B_00][SP]with[SP]all[SP]your[SP]strength!\n[1107][E1][E2][E3][E4][B_81][B_00][B_6F]",
-        "nom_fr": "Great Father",
-        "texte_fr": "C'est dans la nature d'un père d'être\nl'ultime obstacle de son [1432][1432]enfant... Très\nbien. Bats toi de toutes tes forces!\n[1107][6559][B_00][B_81][B_00][140F][B_00][B_81][B_00][143D][B_00][E1][E2][E3][E4][B_81][B_00][B_6F]"
-    },
-    {
-        "id": 64,
-        "offset": 2870062,
-        "data_size": 416,
-        "slot_size": 416,
-        "_sub_offset": 306,
-        "_sub_len": 110,
-        "_term": [
-            4358,
-            4354,
-            4355
-        ],
-        "nom_orig": "Jun,[SP]Ginko[SP]&[SP]Eikichi",
-        "texte_orig": "We'll[SP]decide[SP]our[SP]own[SP]future!\n[1107][E1][E2][E3]",
-        "nom_fr": "Jun, Ginko & Eikichi",
-        "texte_fr": "L'avenir, c'est nous!\n[1107][SP][SP][SP][SP][E1][E2][E3]"
-    },
-    {
-        "id": 1000,
-        "offset": 61657,
-        "data_size": 66,
-        "slot_size": 66,
-        "_sub_offset": 0,
-        "_sub_len": 66,
-        "nom_orig": "Eikichi",
-        "texte_orig": "Come,[SP]Deathbringer!\n[1107][E1][E2][E3]",
-        "nom_fr": "Eikichi",
-        "texte_fr": "Viens Deathbringer!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1001,
-        "offset": 62057,
-        "data_size": 60,
-        "slot_size": 60,
-        "_sub_offset": 0,
-        "_sub_len": 60,
-        "nom_orig": "Lisa",
-        "texte_orig": "Haime...[SP]Seriously?\n[1107][E1][E2][E3]",
-        "nom_fr": "Lisa",
-        "texte_fr": "Haime... Sérieux?\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1002,
-        "offset": 62445,
-        "data_size": 94,
-        "slot_size": 94,
-        "_sub_offset": 0,
-        "_sub_len": 94,
-        "nom_orig": "Unknown[SP]voice",
-        "texte_orig": "Fear[SP]not...[SP]Take[SP]my[SP]hand...\n[1107][E1][E2][E3]",
-        "nom_fr": "Voix inconnue",
-        "texte_fr": "Viens... Prends ma main...\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1003,
-        "offset": 62544,
-        "data_size": 30,
-        "slot_size": 30,
-        "_sub_offset": 0,
-        "_sub_len": 30,
-        "nom_orig": "[1113]",
-        "texte_orig": "......!\n[1107][E1][E2][E3]",
-        "nom_fr": "[1113]",
-        "texte_fr": "......!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1004,
-        "offset": 62579,
-        "data_size": 295,
-        "slot_size": 295,
-        "_sub_offset": 0,
-        "_sub_len": 295,
-        "nom_orig": "Vulcanus",
-        "texte_orig": "I[SP]am[SP]thou...[SP]Thou[SP]art[SP]I...[SP]From[SP]the[SP]sea[SP]of\nthy[SP]soul[SP]I[SP]cometh...[SP]The[SP]bearer[SP]of[SP]the\ninferno[SP]that[SP]burns[SP]away[SP]impurity,[SP][E4][B_81][B_00][0005]Vulcanus[E4][B_81][B_00][0002]!\n[1107][E1][E2][E3]",
-        "nom_fr": "Vulcanus",
-        "texte_fr": "Je suis toi... Tu es moi... De l'océan de\nton âme, je viens... Porteur du brasier\nqui consume l'impureté, [0005]Vulcanus[0002] !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1005,
-        "offset": 123681,
-        "data_size": 28,
-        "slot_size": 28,
-        "_sub_offset": 0,
-        "_sub_len": 28,
-        "nom_orig": "[1113]",
-        "texte_orig": "......!\n[E1][E2][E3]",
-        "nom_fr": "[1113]",
-        "texte_fr": "......!\n[E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1006,
-        "offset": 123714,
-        "data_size": 137,
-        "slot_size": 137,
-        "_sub_offset": 0,
-        "_sub_len": 137,
-        "nom_orig": "Lisa",
-        "texte_orig": "Fanna...![SP]There's[SP]no[SP]way[SP]I'm[SP]letting[SP]those\nthings[SP]kill[SP]me!\n[E1][E2][E3]",
-        "nom_fr": "Lisa",
-        "texte_fr": "Fanna...! Pas question que ces\nchoses me tuent !\n[E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1007,
-        "offset": 123856,
-        "data_size": 195,
-        "slot_size": 195,
-        "_sub_offset": 0,
-        "_sub_len": 195,
-        "nom_orig": "Eikichi",
-        "texte_orig": "You[SP]guys![SP]Work[SP]with[SP]me[SP]here![SP]If[SP]we[SP]all[SP]attack\ntogether,[SP]we[SP]just[SP]might[SP]pull[SP]this[SP]off!\n[E1][E2][E3]",
-        "nom_fr": "Eikichi",
-        "texte_fr": "Hé, vous ! Aidez-moi un peu ! Si on attaque\ntous ensemble, on peut s'en sortir !\n[E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1008,
-        "offset": 124056,
-        "data_size": 237,
-        "slot_size": 237,
-        "_sub_offset": 0,
-        "_sub_len": 237,
-        "nom_orig": "Joker",
-        "texte_orig": "A[SP]Fusion[SP]Spell...[SP]A[SP]laudable[SP]idea,[SP]but[SP]it's\nmuch[SP]too[SP]weak.[SP]You'll[SP]never[SP]best[SP]me[SP]with\nsuch[SP]a[SP]paltry[SP]offense.\n[E1][E2][E3]",
-        "nom_fr": "Joker",
-        "texte_fr": "Un Sort de Fusion... Louable idée,\nmais bien trop faible. Jamais tu ne\nme vaincras avec si piètre attaque.\n[E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1009,
-        "offset": 124298,
-        "data_size": 262,
-        "slot_size": 262,
-        "_sub_offset": 0,
-        "_sub_len": 262,
-        "nom_orig": "Joker",
-        "texte_orig": "Eikichi[SP]Mishina...[SP]Lisa[SP]Silverman...[SP]And[SP]you,\nthe[SP]Thief...[SP]It's[SP]time[SP]you[SP]died![SP]You[SP]cannot\nescape[SP]the[SP]wheel[SP]of[SP]fortune!\n[1107][E1][E2][E3]",
-        "nom_fr": "Joker",
-        "texte_fr": "Eikichi Mishina... Lisa Silverman... Et toi,\nle Voleur... Votre heure est venue! Nul\nn'échappe à la roue du destin!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1010,
-        "offset": 186943,
-        "data_size": 155,
-        "slot_size": 155,
-        "_sub_offset": 0,
-        "_sub_len": 155,
-        "nom_orig": "Maya",
-        "texte_orig": "What[SP]was[SP]that[SP]for!?[SP]School[SP]violence[SP]is\nso[SP]passe,[SP]I'll[SP]have[SP]you[SP]know![E1][E2][E3]",
-        "nom_fr": "Maya",
-        "texte_fr": "Ça va pas !? La violence à l'école,\nc'est tellement dépassé ![E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1011,
-        "offset": 187103,
-        "data_size": 173,
-        "slot_size": 173,
-        "_sub_offset": 0,
-        "_sub_len": 173,
-        "nom_orig": "Yukino",
-        "texte_orig": "Maya-san,[SP]these[SP]guys[SP]aren't[SP]human[SP]anymore!\nThey're[SP]demons![SP]You[SP]have[SP]to[SP]run![E1][E2][E3]",
-        "nom_fr": "Yukino",
-        "texte_fr": "Maya-san, ils ne sont plus humains !\nCe sont des démons ! Fuyez ![E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1012,
-        "offset": 187281,
-        "data_size": 84,
-        "slot_size": 84,
-        "_sub_offset": 0,
-        "_sub_len": 84,
-        "nom_orig": "Ginko",
-        "texte_orig": "H-How[SP]do[SP]you[SP]know[SP]about[SP]demons!?[E1][E2][E3]",
-        "nom_fr": "Ginko",
-        "texte_fr": "T-Tu connais les démons!?[E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1013,
-        "offset": 187459,
-        "data_size": 183,
-        "slot_size": 183,
-        "_sub_offset": 0,
-        "_sub_len": 183,
-        "nom_orig": "Yukino",
-        "texte_orig": "I'll[SP]handle[SP]this,[SP]so[SP]get[SP]going![1205][001E][SP]Let's[SP]see,\nit's[SP]been[SP]a[SP]while...[SP]but[SP]here[SP]goes![E1][E2][E3]",
-        "nom_fr": "Yukino",
-        "texte_fr": "Je m'en occupe, filez ![1205][001E] Voyons voir,\nça fait un bail... mais allons-y ![E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1014,
-        "offset": 187647,
-        "data_size": 139,
-        "slot_size": 139,
-        "_sub_offset": 0,
-        "_sub_len": 139,
-        "nom_orig": "Maya",
-        "texte_orig": "You[SP]can[SP]hear[SP]me,[SP]right?[SP]My[SP]guardian[SP]angel...[1205][001E]\nCome[SP]to[SP]me!\n[1107][E1][E2][E3]",
-        "nom_fr": "Maya",
-        "texte_fr": "Tu m'entends, hein? Mon ange\ngardien...[1205][001E]\nViens à moi!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1015,
-        "offset": 187791,
-        "data_size": 255,
-        "slot_size": 255,
-        "_sub_offset": 0,
-        "_sub_len": 255,
-        "nom_orig": "Maia",
-        "texte_orig": "I[SP]am[SP][E4][B_81][B_00][0005]Maia[E4][B_81][B_00][0002]...[1205][001E][SP]The[SP]workings[SP]of[SP]the[SP]Pleiades\nshining[SP]in[SP]the[SP]heavens[SP]shall[SP]be[SP]yours,\nbearer[SP]of[SP]the[SP]full[SP]moon...\n[1107][E1][E2][E3]",
-        "nom_fr": "Maia",
-        "texte_fr": "Je suis [0005]Maia[0002]...[1205][001E] L'œuvre des Pléiades qui\nbrillent au firmament sera tienne,\nporteuse de la pleine lune...\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1016,
-        "offset": 188051,
-        "data_size": 58,
-        "slot_size": 58,
-        "_sub_offset": 0,
-        "_sub_len": 58,
-        "nom_orig": "Yukino",
-        "texte_orig": "...P...[SP]Persona!\n[1107][E1][E2][E3]",
-        "nom_fr": "Yukino",
-        "texte_fr": "...P...Persona !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1017,
-        "offset": 188114,
-        "data_size": 279,
-        "slot_size": 279,
-        "_sub_offset": 0,
-        "_sub_len": 279,
-        "nom_orig": "Vesta",
-        "texte_orig": "I[SP]am[SP][E4][B_81][B_00][0005]Vesta[E4][B_81][B_00][0002]...[1205][001E][SP]In[SP]your[SP]destiny[SP]to[SP]accompany\nyour[SP]true[SP]love[SP]and[SP]lead[SP]the[SP]lost[SP]ones,[SP]I[SP]shall\nprotect[SP]you[SP]with[SP]my[SP]flame...\n[1107][E1][E2][E3]",
-        "nom_fr": "Vesta",
-        "texte_fr": "Je suis [0005]Vesta[0002]...[1205][001E] Toi qui dois suivre ton\nvéritable amour et guider les égarés,\nma flamme te protégera...\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1018,
-        "offset": 244653,
-        "data_size": 106,
-        "slot_size": 106,
-        "_sub_offset": 0,
-        "_sub_len": 106,
-        "nom_orig": "Ginko",
-        "texte_orig": "Kehhei![SP]And[SP]you[SP]call[SP]yourself[SP]a[SP]teacher!?\n[1107][E1][E2][E3]",
-        "nom_fr": "Ginko",
-        "texte_fr": "Kehhei ! Et tu te dis professeur !?\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1019,
-        "offset": 303025,
-        "data_size": 82,
-        "slot_size": 82,
-        "_sub_offset": 0,
-        "_sub_len": 82,
-        "nom_orig": "Eikichi",
-        "texte_orig": "Stay[SP]outta[SP]this![SP]He's[SP]mine!\n[1107][E1][E2][E3]",
-        "nom_fr": "Eikichi",
-        "texte_fr": "Pas touche! Il est à moi!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1021,
-        "offset": 361444,
-        "data_size": 133,
-        "slot_size": 133,
-        "_sub_offset": 0,
-        "_sub_len": 133,
-        "nom_orig": "Eikichi",
-        "texte_orig": "You[SP]son[SP]of[SP]a[SP]bitch...[SP]I'll[SP]beat[SP]some[SP]sense\ninto[SP]you!\n[1107][E1][E2][E3]",
-        "nom_fr": "Eikichi",
-        "texte_fr": "Enfoiré... Je vais te remettre\nles idées en place!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1022,
-        "offset": 418925,
-        "data_size": 141,
-        "slot_size": 141,
-        "_sub_offset": 0,
-        "_sub_len": 141,
-        "nom_orig": "Ginko",
-        "texte_orig": "Whatever![SP]Don't[SP]underestimate[SP]the[SP]power[SP]of\na[SP]girl[SP]in[SP]love!\n[1107][E1][E2][E3]",
-        "nom_fr": "Ginko",
-        "texte_fr": "Bref! Ne sous-estime pas la\nforce d'une fille amoureuse!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1023,
-        "offset": 477437,
-        "data_size": 80,
-        "slot_size": 80,
-        "_sub_offset": 0,
-        "_sub_len": 80,
-        "nom_orig": "Maya",
-        "texte_orig": "Sorry[SP]for[SP]the[SP]wait,[SP]everyone!\n[1107][E1][E2][E3]",
-        "nom_fr": "Maya",
-        "texte_fr": "Désolée pour l'attente!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1024,
-        "offset": 477649,
-        "data_size": 167,
-        "slot_size": 167,
-        "_sub_offset": 0,
-        "_sub_len": 167,
-        "nom_orig": "Prince[SP]Taurus",
-        "texte_orig": "Hah...[SP]I[SP]have[SP]a[SP]fondness[SP]for[SP]strong-minded\nwomen[SP]as[SP]well.[SP]Come.\n[1107][E1][E2][E3]",
-        "nom_fr": "Prince Taureau",
-        "texte_fr": "Hah... J'aime aussi les femmes de\ncaractère. Approche.\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1025,
-        "offset": 477821,
-        "data_size": 78,
-        "slot_size": 78,
-        "_sub_offset": 0,
-        "_sub_len": 78,
-        "nom_orig": "Maya",
-        "texte_orig": "Ciaaao,[SP]Lisa![SP]Are[SP]you[SP]okay!?\n[1107][E1][E2][E3]",
-        "nom_fr": "Maya",
-        "texte_fr": "Ciaaao, Lisa! Ça va!?\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1026,
-        "offset": 478025,
-        "data_size": 157,
-        "slot_size": 157,
-        "_sub_offset": 0,
-        "_sub_len": 157,
-        "nom_orig": "Prince[SP]Taurus",
-        "texte_orig": "Hah...[SP]It[SP]doesn't[SP]matter[SP]how[SP]many[SP]of[SP]you\nstand[SP]against[SP]me!\n[1107][E1][E2][E3]",
-        "nom_fr": "Prince Taureau",
-        "texte_fr": "Hah... Peu importe combien vous\nêtes à me défier!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1027,
-        "offset": 649619,
-        "data_size": 167,
-        "slot_size": 167,
-        "_sub_offset": 0,
-        "_sub_len": 167,
-        "nom_orig": "Prince[SP]Taurus",
-        "texte_orig": "Ngh...[SP]You[SP]are[SP]indeed[SP]the[SP]Cursed[SP]Star...\nI[SP]let[SP]my[SP]guard[SP]down...\n[1107][E1][E2][E3]",
-        "nom_fr": "Prince Taureau",
-        "texte_fr": "Ngh... Tu es bien l'Étoile Maudite...\nJ'ai baissé ma garde...\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1028,
-        "offset": 707879,
-        "data_size": 80,
-        "slot_size": 80,
-        "_sub_offset": 0,
-        "_sub_len": 80,
-        "nom_orig": "Maya[SP]&[SP]Ixquic",
-        "texte_orig": "It's[SP]whoop-ass[SP]time!\n[1107][E1][E2][E3]",
-        "nom_fr": "Maya & Ixquic",
-        "texte_fr": "À la raclée!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1029,
-        "offset": 833967,
-        "data_size": 211,
-        "slot_size": 211,
-        "_sub_offset": 0,
-        "_sub_len": 211,
-        "nom_orig": "Tatsuya[SP]Sudou",
-        "texte_orig": "Hee...[SP]Hyahahaha...[SP]This[SP]ship[SP]will[SP]crash\nsoon...[SP]Not[SP]just[SP]me...[SP]You're[SP]all[SP]gonna[SP]die!\n[1107][E1][E2][E3]",
-        "nom_fr": "Tatsuya Sudou",
-        "texte_fr": "Hee... Hyahahaha... Ce bateau va\ns'écraser... Pas que moi...\nVous allez tous mourir !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1030,
-        "offset": 834183,
-        "data_size": 98,
-        "slot_size": 98,
-        "_sub_offset": 0,
-        "_sub_len": 98,
-        "nom_orig": "Maya",
-        "texte_orig": "Answer[SP]me![SP]Who[SP]is[SP]Joker!?[SP]Tell[SP]me[SP]now!\n[1107][E1][E2][E3]",
-        "nom_fr": "Maya",
-        "texte_fr": "Réponds ! Qui est Joker !? Dis-le !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1032,
-        "offset": 835097,
-        "data_size": 262,
-        "slot_size": 262,
-        "_sub_offset": 0,
-        "_sub_len": 262,
-        "nom_orig": "Tatsuya[SP]Sudou",
-        "texte_orig": "Goddamn[SP]brat...[SP]Always...[SP]getting[SP]in[SP]my[SP]way...\nBecause[SP]you[SP]were[SP]there...[SP]that[SP]day...\nmy[SP]life...[SP]was[SP]ruined...!\n[1107][E1][E2][E3]",
-        "nom_fr": "Tatsuya Sudou",
-        "texte_fr": "Sale gamine... Toujours dans mes pattes...\nParce que tu étais là... ce jour-là...\nma vie... a été gâchée...!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1033,
-        "offset": 835364,
-        "data_size": 28,
-        "slot_size": 28,
-        "_sub_offset": 0,
-        "_sub_len": 28,
-        "nom_orig": "[1113]",
-        "texte_orig": "......\n[1107][E1][E2][E3]",
-        "nom_fr": "[1113]",
-        "texte_fr": "......\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1034,
-        "offset": 835397,
-        "data_size": 187,
-        "slot_size": 187,
-        "_sub_offset": 0,
-        "_sub_len": 187,
-        "nom_orig": "Tatsuya[SP]Sudou",
-        "texte_orig": "Hyaaaahahahaha![SP]This[SP]ship[SP]will[SP]crash[SP]soon...\nYou[SP]can't[SP]protect[SP]anyone...!\n[1107][E1][E2][E3]",
-        "nom_fr": "Tatsuya Sudou",
-        "texte_fr": "Hyaaaahahahaha! Ce bateau va s'écraser...\nTu ne protégeras personne...!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1035,
-        "offset": 835589,
-        "data_size": 211,
-        "slot_size": 211,
-        "_sub_offset": 0,
-        "_sub_len": 211,
-        "nom_orig": "Tatsuya[SP]Sudou",
-        "texte_orig": "Hee...[SP]Hyahahaha...[SP]This[SP]ship[SP]will[SP]crash\nsoon...[SP]Not[SP]just[SP]me...[SP]You're[SP]all[SP]gonna[SP]die!\n[1107][E1][E2][E3]",
-        "nom_fr": "Tatsuya Sudou",
-        "texte_fr": "Hee... Hyahahaha... Ce bateau va\ns'écraser... Pas que moi...\nVous allez tous mourir !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1036,
-        "offset": 835805,
-        "data_size": 98,
-        "slot_size": 98,
-        "_sub_offset": 0,
-        "_sub_len": 98,
-        "nom_orig": "Maya",
-        "texte_orig": "Answer[SP]me![SP]Who[SP]is[SP]Joker!?[SP]Tell[SP]me[SP]now!\n[1107][E1][E2][E3]",
-        "nom_fr": "Maya",
-        "texte_fr": "Réponds ! Qui est Joker !? Dis-le !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1037,
-        "offset": 835908,
-        "data_size": 211,
-        "slot_size": 211,
-        "_sub_offset": 0,
-        "_sub_len": 211,
-        "nom_orig": "Tatsuya[SP]Sudou",
-        "texte_orig": "Hee...[SP]Hyahahaha...[SP]This[SP]ship[SP]will[SP]crash\nsoon...[SP]Not[SP]just[SP]me...[SP]You're[SP]all[SP]gonna[SP]die!\n[1107][E1][E2][E3]",
-        "nom_fr": "Tatsuya Sudou",
-        "texte_fr": "Hee... Hyahahaha... Ce bateau va\ns'écraser... Pas que moi...\nVous allez tous mourir !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1038,
-        "offset": 894207,
-        "data_size": 189,
-        "slot_size": 189,
-        "_sub_offset": 0,
-        "_sub_len": 189,
-        "nom_orig": "Maya",
-        "texte_orig": "Don't[SP]think[SP]it'll[SP]be[SP]that[SP]easy![SP]I'm[SP]going\nto[SP]protect[SP]these[SP]kids...[SP]and[SP]Jun-kun[SP]too!\n[1107][E1][E2][E3]",
-        "nom_fr": "Maya",
-        "texte_fr": "Ne crois pas que ce sera facile! Je vais\nprotéger ces jeunes... et Jun-kun aussi!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1039,
-        "offset": 952371,
-        "data_size": 118,
-        "slot_size": 118,
-        "_sub_offset": 0,
-        "_sub_len": 118,
-        "nom_orig": "Maya",
-        "texte_orig": "You[SP]couldn't[SP]be[SP]more[SP]wrong...\nBye,[SP]Ms.[SP]Impostor.\n[1107][E1][E2][E3]",
-        "nom_fr": "Maya",
-        "texte_fr": "Tu as tout faux...\nAdieu, Mme l'Imposteur.\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1040,
-        "offset": 1010465,
-        "data_size": 145,
-        "slot_size": 145,
-        "_sub_offset": 0,
-        "_sub_len": 145,
-        "nom_orig": "Yukino",
-        "texte_orig": "I'm[SP]in[SP]a[SP]rush[SP]here![SP]Whoever[SP]wants[SP]to[SP]die\nfirst,[SP]step[SP]on[SP]up!\n[1107][E1][E2][E3]",
-        "nom_fr": "Yukino",
-        "texte_fr": "Je suis pressée! Qui veut mourir\nen premier? Avancez!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1041,
-        "offset": 1010615,
-        "data_size": 159,
-        "slot_size": 159,
-        "_sub_offset": 0,
-        "_sub_len": 159,
-        "nom_orig": "Eikichi",
-        "texte_orig": "Yo,[SP]guys![SP]I[SP]hope[SP]you're[SP]ready,[SP]'cause\nYukino-san's[SP]on[SP]fire[SP]today!\n[1107][E1][E2][E3]",
-        "nom_fr": "Eikichi",
-        "texte_fr": "Hé! Préparez-vous, Yukino-san\nest en feu aujourd'hui!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1042,
-        "offset": 1125703,
-        "data_size": 286,
-        "slot_size": 286,
-        "_sub_offset": 0,
-        "_sub_len": 286,
-        "nom_orig": "Longinus[SP]#13",
-        "texte_orig": "You[SP]dare[SP]mock[SP]me!?[SP]The[SP]Spear[SP]of[SP]Destiny[SP]can\nseal[SP]a[SP]Persona-user's[SP]power![SP]This[SP]may[SP]only[SP]be\na[SP]replica,[SP]but[SP]it's[SP]not[SP]for[SP]show!\n[1107][E1][E2][E3]",
-        "nom_fr": "Longinus #13",
-        "texte_fr": "Tu oses me railler !? La Lance du Destin\npeut sceller le pouvoir d'un Persona !\nCe n'est qu'une copie, mais elle frappe !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1043,
-        "offset": 1182649,
-        "data_size": 155,
-        "slot_size": 155,
-        "_sub_offset": 0,
-        "_sub_len": 155,
-        "nom_orig": "Longinus[SP]#11",
-        "texte_orig": "Woman![SP]You[SP]dare[SP]suggest[SP]that[SP]two[SP]against\none[SP]will[SP]suffice?\n[1107][E1][E2][E3]",
-        "nom_fr": "Longinus #11",
-        "texte_fr": "Femme ! Tu crois que deux contre un\nsuffira ?\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1044,
-        "offset": 1182809,
-        "data_size": 112,
-        "slot_size": 112,
-        "_sub_offset": 0,
-        "_sub_len": 112,
-        "nom_orig": "Maya",
-        "texte_orig": "Careful![SP]I[SP]don't[SP]like[SP]the[SP]look[SP]of[SP]that[SP]spear!\n[1107][E1][E2][E3]",
-        "nom_fr": "Maya",
-        "texte_fr": "Attention! Cette lance ne me\ndit rien de bon!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1045,
-        "offset": 1240221,
-        "data_size": 147,
-        "slot_size": 147,
-        "_sub_offset": 0,
-        "_sub_len": 147,
-        "nom_orig": "Longinus[SP]#11",
-        "texte_orig": "I[SP]am[SP]pitted[SP]against[SP]two[SP]monkeys,[SP]hm...?\nHow[SP]very[SP]dull.\n[1107][E1][E2][E3]",
-        "nom_fr": "Longinus #11",
-        "texte_fr": "Je dois affronter deux singes, hm... ?\nQuel ennui.\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1046,
-        "offset": 1240373,
-        "data_size": 179,
-        "slot_size": 179,
-        "_sub_offset": 0,
-        "_sub_len": 179,
-        "nom_orig": "Eikichi",
-        "texte_orig": "You'd[SP]call[SP]someone[SP]as[SP]beautiful[SP]as[SP]moi\na[SP]monkey!?[SP]I'll[SP]turn[SP]you[SP]into[SP]scrap!\n[1107][E1][E2][E3]",
-        "nom_fr": "Eikichi",
-        "texte_fr": "Tu traites un être aussi beau que moi\nde singe!? Je vais te démolir!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1047,
-        "offset": 1240557,
-        "data_size": 215,
-        "slot_size": 215,
-        "_sub_offset": 0,
-        "_sub_len": 215,
-        "nom_orig": "Longinus[SP]#11",
-        "texte_orig": "Ahh,[SP]a[SP]conceited[SP]monkey...[SP]Behold[SP]the[SP]power\nof[SP]the[SP]Spear[SP]of[SP]Destiny[SP]that[SP]seals[SP]Personas!\n[1107][E1][E2][E3]",
-        "nom_fr": "Longinus #11",
-        "texte_fr": "Ahh, un singe vaniteux... Contemple la\nLance du Destin qui scelle les Personae !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1048,
-        "offset": 1297288,
-        "data_size": 195,
-        "slot_size": 195,
-        "_sub_offset": 0,
-        "_sub_len": 195,
-        "nom_orig": "Longinus[SP]#12",
-        "texte_orig": "A[SP]girl[SP]you[SP]may[SP]be,[SP]but[SP]I'll[SP]show[SP]no[SP]mercy.\nThat[SP]is[SP]the[SP]law[SP]of[SP]the[SP]battlefield!\n[1107][E1][E2][E3]",
-        "nom_fr": "Longinus #12",
-        "texte_fr": "Tu es peut-être une fille, mais je serai\nsans pitié. C'est la loi du combat !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1049,
-        "offset": 1297488,
-        "data_size": 159,
-        "slot_size": 159,
-        "_sub_offset": 0,
-        "_sub_len": 159,
-        "nom_orig": "Ginko",
-        "texte_orig": "Be[SP]careful,[SP]Chinyan![SP]I[SP]think[SP]she's[SP]up[SP]to\nsomething[SP]with[SP]that[SP]spear!\n[1107][E1][E2][E3]",
-        "nom_fr": "Ginko",
-        "texte_fr": "Attention, Chinyan ! Elle prépare un\nsale coup avec cette lance !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1050,
-        "offset": 1354911,
-        "data_size": 82,
-        "slot_size": 82,
-        "_sub_offset": 0,
-        "_sub_len": 82,
-        "nom_orig": "Yukino",
-        "texte_orig": "Shunsuke-san![SP]Where[SP]are[SP]you?\n[1107][E1][E2][E3]",
-        "nom_fr": "Yukino",
-        "texte_fr": "Shunsuke-san! Où êtes-vous?\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1051,
-        "offset": 1354998,
-        "data_size": 260,
-        "slot_size": 260,
-        "_sub_offset": 0,
-        "_sub_len": 260,
-        "nom_orig": "Longinus[SP]#12",
-        "texte_orig": "You[SP]panic[SP]as[SP]though[SP]you[SP]were[SP]a[SP]blushing[SP]bride.\nIn[SP]the[SP]heat[SP]of[SP]battle[SP]is[SP]no[SP]time[SP]to[SP]rediscover\nyour[SP]femininity!\n[1107][E1][E2][E3]",
-        "nom_fr": "Longinus #12",
-        "texte_fr": "Tu paniques comme une jeune mariée.\nLe combat n'est pas le moment de\nredécouvrir ta féminité !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1052,
-        "offset": 1355263,
-        "data_size": 94,
-        "slot_size": 94,
-        "_sub_offset": 0,
-        "_sub_len": 94,
-        "nom_orig": "Yukino",
-        "texte_orig": "You're[SP]a[SP]woman[SP]yourself,[SP]you[SP]know!\n[1107][E1][E2][E3]",
-        "nom_fr": "Yukino",
-        "texte_fr": "T'es une femme toi aussi, hein!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1053,
-        "offset": 1412581,
-        "data_size": 288,
-        "slot_size": 288,
-        "_sub_offset": 0,
-        "_sub_len": 288,
-        "nom_orig": "Longinus[SP]#8",
-        "texte_orig": "Hmph![SP]The[SP]mere[SP]notion[SP]of[SP]grasping[SP]a[SP]star[SP]is\npreposterous![SP]Vermin[SP]who[SP]crawl[SP]on[SP]the[SP]ground\nare[SP]destined[SP]to[SP]return[SP]to[SP]the[SP]earth!\n[1107][E1][E2][E3]",
-        "nom_fr": "Longinus #8",
-        "texte_fr": "Hmph ! Croire qu'on peut saisir une étoile\nest absurde ! La vermine qui rampe au sol\nest destinée à retourner à la terre !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1054,
-        "offset": 1412989,
-        "data_size": 122,
-        "slot_size": 122,
-        "_sub_offset": 0,
-        "_sub_len": 122,
-        "nom_orig": "Yukino",
-        "texte_orig": "The[SP]hell[SP]did[SP]you[SP]just[SP]say...?\nYOU[SP]PIECE[SP]OF[SP]SHIT!\n[1107][E1][E2][E3]",
-        "nom_fr": "Yukino",
-        "texte_fr": "Tu viens de dire quoi...?\nESPÈCE D'ORDURE!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1055,
-        "offset": 1469691,
-        "data_size": 143,
-        "slot_size": 143,
-        "_sub_offset": 0,
-        "_sub_len": 143,
-        "nom_orig": "Shadow[SP]Yukino",
-        "texte_orig": "That's[SP]right,[SP]toys[SP]should[SP]be[SP]broken.\nSimple,[SP]right?\n[1107][E1][E2][E3]",
-        "nom_fr": "Ombre de Yukino",
-        "texte_fr": "C'est ça, les jouets, ça se casse.\nSimple, non ?\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1056,
-        "offset": 1469839,
-        "data_size": 102,
-        "slot_size": 102,
-        "_sub_offset": 0,
-        "_sub_len": 102,
-        "nom_orig": "Maya",
-        "texte_orig": "I[SP]won't[SP]let[SP]you[SP]make[SP]a[SP]mockery[SP]of[SP]Yukki!\n[1107][E1][E2][E3]",
-        "nom_fr": "Maya",
-        "texte_fr": "Je ne te laisserai pas railler Yukki!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1057,
-        "offset": 1529161,
-        "data_size": 183,
-        "slot_size": 183,
-        "_sub_offset": 0,
-        "_sub_len": 183,
-        "nom_orig": "Maya",
-        "texte_orig": "Jun-kun,[SP]stop[SP]this![SP]I'm[SP]alive![SP]There's[SP]no\nreason[SP]for[SP]you[SP]two[SP]to[SP]fight[SP]like[SP]this!\n[1107][E1][E2][E3]",
-        "nom_fr": "Maya",
-        "texte_fr": "Jun-kun, arrête ! Je suis vivante ! Vous\nn'avez aucune raison de vous battre !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1058,
-        "offset": 1529349,
-        "data_size": 28,
-        "slot_size": 28,
-        "_sub_offset": 0,
-        "_sub_len": 28,
-        "nom_orig": "[1113]",
-        "texte_orig": "......\n[1107][E1][E2][E3]",
-        "nom_fr": "[1113]",
-        "texte_fr": "......\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1059,
-        "offset": 1587567,
-        "data_size": 98,
-        "slot_size": 98,
-        "_sub_offset": 0,
-        "_sub_len": 98,
-        "nom_orig": "Maya",
-        "texte_orig": "Jun-kun,[SP]please[SP]stop![SP]I'm[SP]begging[SP]you!\n[1107][E1][E2][E3]",
-        "nom_fr": "Maya",
-        "texte_fr": "Jun-kun, arrête, je t'en supplie !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1060,
-        "offset": 1587775,
-        "data_size": 28,
-        "slot_size": 28,
-        "_sub_offset": 0,
-        "_sub_len": 28,
-        "nom_orig": "[1113]",
-        "texte_orig": "......\n[1107][E1][E2][E3]",
-        "nom_fr": "[1113]",
-        "texte_fr": "......\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1061,
-        "offset": 1703781,
-        "data_size": 241,
-        "slot_size": 241,
-        "_sub_offset": 0,
-        "_sub_len": 241,
-        "nom_orig": "Angel[SP]Joker",
-        "texte_orig": "I[SP]am[SP]the[SP]archangel[SP]of[SP]judgement...[SP]The[SP]corrupt\nsouls[SP]of[SP]man[SP]shall[SP]be[SP]cleaved[SP]with[SP]my[SP]sword\nof[SP]light...\n[1107][E1][E2][E3]",
-        "nom_fr": "Angel Joker",
-        "texte_fr": "Je suis l'archange du jugement... Mon\népée de lumière tranchera les âmes\ncorrompues des hommes...\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1062,
-        "offset": 1704027,
-        "data_size": 78,
-        "slot_size": 78,
-        "_sub_offset": 0,
-        "_sub_len": 78,
-        "nom_orig": "Ginko",
-        "texte_orig": "What're[SP]we[SP]supposed[SP]to[SP]do!?\n[1107][E1][E2][E3]",
-        "nom_fr": "Ginko",
-        "texte_fr": "On est censés faire quoi!?\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1063,
-        "offset": 1704215,
-        "data_size": 98,
-        "slot_size": 98,
-        "_sub_offset": 0,
-        "_sub_len": 98,
-        "nom_orig": "Maya",
-        "texte_orig": "Jun-kun,[SP]please...[SP]Please[SP]stop[SP]this...\n[1107][E1][E2][E3]",
-        "nom_fr": "Maya",
-        "texte_fr": "Jun-kun, je t'en prie... Arrête ça...\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1064,
-        "offset": 1704318,
-        "data_size": 28,
-        "slot_size": 28,
-        "_sub_offset": 0,
-        "_sub_len": 28,
-        "nom_orig": "[1113]",
-        "texte_orig": "......\n[1107][E1][E2][E3]",
-        "nom_fr": "[1113]",
-        "texte_fr": "......\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1065,
-        "offset": 1763027,
-        "data_size": 251,
-        "slot_size": 251,
-        "_sub_offset": 0,
-        "_sub_len": 251,
-        "nom_orig": "Shadow[SP][1113]",
-        "texte_orig": "You[SP]can[SP]never[SP]defeat[SP]me[SP]with[SP]such[SP]a[SP]weak\nPersona...[SP]I'll[SP]kill[SP]you[SP]and[SP]take[SP]your[SP]place.\nNow[SP]draw[SP]your[SP]weapon...\n[1107][E1][E2][E3]",
-        "nom_fr": "Ombre de [1113]",
-        "texte_fr": "Tu ne me vaincras jamais avec un Persona\naussi faible... Je vais te tuer et prendre\nta place. Dégaine...\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1066,
-        "offset": 1763283,
-        "data_size": 28,
-        "slot_size": 28,
-        "_sub_offset": 0,
-        "_sub_len": 28,
-        "nom_orig": "[1113]",
-        "texte_orig": "......\n[1107][E1][E2][E3]",
-        "nom_fr": "[1113]",
-        "texte_fr": "......\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1067,
-        "offset": 1763889,
-        "data_size": 280,
-        "slot_size": 280,
-        "_sub_offset": 0,
-        "_sub_len": 280,
-        "nom_orig": "Apollo",
-        "texte_orig": "True,[SP]it[SP]is[SP]the[SP]destiny[SP]of[SP]a[SP]shadow[SP]to[SP]vanish\ninto[SP]darkness.[SP]The[SP]time[SP]has[SP]come[SP]for[SP]my\nbright[SP]flame[SP]to[SP]bring[SP]about[SP]a[SP]true[SP]dawn!\n[1107][E1][E2][E3]",
-        "nom_fr": "Apollo",
-        "texte_fr": "Certes, le destin d'une ombre est de\ndisparaître dans les ténèbres. Ma flamme\nva enfin faire naître une vraie aube !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1068,
-        "offset": 1880757,
-        "data_size": 296,
-        "slot_size": 296,
-        "_sub_offset": 0,
-        "_sub_len": 296,
-        "nom_orig": "Shadow[SP][1113]",
-        "texte_orig": "Not[SP]bad...[SP]About[SP]what[SP]I'd[SP]expect[SP]from[SP]myself.\nBut[SP]even[SP]if[SP]you[SP]beat[SP]me,[SP]you[SP]can't[SP]get[SP]rid[SP]of\nyour[SP]own[SP]shadow.[SP]I'll[SP]always[SP]be[SP]there...\n[1107][E1][E2][E3]",
-        "nom_fr": "Ombre de [1113]",
-        "texte_fr": "Pas mal... C'est ce que j'attendais de moi.\nMais même si tu me bats, tu ne pourras pas\nte défaire de ton ombre. Je serai là...\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1069,
-        "offset": 1881359,
-        "data_size": 272,
-        "slot_size": 272,
-        "_sub_offset": 0,
-        "_sub_len": 272,
-        "nom_orig": "Apollo",
-        "texte_orig": "My[SP]other[SP]self...[SP]The[SP]light[SP]of[SP]day[SP]now[SP]shines\nupon[SP]the[SP]vast[SP]lands[SP]within[SP]thee...[SP]No[SP]works\nof[SP]darkness[SP]shall[SP]bar[SP]our[SP]path...\n[1107][E1][E2][E3]",
-        "nom_fr": "Apollo",
-        "texte_fr": "Mon autre moi... La lumière du jour brille\nsur tes vastes terres... Nulle œuvre\ndes ténèbres ne nous barrera la route...\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1070,
-        "offset": 1940007,
-        "data_size": 294,
-        "slot_size": 294,
-        "_sub_offset": 0,
-        "_sub_len": 294,
-        "nom_orig": "Shadow[SP]Ginko",
-        "texte_orig": "Aiyah,[SP]what's[SP]with[SP]the[SP]lame[SP]Persona?[SP]You[SP]think\nyou[SP]can[SP]beat[SP]me[SP]with[SP]that?[SP]At[SP]this[SP]rate,[SP]I'll\nhave[SP]no[SP]problem[SP]taking[SP]your[SP]place!\n[1107][E1][E2][E3]",
-        "nom_fr": "Ombre de Ginko",
-        "texte_fr": "Aiyah, c'est quoi ce Persona minable ? Tu\ncrois me battre avec ça ? À ce rythme, je\nvais prendre ta place sans problème !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1071,
-        "offset": 1940419,
-        "data_size": 239,
-        "slot_size": 239,
-        "_sub_offset": 0,
-        "_sub_len": 239,
-        "nom_orig": "Shadow[SP]Ginko",
-        "texte_orig": "I[SP]can[SP]sense[SP]you[SP]and[SP]your[SP]other[SP]self...[SP]It[SP]pisses\nme[SP]off![SP]You're[SP]just[SP]a[SP]speed[SP]bump[SP]in[SP]my[SP]way.\nSo...!\n[1107][E1][E2]\n[E3]",
-        "nom_fr": "Ombre de Ginko",
-        "texte_fr": "Je te sens, toi et ton autre toi... Ça\nm'énerve ! Tu n'es qu'un obstacle sur ma\nroute. Alors...!\n[1107][E1][E2]\n[E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1072,
-        "offset": 1940663,
-        "data_size": 280,
-        "slot_size": 280,
-        "_sub_offset": 0,
-        "_sub_len": 280,
-        "nom_orig": "Reverse[SP]Venus",
-        "texte_orig": "I[SP]shall[SP]return[SP]you[SP]to[SP]the[SP]soil...[SP]I[SP]am[SP]the\ngoddess[SP]of[SP]licentiousness[SP]and[SP]bewitchment...\nNow,[SP]come[SP]to[SP]death's[SP]embrace...\n[1107][E1][E2][E3]",
-        "nom_fr": "Reverse Venus",
-        "texte_fr": "Je vais te rendre à la terre... Je suis la\ndéesse de la luxure et de l'envoûtement...\nViens, que la mort t'étreigne...\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1073,
-        "offset": 1941007,
-        "data_size": 225,
-        "slot_size": 225,
-        "_sub_offset": 0,
-        "_sub_len": 225,
-        "nom_orig": "Venus",
-        "texte_orig": "I[SP]am[SP]the[SP]goddess[SP]of[SP]beauty,[SP]virtue,\nand[SP]love...[1205][001E][SP]I[SP]am[SP]you...[SP]You[SP]are[SP]me...\nLet[SP]us[SP]now[SP]become[SP]one...\n[1107][E1][E2][E3]",
-        "nom_fr": "Venus",
-        "texte_fr": "Déesse de la beauté, de la vertu et de\nl'amour...[1205][001E] Je suis toi... Tu es moi...\nUnissons-nous...\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1074,
-        "offset": 1941237,
-        "data_size": 70,
-        "slot_size": 70,
-        "_sub_offset": 0,
-        "_sub_len": 70,
-        "nom_orig": "Ginko[SP]&[SP]Shadow[SP]Ginko",
-        "texte_orig": "Get[SP]her!\n[1107][E1][E2][E3]",
-        "nom_fr": "Ginko & son Ombre",
-        "texte_fr": "Chope-la !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1075,
-        "offset": 2057573,
-        "data_size": 161,
-        "slot_size": 161,
-        "_sub_offset": 0,
-        "_sub_len": 161,
-        "nom_orig": "Ginko",
-        "texte_orig": "I[SP]understand[SP]now.[SP]I[SP]admit[SP]it...[SP]That[SP]you[SP]have\na[SP]place[SP]in[SP]my[SP]heart...\n[1107][E1][E2][E3]",
-        "nom_fr": "Ginko",
-        "texte_fr": "Je comprends. Je l'admets...\nTu as une place dans mon cœur...\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1076,
-        "offset": 2057739,
-        "data_size": 266,
-        "slot_size": 266,
-        "_sub_offset": 0,
-        "_sub_len": 266,
-        "nom_orig": "Shadow[SP]Ginko",
-        "texte_orig": "I'm[SP]sure[SP]you[SP]already[SP]know...[SP]But[SP]this[SP]isn't[SP]the\nend[SP]of[SP]me.[SP]Light[SP]and[SP]shadow...[SP]Neither[SP]can[SP]part\nwith[SP]the[SP]other...\n[1107][E1][E2][E3]",
-        "nom_fr": "Ombre de Ginko",
-        "texte_fr": "Tu le sais sûrement déjà... Mais ce\nn'est pas ma fin. Lumière et Ombre...\nL'une ne va pas sans l'autre...\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1077,
-        "offset": 2118013,
-        "data_size": 326,
-        "slot_size": 326,
-        "_sub_offset": 0,
-        "_sub_len": 326,
-        "nom_orig": "Shadow[SP]Eikichi",
-        "texte_orig": "You're[SP]gonna[SP]fight[SP]me[SP]with[SP]a[SP]Persona[SP]like[SP]that?\nHeh,[SP]that's[SP]fine.[SP]It'll[SP]only[SP]make[SP]it[SP]easier[SP]for\nme[SP]to[SP]become[SP]you.[SP]This[SP]is[SP]the[SP]end,[SP]my[SP]friend!\n[1107][E1][E2][E3]",
-        "nom_fr": "Ombre d'Eikichi",
-        "texte_fr": "Tu veux m'affronter avec un Persona pareil ?\nHeh, très bien. Ce sera plus facile de\nprendre ta place. C'est la fin, mon pote !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1078,
-        "offset": 2119071,
-        "data_size": 262,
-        "slot_size": 262,
-        "_sub_offset": 0,
-        "_sub_len": 262,
-        "nom_orig": "Hades",
-        "texte_orig": "For[SP]a[SP]mere[SP]shadow[SP]to[SP]best[SP]me[SP]is[SP]laughable[SP]in\nthe[SP]extreme.[SP]I[SP]am[SP]thou...[SP]Thou[SP]art[SP]I...\nLet[SP]us[SP]walk[SP]this[SP]path[SP]together...\n[1107][E1][E2][E3]",
-        "nom_fr": "Hades",
-        "texte_fr": "Qu'une simple ombre me vainque serait\nridicule. Je suis toi... Tu es moi...\nArpentons ce chemin ensemble...\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1079,
-        "offset": 2234723,
-        "data_size": 255,
-        "slot_size": 255,
-        "_sub_offset": 0,
-        "_sub_len": 255,
-        "nom_orig": "Hades",
-        "texte_orig": "My[SP]other[SP]self...[SP]The[SP]two[SP]of[SP]me[SP]within[SP]you\nhave[SP]been[SP]made[SP]one.[SP]I[SP]thank[SP]you...[SP]I[SP]will\nprotect[SP]you[SP]as[SP]a[SP]unified[SP]whole.\n[1107][E1][E2][E3]",
-        "nom_fr": "Hades",
-        "texte_fr": "Mon autre moi... Les deux moi qui sont en\ntoi ne font plus qu'un. Merci... Je te\nprotégerai, désormais entier.\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1080,
-        "offset": 2292898,
-        "data_size": 183,
-        "slot_size": 183,
-        "_sub_offset": 0,
-        "_sub_len": 183,
-        "nom_orig": "Longinus[SP]#5",
-        "texte_orig": "Hahaha![SP]Do[SP]you[SP]think[SP]your[SP]full[SP]memories[SP]have\nreturned[SP]to[SP]you,[SP]marionette?\n[1107][E1][E2][E3]",
-        "nom_fr": "Longinus #5",
-        "texte_fr": "Hahaha ! Tu crois avoir retrouvé tous\ntes souvenirs, marionnette ?\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1081,
-        "offset": 2293086,
-        "data_size": 221,
-        "slot_size": 221,
-        "_sub_offset": 0,
-        "_sub_len": 221,
-        "nom_orig": "Jun",
-        "texte_orig": "What[SP]do[SP]you[SP]mean[SP]by[SP]that!?[SP]I[SP]remember[SP]it[SP]all\nnow![SP]How[SP]I[SP]made[SP]everyone[SP]suffer...[SP]The[SP]things\nI[SP]did...!\n[1107][E1][E2][E3]",
-        "nom_fr": "Jun",
-        "texte_fr": "Que veux-tu dire!? Je me souviens de\ntout! Comme j'ai fait souffrir tout\nle monde... Mes actes...!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1082,
-        "offset": 2293312,
-        "data_size": 181,
-        "slot_size": 181,
-        "_sub_offset": 0,
-        "_sub_len": 181,
-        "nom_orig": "Longinus[SP]#5",
-        "texte_orig": "Such[SP]rank[SP]foolishness...[SP]Wither[SP]and[SP]die\nalongside[SP]your[SP]precious[SP]flowers!\n[1107][E1][E2][E3]",
-        "nom_fr": "Longinus #5",
-        "texte_fr": "Quelle bêtise... Fane et meurs avec\ntes précieuses fleurs !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1083,
-        "offset": 2350051,
-        "data_size": 300,
-        "slot_size": 300,
-        "_sub_offset": 0,
-        "_sub_len": 300,
-        "nom_orig": "Longinus[SP]#1",
-        "texte_orig": "Quite[SP]a[SP]showy[SP]display[SP]of[SP]bravado,[SP]young[SP]lion.\nThe[SP]ignorant[SP]overconfidence[SP]of[SP]youth[SP]often\nleads[SP]them[SP]to[SP]tragic[SP]mistakes...[SP]like[SP]now!\n[1107][E1][E2][E3]",
-        "nom_fr": "Longinus #1",
-        "texte_fr": "Belle démonstration de bravoure, jeune lion.\nL'orgueil ignorant de la jeunesse mène\nsouvent à de tragiques erreurs... Comme là !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1084,
-        "offset": 2407863,
-        "data_size": 72,
-        "slot_size": 72,
-        "_sub_offset": 0,
-        "_sub_len": 72,
-        "nom_orig": "Longinus[SP]#1",
-        "texte_orig": "It's[SP]too[SP]late[SP]now!\n[1107][E1][E2][E3]",
-        "nom_fr": "Longinus #1",
-        "texte_fr": "Il est trop tard !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1085,
-        "offset": 2523181,
-        "data_size": 58,
-        "slot_size": 58,
-        "_sub_offset": 0,
-        "_sub_len": 58,
-        "nom_orig": "Eikichi",
-        "texte_orig": "Y-You're[SP]lying!\n[1107][E1][E2][E3]",
-        "nom_fr": "Eikichi",
-        "texte_fr": "T-Tu mens !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1086,
-        "offset": 2582159,
-        "data_size": 78,
-        "slot_size": 78,
-        "_sub_offset": 0,
-        "_sub_len": 78,
-        "nom_orig": "Eikichi",
-        "texte_orig": "I[SP]did[SP]it![SP]I[SP]beat[SP]my[SP]Pops!\n[1107][E1][E2][E3]",
-        "nom_fr": "Eikichi",
-        "texte_fr": "J'ai battu mon vieux!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1087,
-        "offset": 2638519,
-        "data_size": 104,
-        "slot_size": 104,
-        "_sub_offset": 0,
-        "_sub_len": 104,
-        "nom_orig": "Maya",
-        "texte_orig": "Jun-kun...![SP]Guys,[SP]we[SP]have[SP]to[SP]protect[SP]him!\n[1107][E1][E2][E3]",
-        "nom_fr": "Maya",
-        "texte_fr": "Jun-kun...! Les gars, protégeons-le!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1088,
-        "offset": 2638628,
-        "data_size": 163,
-        "slot_size": 163,
-        "_sub_offset": 0,
-        "_sub_len": 163,
-        "nom_orig": "Metal[SP]Mama",
-        "texte_orig": "Ahahaha![SP]Jun[SP]is[SP]MY[SP]child,[SP]and[SP]I[SP]can[SP]do\nwhatever[SP]I[SP]want[SP]with[SP]him!\n[1107][E1][E2][E3]",
-        "nom_fr": "Mama Métal",
-        "texte_fr": "Ahahaha ! Jun est MON enfant, et j'en\nfais ce que je veux !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1089,
-        "offset": 2696307,
-        "data_size": 159,
-        "slot_size": 159,
-        "_sub_offset": 0,
-        "_sub_len": 159,
-        "nom_orig": "Maya",
-        "texte_orig": "Jun-kun...[SP]No[SP]matter[SP]who[SP]else[SP]says[SP]they[SP]don't\nneed[SP]you,[SP]we[SP]need[SP]you.\n[1107][E1][E2][E3]",
-        "nom_fr": "Maya",
-        "texte_fr": "Jun-kun... Même si d'autres te rejettent,\nnous, on a besoin de toi.\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1090,
-        "offset": 2754057,
-        "data_size": 64,
-        "slot_size": 64,
-        "_sub_offset": 0,
-        "_sub_len": 64,
-        "nom_orig": "Bolontiku",
-        "texte_orig": "Aha![SP]Food![SP]Food!\n[1107][E1][E2][E3]",
-        "nom_fr": "Bolontiku",
-        "texte_fr": "Aha! Miam! Miam!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1091,
-        "offset": 2754126,
-        "data_size": 155,
-        "slot_size": 155,
-        "_sub_offset": 0,
-        "_sub_len": 155,
-        "nom_orig": "Jun",
-        "texte_orig": "Do[SP]you[SP]feel[SP]that?[SP]They[SP]have[SP]the[SP]same[SP]power[SP]of\nthe[SP]stars[SP]that[SP]we[SP]do!\n[1107][E1][E2][E3]",
-        "nom_fr": "Jun",
-        "texte_fr": "Vous sentez ça ? Ils ont le même pouvoir\ndes étoiles que nous !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1092,
-        "offset": 2754286,
-        "data_size": 183,
-        "slot_size": 183,
-        "_sub_offset": 0,
-        "_sub_len": 183,
-        "nom_orig": "Maya",
-        "texte_orig": "Something[SP]about[SP]there[SP]being[SP]five[SP]of[SP]them\nseems[SP]like[SP]a[SP]bad[SP]sign...[SP]Careful,[SP]guys!\n[1107][E1][E2][E3]",
-        "nom_fr": "Maya",
-        "texte_fr": "Qu'ils soient cinq, ça ne me dit rien\nde bon... Faites attention !\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1093,
-        "offset": 2754474,
-        "data_size": 205,
-        "slot_size": 205,
-        "_sub_offset": 0,
-        "_sub_len": 205,
-        "nom_orig": "Maya",
-        "texte_orig": "Wait...[SP]Does[SP]that[SP]mean...[SP]OH[SP]CRAP!\nGuys,[SP]we[SP]have[SP]to[SP]bring[SP]one[SP]of[SP]them[SP]down[SP]now,\nor[SP]else...!\n[1107][E1][E2][E3]",
-        "nom_fr": "Maya",
-        "texte_fr": "Attendez... Ça veut dire... OH NON! Les\ngars, abattons-en un tout de suite,\nsinon...!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1094,
-        "offset": 2812997,
-        "data_size": 274,
-        "slot_size": 274,
-        "_sub_offset": 0,
-        "_sub_len": 274,
-        "nom_orig": "Fuhrer",
-        "texte_orig": "If[SP]you[SP]want[SP]answers,[SP]you[SP]must[SP]defeat[SP]me.\nBut[SP]know[SP]that[SP]this[SP]Spear[SP]of[SP]Destiny[SP]and[SP]the\npower[SP]of[SP]Nyarlathotep[SP]are[SP]very[SP]real...\n[1107][E1][E2][E3]",
-        "nom_fr": "Führer",
-        "texte_fr": "Si tu veux des réponses, bats-moi. Mais\nsache que cette Lance du Destin et le pouvoir\nde Nyarlathotep sont bien réels...\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1095,
-        "offset": 2870483,
-        "data_size": 96,
-        "slot_size": 96,
-        "_sub_offset": 0,
-        "_sub_len": 96,
-        "nom_orig": "Maya",
-        "texte_orig": "And[SP]I[SP]won't[SP]let[SP]anyone[SP]say[SP]otherwise!\n[1107][E1][E2][E3]",
-        "nom_fr": "Maya",
-        "texte_fr": "Et personne ne dira le contraire!\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
-    },
-    {
-        "id": 1096,
-        "offset": 2926770,
-        "data_size": 175,
-        "slot_size": 175,
-        "_sub_offset": 0,
-        "_sub_len": 175,
-        "nom_orig": "Great[SP]Father",
-        "texte_orig": "Incredible...\nI[SP]have[SP]witnessed[SP]the[SP]power[SP]you've\nfostered.[SP]Well[SP]done.\n[1107][E1][E2][E3]",
-        "nom_fr": "Great Father",
-        "texte_fr": "Incroyable...\nJ'ai vu la force que vous avez acquise.\nBien joué.\n[1107][E1][E2][E3]",
-        "_source": "ajout 11/2026 : replique absente de l'extraction (adresse impaire)"
+        "id": "2ca800:112",
+        "taille": 140,
+        "nom": "Great[SP]Father",
+        "texte_orig": "Incredible...\nI[SP]have[SP]witnessed[SP]the[SP]power[SP]you've\nfostered.[SP]Well[SP]done.\n[1107]",
+        "texte_fr": "Incroyable...\nJ'ai vu la force que vous avez acquise.\nBien joué.\n[1107]"
     }
 ]

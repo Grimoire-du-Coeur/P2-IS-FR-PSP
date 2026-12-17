@@ -777,7 +777,7 @@
     "nom_orig": "Tony",
     "texte_orig": "Welcome,[SP]Mister![SP]I'm[SP]a[SP]good[SP]exchange[SP]student.\nI[SP]make[SP]the[SP]accessories[SP]and[SP]for[SP]my[SP]living,\nI[SP]sell[SP]them.\n[1208][0006][1210][U+03BB]Buy[SP]weapons\nBuy[SP]accessories\nSell[SP]items\nTalk[SP]to[SP]Tony\nNever[SP]mind\nLeave[SP]the[SP]store",
     "nom_fr": "Tony",
-    "texte_fr": "Autre chose ?\n[1208][0006][1210][U+03BB]Acheter armes\nAcheter accessoires\nVendre objets\nParler à Tony\nRien\nPartir",
+    "texte_fr": "Bienvenue, Monsieur! Moi étudiant étranger.\nMoi fabriquer accessoires et moi\nles vendre pour vivre.\n[1208][0006][1210][U+03BB]Acheter armes\nAcheter accessoires\nVendre objets\nParler à Tony\nRien\nPartir",
     "question_orig": "Welcome,[SP]Mister![SP]I'm[SP]a[SP]good[SP]exchange[SP]student.\nI[SP]make[SP]the[SP]accessories[SP]and[SP]for[SP]my[SP]living,\nI[SP]sell[SP]them.",
     "choix_orig": [
       "[1210]Buy[SP]weapons",
@@ -788,14 +788,9 @@
       "Leave[SP]the[SP]store"
     ],
     "count_tag": "[0006]",
-    "question_fr": "Autre chose ?",
+    "question_fr": "",
     "choix_fr": [
-      "[1210]Acheter armes",
-      "Acheter accessoires",
-      "Vendre objets",
-      "Parler à Tony",
-      "Rien",
-      "Partir"
+      ""
     ]
   },
   {

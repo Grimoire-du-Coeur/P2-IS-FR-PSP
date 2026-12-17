@@ -612,7 +612,7 @@
         "nom_orig": "Chief[SP]Todoroki",
         "texte_orig": "You've[SP]come...[SP]What[SP]business[SP]do[SP]you[SP]have[SP]with\nus[SP]today?\n[1208][0005]Spread[SP]rumors\nCheck[SP]rumors\nTalk[SP]with[SP]the[SP]Chief\nCancel\nLeave[SP]the[SP]detective[SP]agency",
         "nom_fr": "Chef Todoroki",
-        "texte_fr": "You've come... What business do you have \nwith\nus today?\n[1208][0005]Spread rumors\nCheck rumors\nTalk with the Chief\nCancel\nLeave the detective agency",
+        "texte_fr": "Te voilà... Qu'est-ce qui t'amène\naujourd'hui?\n[1208][0005]Lancer une rumeur\nVoir les rumeurs\nParler au chef\nAnnuler\nQuitter l'agence",
         "question_orig": "You've[SP]come...[SP]What[SP]business[SP]do[SP]you[SP]have[SP]with\nus[SP]today?",
         "choix_orig": [
             "Spread[SP]rumors",
@@ -924,7 +924,7 @@
         "nom_orig": "Lucky[SP]cat[SP]statue",
         "texte_orig": "100[SP]yen[SP]please,[SP]meow[1432][NULL][NULL][0007]\n[1208][0002]Put[SP]in[SP]100[SP]yen\nDon't[SP]put[SP]in[SP]anything",
         "nom_fr": "Statue de chat",
-        "texte_fr": "100 yen please, meow[1432][NULL][NULL][0007]\n[1208][0002]Put in 100 yen\nDon't put in anything",
+        "texte_fr": "100 yens, s'il te plaît, miaou[1432][NULL][NULL][0007]\n[1208][0002]Payer 100 yens\nNe pas payer",
         "question_orig": "100[SP]yen[SP]please,[SP]meow[1432][NULL][NULL][0007]",
         "choix_orig": [
             "Put[SP]in[SP]100[SP]yen",
@@ -1024,7 +1024,7 @@
         "nom_orig": "Lucky[SP]cat[SP]statue",
         "texte_orig": "I[SP]feel[SP]bad[SP]at[SP]being[SP]given[SP]so[SP]much,[SP]meow![1205][000F]\nSo[SP]I[SP]have[SP]a[SP]purresent[SP]for[SP]you!",
         "nom_fr": "Statue de chat",
-        "texte_fr": "I feel bad at being given so much,[1205][000F]\nmeow! So I have a purresent for you!"
+        "texte_fr": "Tant de générosité me gêne, miaou![1205][000F]\nAlors voilà un cadeau-miaou pour toi!"
     },
     {
         "id": 60,

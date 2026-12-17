@@ -488,7 +488,7 @@
     "nom_orig": "Igor",
     "texte_orig": "To[SP][1432][NULL][NULL][0014]take[SP]on[1432][NULL][NULL][0014][SP]a[SP]Persona[SP]means[SP]for[SP]a[SP]Persona-\nuser[SP]such[SP]as[SP]yourself[SP]to[SP]accept[SP]it[SP]into[SP]you.\nJust[SP]having[SP]its[SP]card[SP]will[SP]do[SP]you[SP]no[SP]good.",
     "nom_fr": "Igor",
-    "texte_fr": "[1432][NULL][NULL][0014]Porter[1432][NULL][NULL][0014] un Persona signifie, pour un\nutilisateur comme vous, l'accepter en soi.\nPosséder sa carte seule ne vous servira àrien."
+    "texte_fr": "[1432][NULL][NULL][0014]Porter[1432][NULL][NULL][0014] un Persona signifie, pour un\nutilisateur comme vous, l'accepter en soi.\nPosséder sa carte seule ne vous servira à rien."
   },
   {
     "id": 28,
@@ -2592,7 +2592,7 @@
     "nom_orig": "Igor",
     "texte_orig": "This[SP]room[SP]is[SP]between[SP]dream[SP]and[SP]reality...\nBehind[SP]a[SP]door[SP]that[SP]can[SP]only[SP]be[SP]seen[SP]by[SP]the\nhighly[SP]attuned.[1205]<[SP]How[SP]may[SP]I[SP]assist[SP]you?\n[1208][0007]Summon[SP]Persona\nTake[SP]on[SP]Persona\nReturn[SP]Persona\n[1210][U+0621]Mutate[SP]Persona\nTalk[SP]to[SP]Igor\nCancel\nLeave",
     "nom_fr": "Igor",
-    "texte_fr": "Entre rêve et réalité...\nDerrière une porte invisible\naux esprits très éveillés.[1205]<\nPuis-je vous aider ?\n[1208][0007]Invoquer Persona\nPrendre Persona\nRendre Persona\n[1210][U+0621]Muter Persona\nParler\nAnnuler\nQuitter",
+    "texte_fr": "Entre rêve et réalité... Derrière une porte\nvisible des seuls esprits très éveillés.[1205]<\nPuis-je vous aider?\n[1208][0007]Invoquer Persona\nPrendre Persona\nRendre Persona\n[1210][U+0621]Muter Persona\nParler\nAnnuler\nQuitter",
     "question_orig": "This[SP]room[SP]is[SP]between[SP]dream[SP]and[SP]reality...\nBehind[SP]a[SP]door[SP]that[SP]can[SP]only[SP]be[SP]seen[SP]by[SP]the\nhighly[SP]attuned.[1205]<[SP]How[SP]may[SP]I[SP]assist[SP]you?",
     "choix_orig": [
       "Summon[SP]Persona",
@@ -2622,7 +2622,7 @@
     "nom_orig": "Demon[SP]Painter",
     "texte_orig": "The[SP]Tarot[SP]is[SP]a[SP]model[SP]of[SP]the[SP]heart.[SP]One's[SP]heart\naffects[SP]one's[SP]destiny.[1205][001E][SP]Now,[SP]would[SP]you[SP]like[SP]me\nto[SP]paint[SP]you[SP]something?\n[1208][0004]Request[SP]card\nTalk\nCancel\nLeave",
     "nom_fr": "Demon Painter",
-    "texte_fr": "Le Tarot est un modèle du cœur.\nLe cœur influence le destin.[1205][001E]\nVoulez-vous que je peigne\nquelque chose ?\n[1208][0004]Demander une carte\nParler\nAnnuler\nQuitter",
+    "texte_fr": "Le Tarot est un modèle du cœur. Le cœur\ninfluence le destin.[1205][001E] Voulez-vous\nque je peigne quelque chose?\n[1208][0004]Demander une carte\nParler\nAnnuler\nQuitter",
     "question_orig": "The[SP]Tarot[SP]is[SP]a[SP]model[SP]of[SP]the[SP]heart.[SP]One's[SP]heart\naffects[SP]one's[SP]destiny.[1205][001E][SP]Now,[SP]would[SP]you[SP]like[SP]me\nto[SP]paint[SP]you[SP]something?",
     "choix_orig": [
       "Request[SP]card",

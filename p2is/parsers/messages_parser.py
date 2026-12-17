@@ -83,7 +83,11 @@ def trouver_messages(x: bytes) -> list:
 
 def messages_hors_dialogues(x: bytes, dialogues: list) -> list:
     """Messages d'un script qui ne recouvrent aucune réplique déjà extraite."""
-    cov = [(d["offset"], d["offset"] + d["slot_size"]) for d in dialogues if "offset" in d]
+    # Le terminateur d'une réplique peut déborder sur le message suivant : dans
+    # [1106][1102][1431], le [1431] ouvre déjà le profil qui suit. On ne compte
+    # donc que le texte de la réplique, sans son terminateur.
+    cov = [(d["offset"], d["offset"] + d["slot_size"] - 2 * len(d.get("_term", [])))
+           for d in dialogues if "offset" in d]
     return [(o, n, t) for o, n, t in trouver_messages(x)
             if not any(o < b and a < o + 2 * n for a, b in cov)]
 

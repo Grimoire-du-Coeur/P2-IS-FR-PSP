@@ -629,7 +629,7 @@
         "data_size": 20,
         "slot_size": 20,
         "texte_orig": "Boxing[SP]Gym",
-        "texte_fr": "Boxing[SP]Gym"
+        "texte_fr": "Salle Boxe"
     },
     {
         "id": 6079,
@@ -749,7 +749,7 @@
         "data_size": 18,
         "slot_size": 18,
         "texte_orig": "Fast[SP]Food",
-        "texte_fr": "Fast Food"
+        "texte_fr": "Fast-food"
     },
     {
         "id": 6094,
@@ -1285,7 +1285,7 @@
         "data_size": 28,
         "slot_size": 28,
         "texte_orig": "Prize[SP]Machines",
-        "texte_fr": "Prize[SP]Machines"
+        "texte_fr": "Machines lots"
     },
     {
         "id": 6161,
@@ -1509,7 +1509,7 @@
         "data_size": 24,
         "slot_size": 24,
         "texte_orig": "Gym[SP]Entryway",
-        "texte_fr": "Entryway"
+        "texte_fr": "Entr. Gym."
     },
     {
         "id": 6189,
@@ -1517,7 +1517,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Entrance[SP]Hall",
-        "texte_fr": "Hall[SP]d'Entrée"
+        "texte_fr": "Hall d'Entrée"
     },
     {
         "id": 6190,
@@ -1677,7 +1677,7 @@
         "data_size": 22,
         "slot_size": 22,
         "texte_orig": "Clock[SP]Tower",
-        "texte_fr": "Clock[SP]Tower"
+        "texte_fr": "Beffroi"
     },
     {
         "id": 6210,
@@ -1725,7 +1725,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Entrance[SP]Hall",
-        "texte_fr": "Hall[SP]d'Entrée"
+        "texte_fr": "Hall d'Entrée"
     },
     {
         "id": 6216,
@@ -1741,7 +1741,7 @@
         "data_size": 20,
         "slot_size": 20,
         "texte_orig": "Bike[SP]Racks",
-        "texte_fr": "Bike[SP]Racks"
+        "texte_fr": "Parc vélos"
     },
     {
         "id": 6218,
@@ -1965,7 +1965,7 @@
         "data_size": 32,
         "slot_size": 32,
         "texte_orig": "Aerospace[SP]Museum",
-        "texte_fr": "Aerospace[SP]Museum"
+        "texte_fr": "Musée Aérosp."
     },
     {
         "id": 6246,
@@ -2333,7 +2333,7 @@
         "data_size": 24,
         "slot_size": 24,
         "texte_orig": "Current[SP]area",
-        "texte_fr": "Current[SP]area"
+        "texte_fr": "Lieu actuel"
     },
     {
         "id": 6292,
@@ -2349,7 +2349,7 @@
         "data_size": 18,
         "slot_size": 18,
         "texte_orig": "Dark[SP]Zone",
-        "texte_fr": "Dark[SP]Zone"
+        "texte_fr": "Ténèbres"
     },
     {
         "id": 6294,
@@ -2485,7 +2485,7 @@
         "data_size": 70,
         "slot_size": 70,
         "texte_orig": "Demons[SP]aren&t[SP]spreading[SP]any[SP]rumors<0004>",
-        "texte_fr": "Demons[SP]aren&t[SP]spreading[SP]an"
+        "texte_fr": "Aucune rumeur chez les démons."
     },
     {
         "id": 6311,
@@ -2493,7 +2493,7 @@
         "data_size": 52,
         "slot_size": 52,
         "texte_orig": "No[SP]rumors[SP]are[SP]circulating<0004>",
-        "texte_fr": "No[SP]rumors[SP]are[SP]cir"
+        "texte_fr": "Aucune rumeur en cours."
     },
     {
         "id": 6312,
@@ -2501,7 +2501,7 @@
         "data_size": 28,
         "slot_size": 28,
         "texte_orig": "Rumor[SP]Details<0006>",
-        "texte_fr": "Rumor[SP]Details<0006>"
+        "texte_fr": "Détails:"
     },
     {
         "id": 6313,
@@ -2509,7 +2509,7 @@
         "data_size": 22,
         "slot_size": 22,
         "texte_orig": "Rumor[SP]Type<0006>",
-        "texte_fr": "Rumor[SP]Type<0006>"
+        "texte_fr": "Type:"
     },
     {
         "id": 6314,
@@ -2517,7 +2517,7 @@
         "data_size": 58,
         "slot_size": 58,
         "texte_orig": "Currently[SP]circulating[SP]rumors<0004>",
-        "texte_fr": "circulating[SP]rumors<0004>"
+        "texte_fr": "Rumeurs en circulation."
     },
     {
         "id": 6315,
@@ -2525,7 +2525,7 @@
         "data_size": 64,
         "slot_size": 64,
         "texte_orig": "Choose[SP]a[SP]type[SP]of[SP]rumor[SP]to[SP]check<0004>",
-        "texte_fr": "Choose[SP]a[SP]type[SP]of[SP]rum"
+        "texte_fr": "Choisir un type de rumeur."
     },
     {
         "id": 6316,
@@ -2533,7 +2533,7 @@
         "data_size": 68,
         "slot_size": 68,
         "texte_orig": "Choose[SP]which[SP]rumor[SP]to[SP]check[SP]up[SP]on<0004>",
-        "texte_fr": "Choose[SP]which[SP]rumor[SP]to[SP]"
+        "texte_fr": "Choisir la rumeur à vérifier."
     },
     {
         "id": 6317,
@@ -2541,7 +2541,7 @@
         "data_size": 24,
         "slot_size": 24,
         "texte_orig": "Demon[SP]rumors",
-        "texte_fr": "Demon[SP]rumors"
+        "texte_fr": "Rum. démons"
     },
     {
         "id": 6318,
@@ -2557,7 +2557,7 @@
         "data_size": 66,
         "slot_size": 66,
         "texte_orig": "Choose[SP]a[SP]type[SP]of[SP]rumor[SP]to[SP]spread<0004>",
-        "texte_fr": "Choose[SP]a[SP]type[SP]of[SP]rumo"
+        "texte_fr": "Type de rumeur à propager."
     },
     {
         "id": 6320,
@@ -3541,7 +3541,7 @@
         "data_size": 22,
         "slot_size": 22,
         "texte_orig": "Time[SP]Castle",
-        "texte_fr": "Time[SP]Castle"
+        "texte_fr": "Chât. Temps"
     },
     {
         "id": 6443,
@@ -4590,5 +4590,21 @@
         "slot_size": 54,
         "texte_orig": "Select[SP]a[SP]song[SP]to[SP]listen[SP]to<0004>",
         "texte_fr": "Choisissez[SP]une[SP]musique<0004>"
+    },
+    {
+        "id": 6574,
+        "offset": 3912716,
+        "data_size": 4,
+        "slot_size": 8,
+        "texte_orig": "No",
+        "texte_fr": "Non"
+    },
+    {
+        "id": 6575,
+        "offset": 3912724,
+        "data_size": 6,
+        "slot_size": 6,
+        "texte_orig": "Yes",
+        "texte_fr": "Oui"
     }
 ]
