@@ -53,6 +53,9 @@
 > **CI** : actions GitHub épinglées par SHA, Dependabot couvre npm
 > (`labs/audio/web`). L'échec de `update_credits` demande le réglage du dépôt
 > « Allow GitHub Actions to create and approve pull requests ».
+>
+> Les tests tournent sur Python 3.10 et 3.13, ruff est à la version fixée dans
+> `.pre-commit-config.yaml`, et `web.yml` vérifie le build de l'Audio Lab.
 
 État des lieux avant la passe de rangement et de finition. Trois volets indépendants :
 **le rangement**, **ce qu'il reste à traduire**, **les bugs trouvés**.

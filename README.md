@@ -17,6 +17,8 @@
   <a href="./LICENSE"><img src="https://img.shields.io/badge/licence-CC%20BY--NC--SA%204.0-F7ECE4?style=flat-square&labelColor=0D0D0D" alt="Licence CC BY-NC-SA 4.0"></a>
 </p>
 
+**Page du projet : [personalegrimoireducoeur.fr/p2is](https://personalegrimoireducoeur.fr/p2is/)**
+
 <img src="docs/assets/jaquette.webp" align="right" width="200" alt="Jaquette de Persona 2: Innocent Sin">
 
 **Fan-traduction française de *Persona 2: Innocent Sin*** sur PSP
@@ -74,7 +76,7 @@ Tous les noms sont dans les [crédits](docs/CREDITS.md).
   <a href="https://youtu.be/_MAqA4xnxDQ"><img src="https://img.youtube.com/vi/_MAqA4xnxDQ/mqdefault.jpg" alt="Tutoriel : installer le patch FR sur PPSSPP (patch FR + pack HD)" width="380"></a>
   <br>
   <sub>À gauche, le jeu en français ; à droite, le tutoriel d'installation. Plus de captures sur
-  <a href="https://personalegrimoireducoeur.fr/">le site du Grimoire</a>.</sub>
+  <a href="https://personalegrimoireducoeur.fr/p2is/">la page du projet</a>.</sub>
 </p>
 
 <img src="docs/assets/separateur.svg" width="100%" alt="">
@@ -85,6 +87,10 @@ Tous les noms sont dans les [crédits](docs/CREDITS.md).
 > [!NOTE]
 > Le patch cible **uniquement** la version européenne `ULES01557`. Aucune
 > image du jeu n'est distribuée ici : il faut ta propre ISO, extraite de ton UMD.
+
+Le pas-à-pas illustré est sur [la page du patch](https://personalegrimoireducoeur.fr/p2is/#installer), et le patch
+s'applique aussi dans [le patcher en ligne](https://personalegrimoireducoeur.fr/patcher/), sans rien installer.
+Pour régler PPSSPP, il y a le [guide PPSSPP](https://personalegrimoireducoeur.fr/guide-ppsspp/).
 
 **1. Patcher l'ISO**
 
@@ -341,7 +347,7 @@ rien à installer, et l'ISO ne quitte jamais la machine.
 | [SUIVI.md](docs/SUIVI.md) | historique des versions et notes de patch |
 | [CREDITS.md](docs/CREDITS.md) | l'équipe et les contributeurs |
 
-Une question ? La **[FAQ](https://personalegrimoireducoeur.fr/faq.html)** ou le
+Une question ? La **[FAQ](https://personalegrimoireducoeur.fr/faq.html#persona-2)** ou le
 **[Discord](https://discord.gg/rd4ckSWHNm)**.
 
 <img src="docs/assets/separateur.svg" width="100%" alt="">
@@ -367,6 +373,19 @@ Twitch) peuvent utiliser ce patch et monétiser leurs vidéos normalement.**
 | [`ATRACTool-Reloaded`](https://github.com/XyLe-GBP/ATRACTool-Reloaded) | conversion audio AT3, appelé en externe | voir le dépôt |
 | [`FFmpeg`](https://ffmpeg.org) (avec libx264 et libass) | audio de l'Audio Lab, sous-titres des cinématiques, appelé en externe | LGPL / GPL |
 | `xdelta3` (WebAssembly) | application du patch dans le navigateur | GPL-2.0 |
+
+<img src="docs/assets/separateur.svg" width="100%" alt="">
+
+<a name="liens"></a>
+## Liens
+
+- [Page du projet](https://personalegrimoireducoeur.fr/p2is/)
+- [Installation pas à pas](https://personalegrimoireducoeur.fr/p2is/#installer)
+- [Notes de version](https://personalegrimoireducoeur.fr/p2is/patch-notes.html)
+- [Patcher en ligne](https://personalegrimoireducoeur.fr/patcher/)
+- [FAQ](https://personalegrimoireducoeur.fr/faq.html#persona-2)
+- [Guide PPSSPP](https://personalegrimoireducoeur.fr/guide-ppsspp/)
+- [Page en anglais](https://personalegrimoireducoeur.fr/en/)
 
 <br>
 

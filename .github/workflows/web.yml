@@ -1,0 +1,40 @@
+name: Web (Audio Lab)
+
+# Verifie que l'interface de l'Audio Lab s'installe, passe le lint et se
+# construit. Filtre par chemin : ne PAS rendre ce controle obligatoire, il ne
+# se declenche pas sur les PR qui ne touchent pas labs/audio/web.
+on:
+  push:
+    branches: [main]
+    paths: ['labs/audio/web/**', '.github/workflows/web.yml']
+  pull_request:
+    paths: ['labs/audio/web/**', '.github/workflows/web.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  web:
+    name: Audio Lab (lint et build)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: labs/audio/web
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: labs/audio/web/package-lock.json
+
+      - name: Installer
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Build
+        run: npm run build

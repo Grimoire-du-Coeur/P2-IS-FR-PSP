@@ -1,0 +1,47 @@
+# Fins de ligne : git decide (LF dans le depot), sauf mention contraire.
+* text=auto
+
+# cmd.exe lit mal un .bat en LF.
+*.bat text eol=crlf
+
+# Traduction : LF. `text=auto` et non `text` : les fichiers deja enregistres en
+# CRLF restent tels quels (git ne renormalise pas un fichier auto deja en CRLF).
+# Ne pas lancer `git add --renormalize` sur ce dossier : cela reecrirait
+# des centaines de fichiers sans changer un seul texte.
+traduction/**/*.json text=auto eol=lf
+
+# Images (les .svg restent du texte)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.bmp binary
+*.gim binary
+*.tm2 binary
+
+# Polices
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+*.pgf binary
+
+# Audio et video
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.at3 binary
+*.pmf binary
+
+# ISO et fichiers du jeu, correctifs
+*.iso binary
+*.cso binary
+*.cpk binary
+*.bnp binary
+*.bin binary
+*.dat binary
+*.sfo binary
+*.xdelta binary
+*.wasm binary

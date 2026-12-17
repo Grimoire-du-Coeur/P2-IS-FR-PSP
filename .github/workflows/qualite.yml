@@ -8,30 +8,47 @@ name: Qualite
 on:
   push:
     branches: [main]
-    paths: ['p2is/**', 'labs/**', 'tests/**', 'pyproject.toml', '.github/workflows/qualite.yml']
+    paths: ['p2is/**', 'labs/**', 'tests/**', 'pyproject.toml', '.pre-commit-config.yaml', '.github/workflows/qualite.yml']
   # Sans filtre de chemin, pour que le controle puisse etre rendu obligatoire :
   # un check qui ne se declenche jamais bloque la PR indefiniment.
   pull_request:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
-  qualite:
+  tests:
+    name: tests (Python ${{ matrix.python-version }})
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        # Les bornes : la plus ancienne acceptee par pyproject.toml
+        # (requires-python >= 3.10) et la plus recente.
+        python-version: ['3.10', '3.13']
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          python-version: '3.12'
+          python-version: ${{ matrix.python-version }}
 
       # Volontairement SANS les extras `labs` : le noyau doit s'importer et se
       # tester sur une machine qui n'a ni fastapi ni bibliotheque de fenetres.
       # C'est tout l'interet de la separation.
       - name: Installer le noyau seul
+        # ruff : meme version que le hook pre-commit, lue dans
+        # .pre-commit-config.yaml pour qu'il n'y ait qu'un seul endroit a changer.
         run: |
+          ruff_version=$(sed -n '/ruff-pre-commit/,/rev:/s/^ *rev: *v\([0-9][0-9.]*\).*$/\1/p' .pre-commit-config.yaml)
+          if [ -z "$ruff_version" ]; then
+            echo "::error file=.pre-commit-config.yaml::rev de ruff-pre-commit introuvable"
+            exit 1
+          fi
           python -m pip install --upgrade pip
           python -m pip install -e .
-          python -m pip install pytest ruff
+          python -m pip install pytest "ruff==$ruff_version"
 
       - name: Lint
         run: ruff check p2is labs tests
@@ -40,9 +57,21 @@ jobs:
         run: pytest
 
       - name: Depassements de slot dans les scripts d'evenement
+        if: matrix.python-version == '3.13'
         continue-on-error: true
         run: |
           python -m p2is.outils.check_overflows > depassements.txt || true
           n=$(grep -c '|' depassements.txt || true)
           echo "::notice::$n depassement(s) de slot"
           head -40 depassements.txt
+
+  # Le controle obligatoire de main s'appelle `qualite`. Avec la matrice, les
+  # jobs s'appellent `tests (Python 3.10)`, etc. : ce job garde le nom attendu
+  # et ne reussit que si toute la matrice a reussi.
+  qualite:
+    if: always()
+    needs: [tests]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Resultat de la matrice
+        run: test "${{ needs.tests.result }}" = "success"
