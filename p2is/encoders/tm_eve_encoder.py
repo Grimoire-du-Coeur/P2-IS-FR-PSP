@@ -25,7 +25,7 @@ from pathlib import Path
 
 from p2is.core.bnp_blocs import lire_blocs, reconstruire
 from p2is.core.text import text_to_bytes
-from p2is.parsers.tm_eve_parser import bulles, messages_tm_eve
+from p2is.parsers.tm_eve_parser import bulles, messages_tm_eve, zones_menu
 
 SP, NL = 0x1120, 0x1101
 LARGEUR_MIN = 46
@@ -34,7 +34,7 @@ LIGNES_MAX = 3
 ACCENTS = "éèêàâçÇîûôœùÉÀüÊÔÎë"
 _CODES_ACCENTS = {struct.unpack("<H", text_to_bytes(c))[0] for c in ACCENTS}
 # Commandes suivies d'arguments (nombre d'unités u16 à prendre avec elles)
-_ARGS = {0x1431: 3, 0x1432: 3, 0x120E: 1, 0x120B: 1, 0x120C: 1, 0x1205: 1}
+_ARGS = {0x1431: 3, 0x1432: 3, 0x1433: 3, 0x120E: 1, 0x120B: 1, 0x120C: 1, 0x1205: 1}
 _MOBILES = (0x1113, 0x120E)
 
 
@@ -127,7 +127,9 @@ def _bloc_tm_eve(b: dict, positions: list, trad: dict, noms: dict):
         q = positions[k + 1] if k + 1 < len(positions) else len(x)
         m = x[p:q]
         morceaux, cur = [], 0
-        for n, (deb, fin, _nom) in enumerate(bulles(m)):
+        textes = [(deb, fin, str(n)) for n, (deb, fin, _nom) in enumerate(bulles(m))]
+        textes += [(deb, fin, f"m{n}") for n, (deb, fin) in enumerate(zones_menu(m))]
+        for deb, fin, n in textes:
             fr = trad.get(f"{b['pos']:x}:{p:x}:{n}")
             if fr is None:
                 continue
@@ -151,8 +153,57 @@ def _bloc_tm_eve(b: dict, positions: list, trad: dict, noms: dict):
     return bytes(nouveau)
 
 
-# Noms affichés en tête de bulle (après [E4][NULL][NULL]") à traduire aussi
-NOMS_TM_EVE = {"[SP]Relationship": "[SP]Relation"}
+# Noms affichés en tête de bulle (après [E4][NULL][NULL]"), pour TM_EVE et F_BE
+NOMS_TM_EVE = {
+    "[SP]Relationship": "[SP]Relation",
+    "Leo[SP]Mask[SP]1": "Masque[SP]Lion[SP]1",
+    "Leo[SP]Mask[SP]2": "Masque[SP]Lion[SP]2",
+    "Leo[SP]Mask[SP]3": "Masque[SP]Lion[SP]3",
+    "Leo[SP]Mask[SP]Real": "Masque[SP]Lion",
+    "Taurus[SP]Mask[SP]1": "Masque[SP]Taureau[SP]1",
+    "Taurus[SP]Mask[SP]2": "Masque[SP]Taureau[SP]2",
+    "Taurus[SP]Mask[SP]3": "Masque[SP]Taureau[SP]3",
+    "Taurus[SP]Mask[SP]Real": "Masque[SP]Taureau",
+    "Aquarius[SP]Mask[SP]1": "Masque[SP]Verseau[SP]1",
+    "Aquarius[SP]Mask[SP]2": "Masque[SP]Verseau[SP]2",
+    "Aquarius[SP]Mask[SP]3": "Masque[SP]Verseau[SP]3",
+    "Aquarius[SP]Mask[SP]Real": "Masque[SP]Verseau",
+    "Scorpio[SP]Mask[SP]1": "Masque[SP]Scorpion[SP]1",
+    "Scorpio[SP]Mask[SP]2": "Masque[SP]Scorpion[SP]2",
+    "Scorpio[SP]Mask[SP]3": "Masque[SP]Scorpion[SP]3",
+    "Scorpio[SP]Mask[SP]Real": "Masque[SP]Scorpion",
+    "Angel[SP]Joker": "Joker[SP]Ange",
+    "Devil[SP]Joker": "Joker[SP]Démon",
+    "Cerberus": "Cerbère",
+    "Cursed[SP]Escort": "Escorte[SP]Maudite",
+    "Cursed[SP]Taxi": "Taxi[SP]Maudit",
+    "Dresser[SP]Hag": "Mégère[SP]à[SP]Commode",
+    "Fuhrer": "Führer",
+    "Great[SP]Father": "Père[SP]Suprême",
+    "Hades": "Hadès",
+    "Jumping[SP]Geezer": "Vieux[SP]Sauteur",
+    "Lady[SP]Scorpio": "Dame[SP]Scorpion",
+    "Metal[SP]Daddy": "Papa[SP]Métal",
+    "Metal[SP]Mama": "Mama[SP]Métal",
+    "Prince[SP]Taurus": "Prince[SP]Taureau",
+    "Principal[SP]Hanya": "Proviseur[SP]Hanya",
+    "Shadow[SP]Eikichi": "Ombre[SP]d'Eikichi",
+    "Shadow[SP]Ginko": "Ombre[SP]de[SP]Ginko",
+    "Shadow[SP]Maya": "Ombre[SP]de[SP]Maya",
+    "Shadow[SP]Yukino": "Ombre[SP]de[SP]Yukino",
+    "Shadow[SP][1113]": "Ombre[SP]de[SP][1113]",
+    "Zombie[SP]DJ": "DJ[SP]Zombie",
+    "Zombie[SP]Junkie": "Camelot[SP]Zombie",
+    "Zombie[SP]Schoolgirl": "Lycéenne[SP]Zombie",
+    "Zombie[SP]Soldier": "Soldat[SP]Zombie",
+    "Venus": "Vénus",
+    "Unknown[SP]voice": "Voix[SP]inconnue",
+    "Reverse[SP]Apollo": "Apollo[SP]inversé",
+    "Reverse[SP]Venus": "Vénus[SP]inversée",
+    "Reverse[SP]Hades": "Hadès[SP]inversé",
+    "Ginko[SP]&[SP]Shadow[SP]Ginko": "Ginko[SP]&[SP]son[SP]Ombre",
+    "Eikichi[SP]&[SP]Shadow[SP]Eikichi": "Eikichi[SP]&[SP]son[SP]Ombre",
+}
 
 
 def _noms_octets(noms: dict) -> dict:
@@ -182,6 +233,7 @@ def encoder_tm_eve(d: bytes, entries: list, log_fn=None) -> bytes:
 def encoder_f_be(d: bytes, entries: list, log_fn=None) -> bytes:
     trad = _traductions(entries, log_fn)
     tailles = {e["id"]: e["taille"] for e in entries}
+    noms = {e["id"]: e["nom"] for e in entries}
     par_bloc = {}
     for i, fr in trad.items():
         pos, off = (int(v, 16) for v in i.split(":"))
@@ -189,8 +241,14 @@ def encoder_f_be(d: bytes, entries: list, log_fn=None) -> bytes:
             if log_fn:
                 log_fn(f"  ⚠ F_BE {i} trop longue ({len(fr)} > {tailles[i]} octets)", "warn")
             continue
-        fr += struct.pack("<H", SP) * ((tailles[i] - len(fr)) // 2)
-        par_bloc.setdefault(pos, []).append((off, fr))
+        # Le nom, juste avant la réplique, peut prendre la place laissée libre par le texte
+        en, neuf = (text_to_bytes(n) for n in (noms[i], NOMS_TM_EVE.get(noms[i], noms[i])))
+        if len(neuf) + len(fr) > len(en) + tailles[i]:
+            neuf = en
+        saut = struct.pack("<H", NL)
+        libre = len(en) + tailles[i] - len(neuf) - len(fr)
+        par_bloc.setdefault(pos, []).append(
+            (off - len(saut) - len(en), neuf + saut + fr + struct.pack("<H", SP) * (libre // 2)))
     nouveaux = {}
     for b in lire_blocs(d):
         if b["pos"] in par_bloc:

@@ -6,6 +6,8 @@ Universal tool to extract and inject ENGBIN-encoded text in Persona 2 Innocent S
 
 import struct
 from pathlib import Path
+
+from p2is.parsers.eboot_tables import injecter_tables_eboot
 import json
 import re
 
@@ -368,6 +370,7 @@ def inject_eboot(eboot_path, json_path, out_path, logger=print):
         injected_count += 1
         
     injecter_images_eboot(data, Path(json_path).parent / "EBOOT_images", logger)
+    injecter_tables_eboot(data, Path(json_path).parent / "EBOOT_tables.json", logger)
 
     with open(out_path, 'wb') as f:
         f.write(data)

@@ -64,3 +64,10 @@ def test_bourrer_taille_exacte(manque):
 def test_bourrer_refuse_trop_grand():
     with pytest.raises(ValueError):
         pmf.bourrer(AUD + P, 3)
+
+
+def test_sous_titres_dans_la_zone_visible():
+    """Le jeu coupe le haut et le bas des vidéos 4:3 : le texte doit rester au-dessus."""
+    from p2is.outils.soustitrer_cinematique import marge_basse
+    assert marge_basse(320, 240) >= 30 + 8  # 30 lignes coupées en bas
+    assert marge_basse(480, 272) == 272 // 24  # plein écran : rien n'est coupé
