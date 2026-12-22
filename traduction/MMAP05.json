@@ -354,5 +354,13 @@
     "texte_orig": "Yo,[SP][1114].[SP]There's[SP]nothing[SP]over[SP]there[SP]we\nhave[SP]to[SP]do[SP]anymore.[SP]Cut[SP]it[SP]out[SP]with[SP]the\ndetours,[SP]man!",
     "nom_fr": "Eikichi",
     "texte_fr": "Hé, [1114]. Rien à faire par là-bas.\nArrête un peu les détours, mec !"
+  },
+  {
+    "id": 23,
+    "message": true,
+    "offset": 143254,
+    "taille": 31,
+    "texte_orig": ">[SP]Ride[SP]the[SP]cable[SP]car?\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Monter en cabine?[SP]\n[1208][0002]Oui\nNon\n"
   }
 ]

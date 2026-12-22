@@ -149,3 +149,19 @@ def test_bloc_plus_court_ne_rompt_pas_la_chaine():
     apres = lire_blocs(out)
     assert [(b["pos"], b["num"]) for b in apres] == [(b["pos"], b["num"]) for b in avant]
     assert apres[1]["data"] == bytes(len(gros)) and apres[2]["data"] == b"suite" * 50
+
+
+def test_menu_question_et_reponses():
+    """Les menus de contact (question + réponses) sont extraits et traduits à part."""
+    menu = EN_TETE + text_to_bytes('"[120E][NULL]\nWhat[SP]now?\n[1208][0002]Fight\nTalk\n[1109][E2][E3]')
+    d = _bloc(0, bytes(0x40), typ=0) + _bloc(3, _bloc_messages([menu, _message("Maya", "Bye.")]))
+    ent = extraire_tm_eve(d)
+    menus = [e for e in ent if e["id"].rsplit(":", 1)[1].startswith("m")]
+    assert "Fight" in "".join(e["texte_orig"] for e in menus)
+    for e in menus:
+        e["texte_fr"] = e["texte_orig"].replace("Fight", "Se battre").replace("Talk", "Parler")
+    neuf = encoder_tm_eve(d, ent, lambda *a: None)
+    neuf = neuf[0] if isinstance(neuf, tuple) else neuf
+    relu = "".join(e["texte_orig"] for e in extraire_tm_eve(bytes(neuf)))
+    assert "Se[SP]battre" in relu and "Parler" in relu and "Fight" not in relu
+    assert "Bye." in relu

@@ -162,6 +162,14 @@
   },
   {
     "script": 16,
+    "offset": 202266,
+    "taille": 40,
+    "manuel": true,
+    "texte_orig": ">[SP]Obtained[SP]the[SP][1431][NULL][NULL][0004][1433][NULL][NULL][0005]Strange[SP]Mask[1431][NULL][NULL][0002].",
+    "texte_fr": "> Obtenu: [1431][NULL][NULL][0004][1433][NULL][NULL][0005]Masque étrange[1431][NULL][NULL][0002]."
+  },
+  {
+    "script": 16,
     "offset": 202354,
     "taille": 27,
     "texte_orig": ">[SP]There's[SP]nothing[SP]in[SP]here.\n",
@@ -400,6 +408,14 @@
   },
   {
     "script": 34,
+    "offset": 255010,
+    "taille": 27,
+    "manuel": true,
+    "texte_orig": ">[SP]Save[SP]your[SP]game?\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Sauvegarder?[SP][SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 34,
     "offset": 257072,
     "taille": 52,
     "texte_orig": ">[SP]Inside[SP]the[SP]box[SP]is[SP]just[SP]another\n[1431][NULL][NULL][0006]time[SP]bomb[1431][NULL][NULL][0002].\n",
@@ -553,11 +569,27 @@
     "texte_fr": "> Rien dans la boîte.[1431][NULL][NULL][0002]\n"
   },
   {
+    "script": 67,
+    "offset": 300226,
+    "taille": 26,
+    "manuel": true,
+    "texte_orig": ">[SP]Save[SP]the[SP]game?\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Sauvegarder?[SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
     "script": 68,
     "offset": 290604,
     "taille": 141,
     "texte_orig": "[1431][NULL][NULL][0011]Ixquic\nPersona-user[SP]of[SP]the[SP]Masked[SP]Circle[SP]serving\nKing[SP]Leo.[SP]An[SP]energetic[SP]cosplayer[SP]girl[SP]who's\nconvinced[SP]she's[SP]a[SP]reincarnated[SP]warrior.[1431][NULL][NULL][0002]\n",
     "texte_fr": "[1431][NULL][NULL][0011]Ixquic\nManieuse de Persona du Cercle Masqué,\nau service du Roi Lion. Cosplayeuse\nqui se croit guerrière réincarnée.[1431][NULL][NULL][0002]"
+  },
+  {
+    "script": 85,
+    "offset": 327016,
+    "taille": 162,
+    "manuel": true,
+    "texte_orig": ">[SP]There's[SP]an[SP]investigation[SP]report[SP]and\na[SP]diary[SP]here.\n[1208][0006]Read[SP]the[SP]report\nRead[SP]diary[SP]entry[SP]1\nRead[SP]diary[SP]entry[SP]2\nRead[SP]diary[SP]entry[SP]3\nRead[SP]diary[SP]entry[SP]4\nLeave[SP]them[SP]alone",
+    "texte_fr": "> Un rapport d'enquête et un\njournal sont posés ici.[SP][SP][SP][SP][SP][SP][SP]\n[1208][0006]Lire le rapport\nLire le journal 1\nLire le journal 2\nLire le journal 3\nLire le journal 4\nNe rien lire"
   },
   {
     "script": 85,
@@ -586,6 +618,14 @@
     "taille": 176,
     "texte_orig": ">[SP]Still,[SP]some[SP]behavior[SP]was[SP]strange,[SP]such[SP]as\nthe[SP]three[SP]of[SP]them[SP]investigating[SP]cultural\nlandmarks[SP]around[SP]Sumaru,[SP]like[SP]Mt.[SP]Katatsumuri,\nwithout[SP]attracting[SP]attention[SP]to[SP]themselves.\n",
     "texte_fr": "> Fait étrange : tous trois étudient\ndiscrètement des sites historiques de\nSumaru, comme le mont Katatsumuri.\n"
+  },
+  {
+    "script": 85,
+    "offset": 328494,
+    "taille": 165,
+    "manuel": true,
+    "texte_orig": ">[SP]Daisuke[SP]Todoroki's[SP]diary,[SP][0343]/[0343][0343]/1989\nInvestigated[SP]Kashihara[SP]today[SP]on[SP]an[SP]empty\nstomach.[SP]I[SP]suspected[SP]him[SP]of[SP]having[SP]an[SP]affair\nwith[SP]Okamura,[SP]but[SP]it[SP]seems[SP]that[SP]isn't[SP]so.",
+    "texte_fr": "> Journal de Daisuke Todoroki, [0343]/[0343][0343]/1989\nJ'ai filé Kashihara aujourd'hui, à jeun. Je\nle croyais l'amant d'Okamura, mais il semble\nque non."
   },
   {
     "script": 85,
@@ -624,6 +664,14 @@
   },
   {
     "script": 85,
+    "offset": 330282,
+    "taille": 121,
+    "manuel": true,
+    "texte_orig": ">[SP]Daisuke[SP]Todoroki's[SP]diary,[SP][0642]/[0642][0642]/1989\nMore[SP]surveillance[SP]on[SP]Kashihara[SP]today.[SP]My[SP]back\nstill[SP]aches[SP]from[SP]the[SP]climb[SP]yesterday.",
+    "texte_fr": "> Journal de Daisuke Todoroki, [0642]/[0642][0642]/1989\nJ'ai encore filé Kashihara. J'ai toujours mal\nau dos après l'escalade d'hier."
+  },
+  {
+    "script": 85,
     "offset": 330530,
     "taille": 149,
     "texte_orig": ">[SP]Kashihara[SP]busied[SP]himself[SP]at[SP]the[SP]Tanabata\nRiver[SP]until[SP]afternoon,[SP]but[SP]when[SP]Okamura[SP]came\nhurrying[SP]up,[SP]they[SP]returned[SP]to[SP]Seven[SP]Sisters\nin[SP]high[SP]spirits.\n",
@@ -642,6 +690,14 @@
     "taille": 112,
     "texte_orig": ">[SP]It[SP]seems[SP]they[SP]really[SP]are[SP]looking[SP]for[SP]hidden\ntreasure.[SP]If[SP]so,[SP]I[SP]hope[SP]they[SP]can[SP]make[SP]my[SP]dream\ncome[SP]true[SP]as[SP]well.\n",
     "texte_fr": "> Ils cherchent vraiment un trésor.\nSi c'est le cas, qu'ils réalisent\naussi mon rêve.\n"
+  },
+  {
+    "script": 85,
+    "offset": 331298,
+    "taille": 114,
+    "manuel": true,
+    "texte_orig": ">[SP]Daisuke[SP]Todoroki's[SP]diary,[SP][09C3]/[09C3][09C3]/1989\nLast[SP]day[SP]of[SP]the[SP]Kashihara[SP]case.[SP]I[SP]learned\ntoday[SP]that[SP]his[SP]wife[SP]is[SP]an[SP]actress.",
+    "texte_fr": "> Journal de Daisuke Todoroki, [09C3]/[09C3][09C3]/1989\nDernier jour de l'affaire Kashihara. J'ai su\nque sa femme est actrice."
   },
   {
     "script": 85,
@@ -694,6 +750,14 @@
   },
   {
     "script": 85,
+    "offset": 333710,
+    "taille": 165,
+    "manuel": true,
+    "texte_orig": ">[SP]Daisuke[SP]Todoroki's[SP]diary,[SP][0343]/[0343][0343]/1989\nInvestigated[SP]Kashihara[SP]today[SP]on[SP]an[SP]empty\nstomach.[SP]I[SP]suspected[SP]him[SP]of[SP]having[SP]an[SP]affair\nwith[SP]Okamura,[SP]but[SP]it[SP]seems[SP]that[SP]isn't[SP]so.",
+    "texte_fr": "> Journal de Daisuke Todoroki, [0343]/[0343][0343]/1989\nJ'ai filé Kashihara aujourd'hui, à jeun. Je\nle croyais l'amant d'Okamura, mais il semble\nque non."
+  },
+  {
+    "script": 85,
     "offset": 334046,
     "taille": 127,
     "texte_orig": ">[SP]There's[SP]no[SP]sign[SP]of[SP]the[SP]affair[SP]his[SP]lovely\nwife[SP]is[SP]so[SP]suspicious[SP]of.[SP]A[SP]timid[SP]man[SP]like\nhim[SP]would[SP]never[SP]be[SP]able[SP]to[SP]carry[SP]it[SP]off.\n",
@@ -729,6 +793,14 @@
   },
   {
     "script": 85,
+    "offset": 335502,
+    "taille": 121,
+    "manuel": true,
+    "texte_orig": ">[SP]Daisuke[SP]Todoroki's[SP]diary,[SP][0642]/[0642][0642]/1989\nMore[SP]surveillance[SP]on[SP]Kashihara[SP]today.[SP]My[SP]back\nstill[SP]aches[SP]from[SP]the[SP]climb[SP]yesterday.",
+    "texte_fr": "> Journal de Daisuke Todoroki, [0642]/[0642][0642]/1989\nJ'ai encore filé Kashihara. J'ai toujours mal\nau dos après l'escalade d'hier."
+  },
+  {
+    "script": 85,
     "offset": 335750,
     "taille": 149,
     "texte_orig": ">[SP]Kashihara[SP]busied[SP]himself[SP]at[SP]the[SP]Tanabata\nRiver[SP]until[SP]afternoon,[SP]but[SP]when[SP]Okamura[SP]came\nhurrying[SP]up,[SP]they[SP]returned[SP]to[SP]Seven[SP]Sisters\nin[SP]high[SP]spirits.\n",
@@ -747,6 +819,14 @@
     "taille": 112,
     "texte_orig": ">[SP]It[SP]seems[SP]they[SP]really[SP]are[SP]looking[SP]for[SP]hidden\ntreasure.[SP]If[SP]so,[SP]I[SP]hope[SP]they[SP]can[SP]make[SP]my[SP]dream\ncome[SP]true[SP]as[SP]well.\n",
     "texte_fr": "> Ils cherchent vraiment un trésor.\nSi c'est le cas, qu'ils réalisent\naussi mon rêve.\n"
+  },
+  {
+    "script": 85,
+    "offset": 336518,
+    "taille": 114,
+    "manuel": true,
+    "texte_orig": ">[SP]Daisuke[SP]Todoroki's[SP]diary,[SP][09C3]/[09C3][09C3]/1989\nLast[SP]day[SP]of[SP]the[SP]Kashihara[SP]case.[SP]I[SP]learned\ntoday[SP]that[SP]his[SP]wife[SP]is[SP]an[SP]actress.",
+    "texte_fr": "> Journal de Daisuke Todoroki, [09C3]/[09C3][09C3]/1989\nDernier jour de l'affaire Kashihara. J'ai su\nque sa femme est actrice."
   },
   {
     "script": 85,
@@ -778,6 +858,14 @@
   },
   {
     "script": 96,
+    "offset": 174496,
+    "taille": 42,
+    "manuel": true,
+    "texte_orig": ">[SP]Obtained[SP]the[SP][1431][NULL][NULL][0004][1433][NULL][NULL][0005]Pink[SP]Azas[SP]Mask[1431][NULL][NULL][0002].",
+    "texte_fr": "> Obtenu: [1431][NULL][NULL][0004][1433][NULL][NULL][0005]Masque Azas rose[1431][NULL][NULL][0002]."
+  },
+  {
+    "script": 96,
     "offset": 174588,
     "taille": 29,
     "texte_orig": ">[SP]The[SP]secret[SP]box[SP]is[SP]empty...\n",
@@ -789,6 +877,14 @@
     "taille": 57,
     "texte_orig": ">[SP]There's[SP]a[SP][1431][NULL][NULL][0006]Yellow[SP]Owl[SP]Mask[1431][NULL][NULL][0002][SP]in[SP]the\nsecret[SP]box...\n",
     "texte_fr": "> Un [1431][NULL][NULL][0006]Masque Hibou jaune[1431][NULL][NULL][0002] dans\nla boîte secrète...\n"
+  },
+  {
+    "script": 97,
+    "offset": 175346,
+    "taille": 43,
+    "manuel": true,
+    "texte_orig": ">[SP]Obtained[SP]the[SP][1431][NULL][NULL][0004][1433][NULL][NULL][0005]Yellow[SP]Owl[SP]Mask[1431][NULL][NULL][0002].",
+    "texte_fr": "> Obtenu: [1431][NULL][NULL][0004][1433][NULL][NULL][0005]Masque Hibou jaune[1431][NULL][NULL][0002]."
   },
   {
     "script": 97,
@@ -806,6 +902,14 @@
   },
   {
     "script": 98,
+    "offset": 178742,
+    "taille": 42,
+    "manuel": true,
+    "texte_orig": ">[SP]Obtained[SP]the[SP][1431][NULL][NULL][0004][1433][NULL][NULL][0005]Red[SP]Eagle[SP]Mask[1431][NULL][NULL][0002].",
+    "texte_fr": "> Obtenu: [1431][NULL][NULL][0004][1433][NULL][NULL][0005]Masque Aigle rouge[1431][NULL][NULL][0002]."
+  },
+  {
+    "script": 98,
     "offset": 178834,
     "taille": 29,
     "texte_orig": ">[SP]The[SP]secret[SP]box[SP]is[SP]empty...\n",
@@ -820,10 +924,34 @@
   },
   {
     "script": 99,
+    "offset": 176928,
+    "taille": 42,
+    "manuel": true,
+    "texte_orig": ">[SP]Obtained[SP]the[SP][1431][NULL][NULL][0004][1433][NULL][NULL][0005]Blue[SP]Swan[SP]Mask[1431][NULL][NULL][0002].",
+    "texte_fr": "> Obtenu: [1431][NULL][NULL][0004][1433][NULL][NULL][0005]Masque Cygne bleu[1431][NULL][NULL][0002]."
+  },
+  {
+    "script": 99,
     "offset": 177020,
     "taille": 29,
     "texte_orig": ">[SP]The[SP]secret[SP]box[SP]is[SP]empty...\n",
     "texte_fr": "> Boîte secrète vide...\n"
+  },
+  {
+    "script": 113,
+    "offset": 231576,
+    "taille": 111,
+    "manuel": true,
+    "texte_orig": ">[SP]The[SP]party's[SP]stock[SP]of[SP]Personas[SP]is[SP]full.\nPlease[SP]create[SP]one[SP]opening.\n[1208][0002]Create[SP]an[SP]opening\nDon't[SP]create[SP]an[SP]opening",
+    "texte_fr": "> Votre stock de Personae est plein.\nLibérez une place.[SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP]\n[1208][0002]Libérer une place\nNe rien libérer"
+  },
+  {
+    "script": 113,
+    "offset": 231806,
+    "taille": 57,
+    "manuel": true,
+    "texte_orig": ">[SP]Decline[SP]to[SP]admit[SP]a[SP]new[SP]Persona?\n[1208][0002]Decline[SP]it\nReconsider",
+    "texte_fr": "> Refuser le nouveau Persona?[SP][SP][SP][SP][SP][SP][SP][SP]\n[1208][0002]Refuser\nRéfléchir"
   },
   {
     "script": 113,
@@ -883,10 +1011,26 @@
   },
   {
     "script": 142,
+    "offset": 262220,
+    "taille": 66,
+    "manuel": true,
+    "texte_orig": ">[SP]Place[SP][1113]'s[SP]unique[SP]Persona\n[1431][NULL][NULL][0005]Apollo[1431][NULL][NULL][0002][SP]in[SP]your[SP]stock?\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Placer le Persona de [1113]\n[1431][NULL][NULL][0005]Apollo[1431][NULL][NULL][0002] dans le stock?[SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 142,
     "offset": 262358,
     "taille": 118,
     "texte_orig": "There[SP]is[SP]no[SP]space[SP]either[SP]in[SP]your[SP]stock[SP]or[SP]in\nthe[SP]Velvet[SP]Room's[SP]stock.[SP]Please[SP]discard[SP]Personas\nyou[SP]no[SP]longer[SP]need.[1431][NULL][NULL][0002]\n",
     "texte_fr": "Plus de place dans votre stock ni dans\ncelui de la Velvet Room. Jetez les\nPersonae dont vous n'avez plus besoin.[1431][NULL][NULL][0002]\n"
+  },
+  {
+    "script": 142,
+    "offset": 262600,
+    "taille": 70,
+    "manuel": true,
+    "texte_orig": ">[SP]Place[SP]Maya's[SP]unique[SP]Persona\n[1431][NULL][NULL][0005]Artemis[1431][NULL][NULL][0002][SP]in[SP]your[SP]stock?\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Placer le Persona de Maya\n[1431][NULL][NULL][0005]Artemis[1431][NULL][NULL][0002] dans le stock?[SP]\n[1208][0002]Oui\nNon\n"
   },
   {
     "script": 142,
@@ -897,6 +1041,14 @@
   },
   {
     "script": 142,
+    "offset": 262988,
+    "taille": 69,
+    "manuel": true,
+    "texte_orig": ">[SP]Place[SP]Ginko's[SP]unique[SP]Persona\n[1431][NULL][NULL][0005]Venus[1431][NULL][NULL][0002][SP]in[SP]your[SP]stock?\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Placer le Persona de Ginko\n[1431][NULL][NULL][0005]Vénus[1431][NULL][NULL][0002] dans le stock?[SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 142,
     "offset": 263132,
     "taille": 118,
     "texte_orig": "There[SP]is[SP]no[SP]space[SP]either[SP]in[SP]your[SP]stock[SP]or[SP]in\nthe[SP]Velvet[SP]Room's[SP]stock.[SP]Please[SP]discard[SP]Personas\nyou[SP]no[SP]longer[SP]need.[1431][NULL][NULL][0002]\n",
@@ -904,10 +1056,34 @@
   },
   {
     "script": 142,
+    "offset": 263374,
+    "taille": 71,
+    "manuel": true,
+    "texte_orig": ">[SP]Place[SP]Eikichi's[SP]unique[SP]Persona\n[1431][NULL][NULL][0005]Hades[1431][NULL][NULL][0002][SP]in[SP]your[SP]stock?\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Placer le Persona d'Eikichi\n[1431][NULL][NULL][0005]Hadès[1431][NULL][NULL][0002] dans le stock?[SP][SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 142,
     "offset": 263522,
     "taille": 118,
     "texte_orig": "There[SP]is[SP]no[SP]space[SP]either[SP]in[SP]your[SP]stock[SP]or[SP]in\nthe[SP]Velvet[SP]Room's[SP]stock.[SP]Please[SP]discard[SP]Personas\nyou[SP]no[SP]longer[SP]need.[1431][NULL][NULL][0002]\n",
     "texte_fr": "Plus de place dans votre stock ni dans\ncelui de la Velvet Room. Jetez les\nPersonae dont vous n'avez plus besoin.[1431][NULL][NULL][0002]\n"
+  },
+  {
+    "script": 142,
+    "offset": 263764,
+    "taille": 115,
+    "manuel": true,
+    "texte_orig": ">[SP]The[SP]party's[SP]stock[SP]of[SP]Personas[SP]is[SP]full.\nPlease[SP]create[SP]one[SP]opening.[1431][NULL][NULL][0002]\n[1208][0002]Create[SP]an[SP]opening\nDon't[SP]create[SP]an[SP]opening",
+    "texte_fr": "> Votre stock de Personae est plein.\nLibérez une place.[1431][NULL][NULL][0002][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP]\n[1208][0002]Libérer une place\nNe rien libérer"
+  },
+  {
+    "script": 142,
+    "offset": 264002,
+    "taille": 57,
+    "manuel": true,
+    "texte_orig": ">[SP]Decline[SP]to[SP]admit[SP]a[SP]new[SP]Persona?\n[1208][0002]Decline[SP]it\nReconsider",
+    "texte_fr": "> Refuser le nouveau Persona?[SP][SP][SP][SP][SP][SP][SP][SP]\n[1208][0002]Refuser\nRéfléchir"
   },
   {
     "script": 142,
@@ -1030,6 +1206,14 @@
   },
   {
     "script": 172,
+    "offset": 287664,
+    "taille": 38,
+    "manuel": true,
+    "texte_orig": ">[SP]Enter[SP]the[SP]pillar[SP]of[SP]light?\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Entrer dans la lumière?[SP][SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 172,
     "offset": 287746,
     "taille": 166,
     "texte_orig": ">[SP]Statue[SP]in[SP]honor[SP]of[SP]Principal[SP]Hanya\n[1432][NULL][NULL][0014]Look[SP]at[SP]me![SP]Follow[SP]me![SP]Don't[SP]rely[SP]on[SP]me![1432][NULL][NULL][0014]\nThe[SP]brass[SP]plate[SP]with[SP]this[SP]bizarre[SP]quote[SP]has\nbeen[SP]destroyed[SP]by[SP]an[SP]electric[SP]drill.",
@@ -1041,6 +1225,38 @@
     "taille": 122,
     "texte_orig": ">[SP]Statue[SP]in[SP]honor[SP]of[SP]Principal[SP]Hanya\nIt's[SP]been[SP]shined[SP]spotless.[SP]The[SP]students[SP]seem\nto[SP]be[SP]enthusiastic[SP]about[SP]maintaining[SP]it.",
     "texte_fr": "> Statue en l'honneur du Proviseur Hanya\nElle brille. Les élèves semblent\nl'entretenir avec soin."
+  },
+  {
+    "script": 175,
+    "offset": 325654,
+    "taille": 69,
+    "manuel": true,
+    "texte_orig": "\"Ginko\nUgh![SP]We've[SP]been[SP]going[SP]down[SP]this[SP]river[SP]forever!\nI'm[SP]boooooored!",
+    "texte_fr": "\"Ginko\nPff! Ça fait une éternité qu'on est sur l'eau!\nJe m'ennuiiiie!"
+  },
+  {
+    "script": 175,
+    "offset": 325822,
+    "taille": 121,
+    "manuel": true,
+    "texte_orig": "Will[SP]you[SP]quit[SP]your[SP]yappin'!?[SP]What'll[SP]it[SP]take\nto[SP]make[SP]you[SP]happy,[SP]a[SP]waterfall[SP]showing[SP]up\nsuddenly[SP]like[SP]in[SP]the[SP]movies?[SP]Huh!?",
+    "texte_fr": "Tu vas arrêter de râler!? Il te faut quoi,\nune cascade qui surgit d'un coup,\ncomme au cinéma? Hein!?"
+  },
+  {
+    "script": 175,
+    "offset": 326088,
+    "taille": 31,
+    "manuel": true,
+    "texte_orig": "Shhh![1205][001E][SP]That[SP]sound...[SP]Oh[SP]no...!",
+    "texte_fr": "Chut![1205][001E] Ce bruit... Oh non...!"
+  },
+  {
+    "script": 175,
+    "offset": 326162,
+    "taille": 32,
+    "manuel": true,
+    "texte_orig": "\"Ginko,[SP][1113],[SP]Jun[SP]&[SP]Eikichi\nNo[SP]way!",
+    "texte_fr": "\"Ginko, [1113], Jun & Eikichi\nPas ça!"
   },
   {
     "script": 186,
@@ -1118,6 +1334,14 @@
     "taille": 76,
     "texte_orig": ">[SP]Inside[SP]the[SP]locker[SP]is[SP]the[SP][1431][NULL][NULL][0006]riddle[1431][NULL][NULL][0002],[SP]along[SP]with\na[SP]note[SP]from[SP]King[SP]Leo!\n",
     "texte_fr": "> Dans le casier, l'[1431][NULL][NULL][0006]énigme[1431][NULL][NULL][0002], avec\nun mot du Roi Lion !\n"
+  },
+  {
+    "script": 217,
+    "offset": 283030,
+    "taille": 34,
+    "manuel": true,
+    "texte_orig": ">[SP]Obtained[SP]the[SP][1431][NULL][NULL][0004][1433][NULL][NULL][0005]Riddle[1431][NULL][NULL][0002]!",
+    "texte_fr": "> Obtenu: [1431][NULL][NULL][0004][1433][NULL][NULL][0005]Énigme[1431][NULL][NULL][0002]!"
   },
   {
     "script": 217,
@@ -1722,6 +1946,22 @@
     "texte_fr": "> Lettre\n[1432][NULL][NULL][0014]Merci d'avoir participé au tirage.\nFélicitations ! Vous avez gagné !"
   },
   {
+    "script": 286,
+    "offset": 355090,
+    "taille": 97,
+    "manuel": true,
+    "texte_orig": "Please[SP]accept[SP]this[SP][1431][NULL][NULL][0004][120E][NULL][1431][NULL][NULL][0002]\nas[SP]your[SP]prize.[SP]We[SP]encourage[SP]you[SP]to[SP]continue\nentering[SP]in[SP]the[SP]future!",
+    "texte_fr": "Voici votre prix: [1431][NULL][NULL][0004][120E][NULL][1431][NULL][NULL][0002]\nNous vous invitons à participer\nencore à nos concours!"
+  },
+  {
+    "script": 286,
+    "offset": 355298,
+    "taille": 31,
+    "manuel": true,
+    "texte_orig": ">[SP]You[SP]have[SP]no[SP]room[SP]for[SP]another\n",
+    "texte_fr": "> Plus de place pour un autre\n"
+  },
+  {
     "script": 287,
     "offset": 323246,
     "taille": 149,
@@ -1734,6 +1974,30 @@
     "taille": 105,
     "texte_orig": ">[SP]Letter\n[1432][NULL][NULL][0014]Thank[SP]you[SP]for[SP]entering[SP]our[SP]sweepstakes.\nCongratulations![SP]You[SP]have[SP]been[SP]selected[SP]as\na[SP]winner!",
     "texte_fr": "> Lettre\n[1432][NULL][NULL][0014]Merci d'avoir participé au tirage.\nFélicitations ! Vous avez gagné !"
+  },
+  {
+    "script": 287,
+    "offset": 323994,
+    "taille": 97,
+    "manuel": true,
+    "texte_orig": "Please[SP]accept[SP]this[SP][1431][NULL][NULL][0004][120E][NULL][1431][NULL][NULL][0002]\nas[SP]your[SP]prize.[SP]We[SP]encourage[SP]you[SP]to[SP]continue\nentering[SP]in[SP]the[SP]future!",
+    "texte_fr": "Voici votre prix: [1431][NULL][NULL][0004][120E][NULL][1431][NULL][NULL][0002]\nNous vous invitons à participer\nencore à nos concours!"
+  },
+  {
+    "script": 287,
+    "offset": 324202,
+    "taille": 31,
+    "manuel": true,
+    "texte_orig": ">[SP]You[SP]have[SP]no[SP]room[SP]for[SP]another\n",
+    "texte_fr": "> Plus de place pour un autre\n"
+  },
+  {
+    "script": 296,
+    "offset": 353850,
+    "taille": 14,
+    "manuel": true,
+    "texte_orig": "[SP]obtained[SP][1431][NULL][NULL][0004]",
+    "texte_fr": " obtient [1431][NULL][NULL][0004]"
   },
   {
     "script": 301,
@@ -1755,6 +2019,22 @@
     "taille": 26,
     "texte_orig": ">[SP][1113]'s[SP]party[SP]recovered.[1431][NULL][NULL][0002]",
     "texte_fr": "> Groupe de [1113] soigné.[1431][NULL][NULL][0002]"
+  },
+  {
+    "script": 312,
+    "offset": 240034,
+    "taille": 22,
+    "manuel": true,
+    "texte_orig": ">[SP]Eikichi[SP]is[SP]eating...",
+    "texte_fr": "> Eikichi mange..."
+  },
+  {
+    "script": 319,
+    "offset": 348640,
+    "taille": 162,
+    "manuel": true,
+    "texte_orig": ">[SP]There's[SP]an[SP]investigation[SP]report[SP]and\na[SP]diary[SP]here.\n[1208][0006]Read[SP]the[SP]report\nRead[SP]diary[SP]entry[SP]1\nRead[SP]diary[SP]entry[SP]2\nRead[SP]diary[SP]entry[SP]3\nRead[SP]diary[SP]entry[SP]4\nLeave[SP]them[SP]alone",
+    "texte_fr": "> Un rapport d'enquête et un\njournal sont posés ici.[SP][SP][SP][SP][SP][SP][SP]\n[1208][0006]Lire le rapport\nLire le journal 1\nLire le journal 2\nLire le journal 3\nLire le journal 4\nNe rien lire"
   },
   {
     "script": 319,
@@ -1783,6 +2063,14 @@
     "taille": 176,
     "texte_orig": ">[SP]Still,[SP]some[SP]behavior[SP]was[SP]strange,[SP]such[SP]as\nthe[SP]three[SP]of[SP]them[SP]investigating[SP]cultural\nlandmarks[SP]around[SP]Sumaru,[SP]like[SP]Mt.[SP]Katatsumuri,\nwithout[SP]attracting[SP]attention[SP]to[SP]themselves.\n",
     "texte_fr": "> Fait étrange : tous trois étudient\ndiscrètement des sites historiques de\nSumaru, comme le mont Katatsumuri.\n"
+  },
+  {
+    "script": 319,
+    "offset": 350118,
+    "taille": 165,
+    "manuel": true,
+    "texte_orig": ">[SP]Daisuke[SP]Todoroki's[SP]diary,[SP][0343]/[0343][0343]/1989\nInvestigated[SP]Kashihara[SP]today[SP]on[SP]an[SP]empty\nstomach.[SP]I[SP]suspected[SP]him[SP]of[SP]having[SP]an[SP]affair\nwith[SP]Okamura,[SP]but[SP]it[SP]seems[SP]that[SP]isn't[SP]so.",
+    "texte_fr": "> Journal de Daisuke Todoroki, [0343]/[0343][0343]/1989\nJ'ai filé Kashihara aujourd'hui, à jeun. Je\nle croyais l'amant d'Okamura, mais il semble\nque non."
   },
   {
     "script": 319,
@@ -1821,6 +2109,14 @@
   },
   {
     "script": 319,
+    "offset": 351906,
+    "taille": 121,
+    "manuel": true,
+    "texte_orig": ">[SP]Daisuke[SP]Todoroki's[SP]diary,[SP][0642]/[0642][0642]/1989\nMore[SP]surveillance[SP]on[SP]Kashihara[SP]today.[SP]My[SP]back\nstill[SP]aches[SP]from[SP]the[SP]climb[SP]yesterday.",
+    "texte_fr": "> Journal de Daisuke Todoroki, [0642]/[0642][0642]/1989\nJ'ai encore filé Kashihara. J'ai toujours mal\nau dos après l'escalade d'hier."
+  },
+  {
+    "script": 319,
     "offset": 352154,
     "taille": 149,
     "texte_orig": ">[SP]Kashihara[SP]busied[SP]himself[SP]at[SP]the[SP]Tanabata\nRiver[SP]until[SP]afternoon,[SP]but[SP]when[SP]Okamura[SP]came\nhurrying[SP]up,[SP]they[SP]returned[SP]to[SP]Seven[SP]Sisters\nin[SP]high[SP]spirits.\n",
@@ -1839,6 +2135,14 @@
     "taille": 112,
     "texte_orig": ">[SP]It[SP]seems[SP]they[SP]really[SP]are[SP]looking[SP]for[SP]hidden\ntreasure.[SP]If[SP]so,[SP]I[SP]hope[SP]they[SP]can[SP]make[SP]my[SP]dream\ncome[SP]true[SP]as[SP]well.\n",
     "texte_fr": "> Ils cherchent vraiment un trésor.\nSi c'est le cas, qu'ils réalisent\naussi mon rêve.\n"
+  },
+  {
+    "script": 319,
+    "offset": 352922,
+    "taille": 114,
+    "manuel": true,
+    "texte_orig": ">[SP]Daisuke[SP]Todoroki's[SP]diary,[SP][09C3]/[09C3][09C3]/1989\nLast[SP]day[SP]of[SP]the[SP]Kashihara[SP]case.[SP]I[SP]learned\ntoday[SP]that[SP]his[SP]wife[SP]is[SP]an[SP]actress.",
+    "texte_fr": "> Journal de Daisuke Todoroki, [09C3]/[09C3][09C3]/1989\nDernier jour de l'affaire Kashihara. J'ai su\nque sa femme est actrice."
   },
   {
     "script": 319,
@@ -1898,6 +2202,14 @@
   },
   {
     "script": 319,
+    "offset": 355436,
+    "taille": 165,
+    "manuel": true,
+    "texte_orig": ">[SP]Daisuke[SP]Todoroki's[SP]diary,[SP][0343]/[0343][0343]/1989\nInvestigated[SP]Kashihara[SP]today[SP]on[SP]an[SP]empty\nstomach.[SP]I[SP]suspected[SP]him[SP]of[SP]having[SP]an[SP]affair\nwith[SP]Okamura,[SP]but[SP]it[SP]seems[SP]that[SP]isn't[SP]so.",
+    "texte_fr": "> Journal de Daisuke Todoroki, [0343]/[0343][0343]/1989\nJ'ai filé Kashihara aujourd'hui, à jeun. Je\nle croyais l'amant d'Okamura, mais il semble\nque non."
+  },
+  {
+    "script": 319,
     "offset": 355772,
     "taille": 127,
     "texte_orig": ">[SP]There's[SP]no[SP]sign[SP]of[SP]the[SP]affair[SP]his[SP]lovely\nwife[SP]is[SP]so[SP]suspicious[SP]of.[SP]A[SP]timid[SP]man[SP]like\nhim[SP]would[SP]never[SP]be[SP]able[SP]to[SP]carry[SP]it[SP]off.\n",
@@ -1933,6 +2245,14 @@
   },
   {
     "script": 319,
+    "offset": 357228,
+    "taille": 121,
+    "manuel": true,
+    "texte_orig": ">[SP]Daisuke[SP]Todoroki's[SP]diary,[SP][0642]/[0642][0642]/1989\nMore[SP]surveillance[SP]on[SP]Kashihara[SP]today.[SP]My[SP]back\nstill[SP]aches[SP]from[SP]the[SP]climb[SP]yesterday.",
+    "texte_fr": "> Journal de Daisuke Todoroki, [0642]/[0642][0642]/1989\nJ'ai encore filé Kashihara. J'ai toujours mal\nau dos après l'escalade d'hier."
+  },
+  {
+    "script": 319,
     "offset": 357476,
     "taille": 149,
     "texte_orig": ">[SP]Kashihara[SP]busied[SP]himself[SP]at[SP]the[SP]Tanabata\nRiver[SP]until[SP]afternoon,[SP]but[SP]when[SP]Okamura[SP]came\nhurrying[SP]up,[SP]they[SP]returned[SP]to[SP]Seven[SP]Sisters\nin[SP]high[SP]spirits.\n",
@@ -1954,6 +2274,14 @@
   },
   {
     "script": 319,
+    "offset": 358244,
+    "taille": 114,
+    "manuel": true,
+    "texte_orig": ">[SP]Daisuke[SP]Todoroki's[SP]diary,[SP][09C3]/[09C3][09C3]/1989\nLast[SP]day[SP]of[SP]the[SP]Kashihara[SP]case.[SP]I[SP]learned\ntoday[SP]that[SP]his[SP]wife[SP]is[SP]an[SP]actress.",
+    "texte_fr": "> Journal de Daisuke Todoroki, [09C3]/[09C3][09C3]/1989\nDernier jour de l'affaire Kashihara. J'ai su\nque sa femme est actrice."
+  },
+  {
+    "script": 319,
     "offset": 358478,
     "taille": 175,
     "texte_orig": ">[SP]Ever[SP]since[SP]the[SP]incident[SP]at[SP]school,[SP]Kashihara\nstopped[SP]leaving[SP]the[SP]house.[SP]His[SP]wife[SP]says[SP]he's\nbeen[SP]busy[SP]writing[SP]something...[SP]Though[SP]it\nseems[SP]he's[SP]going[SP]out[SP]with[SP]his[SP]son[SP]today.\n",
@@ -1972,6 +2300,14 @@
     "taille": 174,
     "texte_orig": ">[SP]I[SP]couldn't[SP]do[SP]much[SP]then,[SP]so[SP]I[SP]decided[SP]to\nwait[SP]around.[SP]But[SP]I[SP]didn't[SP]think[SP]Kashihara\nwould[SP]die[SP]in[SP]such[SP]a[SP]horrific[SP]accident...[SP]And\nI'm[SP]still[SP]waiting[SP]for[SP]the[SP]rest[SP]of[SP]my[SP]fee...\n",
     "texte_fr": "> Je ne pouvais rien faire, alors j'ai\nattendu. Jamais je n'aurais cru que\nKashihara mourrait dans un tel accident...\nEt j'attends toujours mes honoraires...\n"
+  },
+  {
+    "script": 321,
+    "offset": 302292,
+    "taille": 162,
+    "manuel": true,
+    "texte_orig": ">[SP]There's[SP]an[SP]investigation[SP]report[SP]and\na[SP]diary[SP]here.\n[1208][0006]Read[SP]the[SP]report\nRead[SP]diary[SP]entry[SP]1\nRead[SP]diary[SP]entry[SP]2\nRead[SP]diary[SP]entry[SP]3\nRead[SP]diary[SP]entry[SP]4\nLeave[SP]them[SP]alone",
+    "texte_fr": "> Un rapport d'enquête et un\njournal sont posés ici.[SP][SP][SP][SP][SP][SP][SP]\n[1208][0006]Lire le rapport\nLire le journal 1\nLire le journal 2\nLire le journal 3\nLire le journal 4\nNe rien lire"
   },
   {
     "script": 321,
@@ -2000,6 +2336,14 @@
     "taille": 176,
     "texte_orig": ">[SP]Still,[SP]some[SP]behavior[SP]was[SP]strange,[SP]such[SP]as\nthe[SP]three[SP]of[SP]them[SP]investigating[SP]cultural\nlandmarks[SP]around[SP]Sumaru,[SP]like[SP]Mt.[SP]Katatsumuri,\nwithout[SP]attracting[SP]attention[SP]to[SP]themselves.\n",
     "texte_fr": "> Fait étrange : tous trois étudient\ndiscrètement des sites historiques de\nSumaru, comme le mont Katatsumuri.\n"
+  },
+  {
+    "script": 321,
+    "offset": 303770,
+    "taille": 165,
+    "manuel": true,
+    "texte_orig": ">[SP]Daisuke[SP]Todoroki's[SP]diary,[SP][0343]/[0343][0343]/1989\nInvestigated[SP]Kashihara[SP]today[SP]on[SP]an[SP]empty\nstomach.[SP]I[SP]suspected[SP]him[SP]of[SP]having[SP]an[SP]affair\nwith[SP]Okamura,[SP]but[SP]it[SP]seems[SP]that[SP]isn't[SP]so.",
+    "texte_fr": "> Journal de Daisuke Todoroki, [0343]/[0343][0343]/1989\nJ'ai filé Kashihara aujourd'hui, à jeun. Je\nle croyais l'amant d'Okamura, mais il semble\nque non."
   },
   {
     "script": 321,
@@ -2038,6 +2382,14 @@
   },
   {
     "script": 321,
+    "offset": 305558,
+    "taille": 121,
+    "manuel": true,
+    "texte_orig": ">[SP]Daisuke[SP]Todoroki's[SP]diary,[SP][0642]/[0642][0642]/1989\nMore[SP]surveillance[SP]on[SP]Kashihara[SP]today.[SP]My[SP]back\nstill[SP]aches[SP]from[SP]the[SP]climb[SP]yesterday.",
+    "texte_fr": "> Journal de Daisuke Todoroki, [0642]/[0642][0642]/1989\nJ'ai encore filé Kashihara. J'ai toujours mal\nau dos après l'escalade d'hier."
+  },
+  {
+    "script": 321,
     "offset": 305806,
     "taille": 149,
     "texte_orig": ">[SP]Kashihara[SP]busied[SP]himself[SP]at[SP]the[SP]Tanabata\nRiver[SP]until[SP]afternoon,[SP]but[SP]when[SP]Okamura[SP]came\nhurrying[SP]up,[SP]they[SP]returned[SP]to[SP]Seven[SP]Sisters\nin[SP]high[SP]spirits.\n",
@@ -2056,6 +2408,14 @@
     "taille": 112,
     "texte_orig": ">[SP]It[SP]seems[SP]they[SP]really[SP]are[SP]looking[SP]for[SP]hidden\ntreasure.[SP]If[SP]so,[SP]I[SP]hope[SP]they[SP]can[SP]make[SP]my[SP]dream\ncome[SP]true[SP]as[SP]well.\n",
     "texte_fr": "> Ils cherchent vraiment un trésor.\nSi c'est le cas, qu'ils réalisent\naussi mon rêve.\n"
+  },
+  {
+    "script": 321,
+    "offset": 306574,
+    "taille": 114,
+    "manuel": true,
+    "texte_orig": ">[SP]Daisuke[SP]Todoroki's[SP]diary,[SP][09C3]/[09C3][09C3]/1989\nLast[SP]day[SP]of[SP]the[SP]Kashihara[SP]case.[SP]I[SP]learned\ntoday[SP]that[SP]his[SP]wife[SP]is[SP]an[SP]actress.",
+    "texte_fr": "> Journal de Daisuke Todoroki, [09C3]/[09C3][09C3]/1989\nDernier jour de l'affaire Kashihara. J'ai su\nque sa femme est actrice."
   },
   {
     "script": 321,
@@ -2108,6 +2468,14 @@
   },
   {
     "script": 321,
+    "offset": 308986,
+    "taille": 165,
+    "manuel": true,
+    "texte_orig": ">[SP]Daisuke[SP]Todoroki's[SP]diary,[SP][0343]/[0343][0343]/1989\nInvestigated[SP]Kashihara[SP]today[SP]on[SP]an[SP]empty\nstomach.[SP]I[SP]suspected[SP]him[SP]of[SP]having[SP]an[SP]affair\nwith[SP]Okamura,[SP]but[SP]it[SP]seems[SP]that[SP]isn't[SP]so.",
+    "texte_fr": "> Journal de Daisuke Todoroki, [0343]/[0343][0343]/1989\nJ'ai filé Kashihara aujourd'hui, à jeun. Je\nle croyais l'amant d'Okamura, mais il semble\nque non."
+  },
+  {
+    "script": 321,
     "offset": 309322,
     "taille": 127,
     "texte_orig": ">[SP]There's[SP]no[SP]sign[SP]of[SP]the[SP]affair[SP]his[SP]lovely\nwife[SP]is[SP]so[SP]suspicious[SP]of.[SP]A[SP]timid[SP]man[SP]like\nhim[SP]would[SP]never[SP]be[SP]able[SP]to[SP]carry[SP]it[SP]off.\n",
@@ -2143,6 +2511,14 @@
   },
   {
     "script": 321,
+    "offset": 310778,
+    "taille": 121,
+    "manuel": true,
+    "texte_orig": ">[SP]Daisuke[SP]Todoroki's[SP]diary,[SP][0642]/[0642][0642]/1989\nMore[SP]surveillance[SP]on[SP]Kashihara[SP]today.[SP]My[SP]back\nstill[SP]aches[SP]from[SP]the[SP]climb[SP]yesterday.",
+    "texte_fr": "> Journal de Daisuke Todoroki, [0642]/[0642][0642]/1989\nJ'ai encore filé Kashihara. J'ai toujours mal\nau dos après l'escalade d'hier."
+  },
+  {
+    "script": 321,
     "offset": 311026,
     "taille": 149,
     "texte_orig": ">[SP]Kashihara[SP]busied[SP]himself[SP]at[SP]the[SP]Tanabata\nRiver[SP]until[SP]afternoon,[SP]but[SP]when[SP]Okamura[SP]came\nhurrying[SP]up,[SP]they[SP]returned[SP]to[SP]Seven[SP]Sisters\nin[SP]high[SP]spirits.\n",
@@ -2161,6 +2537,14 @@
     "taille": 112,
     "texte_orig": ">[SP]It[SP]seems[SP]they[SP]really[SP]are[SP]looking[SP]for[SP]hidden\ntreasure.[SP]If[SP]so,[SP]I[SP]hope[SP]they[SP]can[SP]make[SP]my[SP]dream\ncome[SP]true[SP]as[SP]well.\n",
     "texte_fr": "> Ils cherchent vraiment un trésor.\nSi c'est le cas, qu'ils réalisent\naussi mon rêve.\n"
+  },
+  {
+    "script": 321,
+    "offset": 311794,
+    "taille": 114,
+    "manuel": true,
+    "texte_orig": ">[SP]Daisuke[SP]Todoroki's[SP]diary,[SP][09C3]/[09C3][09C3]/1989\nLast[SP]day[SP]of[SP]the[SP]Kashihara[SP]case.[SP]I[SP]learned\ntoday[SP]that[SP]his[SP]wife[SP]is[SP]an[SP]actress.",
+    "texte_fr": "> Journal de Daisuke Todoroki, [09C3]/[09C3][09C3]/1989\nDernier jour de l'affaire Kashihara. J'ai su\nque sa femme est actrice."
   },
   {
     "script": 321,
@@ -2185,10 +2569,42 @@
   },
   {
     "script": 323,
+    "offset": 332288,
+    "taille": 111,
+    "manuel": true,
+    "texte_orig": ">[SP]The[SP]party's[SP]stock[SP]of[SP]Personas[SP]is[SP]full.\nPlease[SP]create[SP]one[SP]opening.\n[1208][0002]Create[SP]an[SP]opening\nDon't[SP]create[SP]an[SP]opening",
+    "texte_fr": "> Votre stock de Personae est plein.\nLibérez une place.[SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP]\n[1208][0002]Libérer une place\nNe rien libérer"
+  },
+  {
+    "script": 323,
+    "offset": 332518,
+    "taille": 57,
+    "manuel": true,
+    "texte_orig": ">[SP]Decline[SP]to[SP]admit[SP]a[SP]new[SP]Persona?\n[1208][0002]Decline[SP]it\nReconsider",
+    "texte_fr": "> Refuser le nouveau Persona?[SP][SP][SP][SP][SP][SP][SP][SP]\n[1208][0002]Refuser\nRéfléchir"
+  },
+  {
+    "script": 323,
     "offset": 332640,
     "taille": 32,
     "texte_orig": "Error\nNo[SP]local[SP]BIT[SP]has\nbeen[SP]set\n",
     "texte_fr": ""
+  },
+  {
+    "script": 323,
+    "offset": 332710,
+    "taille": 12,
+    "manuel": true,
+    "texte_orig": "Add[SP]Persona\n",
+    "texte_fr": "Persona +\n"
+  },
+  {
+    "script": 323,
+    "offset": 332756,
+    "taille": 11,
+    "manuel": true,
+    "texte_orig": "\nDon't[SP]add\n",
+    "texte_fr": "\nAucun\n"
   },
   {
     "script": 324,
@@ -2196,6 +2612,14 @@
     "taille": 170,
     "texte_orig": "[1431][NULL][NULL][0010]Kenta[SP][1432][NULL][NULL][0014]Toro[1432][NULL][NULL][0014][SP]Yokouchi\nA[SP]graduate[SP]of[SP]St.[SP]Hermelin[SP]High.[SP]He's[SP]a[SP]top-\nranked[SP]door-to-door[SP]salesman[SP]whose[SP]impressive\nrecord[SP]is[SP]rumored[SP]to[SP]be[SP]due[SP]to[SP]his[SP]Persona.[1431][NULL][NULL][0002]",
     "texte_fr": "[1431][NULL][NULL][0010]Kenta [1432][NULL][NULL][0014]Toro[1432][NULL][NULL][0014] Yokouchi\nAncien de St. Hermelin. Vendeur au porte-\nà-porte vedette ; on dit que ses\nrecords sont dus à sa Persona.[1431][NULL][NULL][0002]"
+  },
+  {
+    "script": 324,
+    "offset": 427098,
+    "taille": 46,
+    "manuel": true,
+    "texte_orig": "\"Eikichi's[SP]dad\nThat[SP]comes[SP]to[SP][120E][NULL][SP]yen!\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "\"Père d'Eikichi\nÇa fera [120E][NULL] yens![SP][SP][SP]\n[1208][0002]Oui\nNon\n"
   },
   {
     "script": 326,
@@ -2213,10 +2637,26 @@
   },
   {
     "script": 326,
+    "offset": 395536,
+    "taille": 39,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Wild[SP]9[SP]machine[SP]#1?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Wild 9 n°1?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 326,
     "offset": 395620,
     "taille": 49,
     "texte_orig": ">[SP]It's[SP]machine[SP]#2[SP]in[SP]the[SP]bank[SP]of\nWild[SP]9[SP]cabinets.",
     "texte_fr": "> La machine n°2 de la rangée\nde Wild 9."
+  },
+  {
+    "script": 326,
+    "offset": 395724,
+    "taille": 39,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Wild[SP]9[SP]machine[SP]#2?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Wild 9 n°2?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
   },
   {
     "script": 326,
@@ -2227,10 +2667,26 @@
   },
   {
     "script": 326,
+    "offset": 395912,
+    "taille": 39,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Wild[SP]9[SP]machine[SP]#3?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Wild 9 n°3?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 326,
     "offset": 395996,
     "taille": 49,
     "texte_orig": ">[SP]It's[SP]machine[SP]#4[SP]in[SP]the[SP]bank[SP]of\nWild[SP]9[SP]cabinets.",
     "texte_fr": "> La machine n°4 de la rangée\nde Wild 9."
+  },
+  {
+    "script": 326,
+    "offset": 396100,
+    "taille": 39,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Wild[SP]9[SP]machine[SP]#4?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Wild 9 n°4?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
   },
   {
     "script": 326,
@@ -2241,10 +2697,26 @@
   },
   {
     "script": 326,
+    "offset": 396288,
+    "taille": 39,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Wild[SP]9[SP]machine[SP]#5?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Wild 9 n°5?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 326,
     "offset": 396372,
     "taille": 49,
     "texte_orig": ">[SP]It's[SP]machine[SP]#6[SP]in[SP]the[SP]bank[SP]of\nWild[SP]9[SP]cabinets.",
     "texte_fr": "> La machine n°6 de la rangée\nde Wild 9."
+  },
+  {
+    "script": 326,
+    "offset": 396476,
+    "taille": 39,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Wild[SP]9[SP]machine[SP]#6?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Wild 9 n°6?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
   },
   {
     "script": 326,
@@ -2255,10 +2727,26 @@
   },
   {
     "script": 326,
+    "offset": 396664,
+    "taille": 39,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Wild[SP]9[SP]machine[SP]#7?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Wild 9 n°7?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 326,
     "offset": 396748,
     "taille": 49,
     "texte_orig": ">[SP]It's[SP]machine[SP]#8[SP]in[SP]the[SP]bank[SP]of\nWild[SP]9[SP]cabinets.",
     "texte_fr": "> La machine n°8 de la rangée\nde Wild 9."
+  },
+  {
+    "script": 326,
+    "offset": 396852,
+    "taille": 39,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Wild[SP]9[SP]machine[SP]#8?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Wild 9 n°8?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
   },
   {
     "script": 326,
@@ -2269,10 +2757,26 @@
   },
   {
     "script": 326,
+    "offset": 397040,
+    "taille": 39,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Wild[SP]9[SP]machine[SP]#9?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Wild 9 n°9?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 326,
     "offset": 397124,
     "taille": 50,
     "texte_orig": ">[SP]It's[SP]machine[SP]#10[SP]in[SP]the[SP]bank[SP]of\nWild[SP]9[SP]cabinets.",
     "texte_fr": "> La machine n°10 de la rangée\nde Wild 9."
+  },
+  {
+    "script": 326,
+    "offset": 397230,
+    "taille": 40,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Wild[SP]9[SP]machine[SP]#10?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Wild 9 n°10?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
   },
   {
     "script": 326,
@@ -2283,10 +2787,26 @@
   },
   {
     "script": 326,
+    "offset": 397422,
+    "taille": 53,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]the[SP][1432][NULL][NULL][0014]Join[SP]Forces[1432][NULL][NULL][0014][SP]machine?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à [1432][NULL][NULL][0014]Join Forces[1432][NULL][NULL][0014]?[1431][NULL][NULL][0002][SP][SP][SP][SP][SP][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 326,
     "offset": 397534,
     "taille": 60,
     "texte_orig": ">[SP]It's[SP]machine[SP]#1[SP]in[SP]the[SP]bank[SP]of\nArouse[SP]Blank[SP]slot[SP]machines.",
     "texte_fr": "> Machine à sous n°1 de la\nrangée Arouse Blank."
+  },
+  {
+    "script": 326,
+    "offset": 397660,
+    "taille": 45,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Arouse[SP]Blank[SP]machine[SP]#1?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Arouse Blank n°1?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
   },
   {
     "script": 326,
@@ -2297,10 +2817,26 @@
   },
   {
     "script": 326,
+    "offset": 397882,
+    "taille": 45,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Arouse[SP]Blank[SP]machine[SP]#2?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Arouse Blank n°2?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 326,
     "offset": 397978,
     "taille": 60,
     "texte_orig": ">[SP]It's[SP]machine[SP]#3[SP]in[SP]the[SP]bank[SP]of\nArouse[SP]Blank[SP]slot[SP]machines.",
     "texte_fr": "> Machine à sous n°3 de la\nrangée Arouse Blank."
+  },
+  {
+    "script": 326,
+    "offset": 398104,
+    "taille": 45,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Arouse[SP]Blank[SP]machine[SP]#3?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Arouse Blank n°3?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
   },
   {
     "script": 326,
@@ -2311,10 +2847,26 @@
   },
   {
     "script": 326,
+    "offset": 398326,
+    "taille": 45,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Arouse[SP]Blank[SP]machine[SP]#4?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Arouse Blank n°4?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 326,
     "offset": 398422,
     "taille": 60,
     "texte_orig": ">[SP]It's[SP]machine[SP]#5[SP]in[SP]the[SP]bank[SP]of\nArouse[SP]Blank[SP]slot[SP]machines.",
     "texte_fr": "> Machine à sous n°5 de la\nrangée Arouse Blank."
+  },
+  {
+    "script": 326,
+    "offset": 398548,
+    "taille": 45,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Arouse[SP]Blank[SP]machine[SP]#5?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Arouse Blank n°5?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
   },
   {
     "script": 326,
@@ -2325,10 +2877,26 @@
   },
   {
     "script": 326,
+    "offset": 398770,
+    "taille": 45,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Arouse[SP]Blank[SP]machine[SP]#6?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Arouse Blank n°6?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 326,
     "offset": 398866,
     "taille": 60,
     "texte_orig": ">[SP]It's[SP]machine[SP]#7[SP]in[SP]the[SP]bank[SP]of\nArouse[SP]Blank[SP]slot[SP]machines.",
     "texte_fr": "> Machine à sous n°7 de la\nrangée Arouse Blank."
+  },
+  {
+    "script": 326,
+    "offset": 398992,
+    "taille": 45,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Arouse[SP]Blank[SP]machine[SP]#7?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Arouse Blank n°7?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
   },
   {
     "script": 326,
@@ -2339,10 +2907,26 @@
   },
   {
     "script": 326,
+    "offset": 399214,
+    "taille": 45,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Arouse[SP]Blank[SP]machine[SP]#8?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Arouse Blank n°8?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 326,
     "offset": 399310,
     "taille": 45,
     "texte_orig": ">[SP]It's[SP]the[SP][1432][NULL][NULL][0014]Fortune's[SP]Reel[1432][NULL][NULL][0014][SP]bingo[SP]game.",
     "texte_fr": "> Le bingo [1432][NULL][NULL][0014]Fortune's Reel[1432][NULL][NULL][0014]."
+  },
+  {
+    "script": 326,
+    "offset": 399406,
+    "taille": 59,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]the[SP][1432][NULL][NULL][0014]Fortune's[SP]Reel[1432][NULL][NULL][0014][SP]bingo[SP]game?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer au bingo [1432][NULL][NULL][0014]Fortune's Reel[1432][NULL][NULL][0014]?[1431][NULL][NULL][0002][SP][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
   },
   {
     "script": 327,
@@ -2360,10 +2944,26 @@
   },
   {
     "script": 327,
+    "offset": 346478,
+    "taille": 39,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Wild[SP]9[SP]machine[SP]#1?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Wild 9 n°1?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 327,
     "offset": 346562,
     "taille": 49,
     "texte_orig": ">[SP]It's[SP]machine[SP]#2[SP]in[SP]the[SP]bank[SP]of\nWild[SP]9[SP]cabinets.",
     "texte_fr": "> La machine n°2 de la rangée\nde Wild 9."
+  },
+  {
+    "script": 327,
+    "offset": 346666,
+    "taille": 39,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Wild[SP]9[SP]machine[SP]#2?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Wild 9 n°2?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
   },
   {
     "script": 327,
@@ -2374,10 +2974,26 @@
   },
   {
     "script": 327,
+    "offset": 346854,
+    "taille": 39,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Wild[SP]9[SP]machine[SP]#3?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Wild 9 n°3?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 327,
     "offset": 346938,
     "taille": 49,
     "texte_orig": ">[SP]It's[SP]machine[SP]#4[SP]in[SP]the[SP]bank[SP]of\nWild[SP]9[SP]cabinets.",
     "texte_fr": "> La machine n°4 de la rangée\nde Wild 9."
+  },
+  {
+    "script": 327,
+    "offset": 347042,
+    "taille": 39,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Wild[SP]9[SP]machine[SP]#4?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Wild 9 n°4?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
   },
   {
     "script": 327,
@@ -2388,10 +3004,26 @@
   },
   {
     "script": 327,
+    "offset": 347230,
+    "taille": 39,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Wild[SP]9[SP]machine[SP]#5?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Wild 9 n°5?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 327,
     "offset": 347314,
     "taille": 49,
     "texte_orig": ">[SP]It's[SP]machine[SP]#6[SP]in[SP]the[SP]bank[SP]of\nWild[SP]9[SP]cabinets.",
     "texte_fr": "> La machine n°6 de la rangée\nde Wild 9."
+  },
+  {
+    "script": 327,
+    "offset": 347418,
+    "taille": 39,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Wild[SP]9[SP]machine[SP]#6?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Wild 9 n°6?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
   },
   {
     "script": 327,
@@ -2402,10 +3034,26 @@
   },
   {
     "script": 327,
+    "offset": 347606,
+    "taille": 39,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Wild[SP]9[SP]machine[SP]#7?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Wild 9 n°7?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 327,
     "offset": 347690,
     "taille": 49,
     "texte_orig": ">[SP]It's[SP]machine[SP]#8[SP]in[SP]the[SP]bank[SP]of\nWild[SP]9[SP]cabinets.",
     "texte_fr": "> La machine n°8 de la rangée\nde Wild 9."
+  },
+  {
+    "script": 327,
+    "offset": 347794,
+    "taille": 39,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Wild[SP]9[SP]machine[SP]#8?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Wild 9 n°8?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
   },
   {
     "script": 327,
@@ -2416,10 +3064,26 @@
   },
   {
     "script": 327,
+    "offset": 347982,
+    "taille": 39,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Wild[SP]9[SP]machine[SP]#9?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Wild 9 n°9?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 327,
     "offset": 348066,
     "taille": 50,
     "texte_orig": ">[SP]It's[SP]machine[SP]#10[SP]in[SP]the[SP]bank[SP]of\nWild[SP]9[SP]cabinets.",
     "texte_fr": "> La machine n°10 de la rangée\nde Wild 9."
+  },
+  {
+    "script": 327,
+    "offset": 348172,
+    "taille": 40,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Wild[SP]9[SP]machine[SP]#10?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Wild 9 n°10?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
   },
   {
     "script": 327,
@@ -2430,10 +3094,26 @@
   },
   {
     "script": 327,
+    "offset": 348364,
+    "taille": 53,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]the[SP][1432][NULL][NULL][0014]Join[SP]Forces[1432][NULL][NULL][0014][SP]machine?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à [1432][NULL][NULL][0014]Join Forces[1432][NULL][NULL][0014]?[1431][NULL][NULL][0002][SP][SP][SP][SP][SP][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 327,
     "offset": 348476,
     "taille": 60,
     "texte_orig": ">[SP]It's[SP]machine[SP]#1[SP]in[SP]the[SP]bank[SP]of\nArouse[SP]Blank[SP]slot[SP]machines.",
     "texte_fr": "> Machine à sous n°1 de la\nrangée Arouse Blank."
+  },
+  {
+    "script": 327,
+    "offset": 348602,
+    "taille": 45,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Arouse[SP]Blank[SP]machine[SP]#1?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Arouse Blank n°1?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
   },
   {
     "script": 327,
@@ -2444,10 +3124,26 @@
   },
   {
     "script": 327,
+    "offset": 348824,
+    "taille": 45,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Arouse[SP]Blank[SP]machine[SP]#2?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Arouse Blank n°2?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 327,
     "offset": 348920,
     "taille": 60,
     "texte_orig": ">[SP]It's[SP]machine[SP]#3[SP]in[SP]the[SP]bank[SP]of\nArouse[SP]Blank[SP]slot[SP]machines.",
     "texte_fr": "> Machine à sous n°3 de la\nrangée Arouse Blank."
+  },
+  {
+    "script": 327,
+    "offset": 349046,
+    "taille": 45,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Arouse[SP]Blank[SP]machine[SP]#3?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Arouse Blank n°3?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
   },
   {
     "script": 327,
@@ -2458,10 +3154,26 @@
   },
   {
     "script": 327,
+    "offset": 349268,
+    "taille": 45,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Arouse[SP]Blank[SP]machine[SP]#4?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Arouse Blank n°4?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 327,
     "offset": 349364,
     "taille": 60,
     "texte_orig": ">[SP]It's[SP]machine[SP]#5[SP]in[SP]the[SP]bank[SP]of\nArouse[SP]Blank[SP]slot[SP]machines.",
     "texte_fr": "> Machine à sous n°5 de la\nrangée Arouse Blank."
+  },
+  {
+    "script": 327,
+    "offset": 349490,
+    "taille": 45,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Arouse[SP]Blank[SP]machine[SP]#5?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Arouse Blank n°5?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
   },
   {
     "script": 327,
@@ -2472,10 +3184,26 @@
   },
   {
     "script": 327,
+    "offset": 349712,
+    "taille": 45,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Arouse[SP]Blank[SP]machine[SP]#6?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Arouse Blank n°6?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 327,
     "offset": 349808,
     "taille": 60,
     "texte_orig": ">[SP]It's[SP]machine[SP]#7[SP]in[SP]the[SP]bank[SP]of\nArouse[SP]Blank[SP]slot[SP]machines.",
     "texte_fr": "> Machine à sous n°7 de la\nrangée Arouse Blank."
+  },
+  {
+    "script": 327,
+    "offset": 349934,
+    "taille": 45,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Arouse[SP]Blank[SP]machine[SP]#7?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Arouse Blank n°7?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
   },
   {
     "script": 327,
@@ -2486,10 +3214,26 @@
   },
   {
     "script": 327,
+    "offset": 350156,
+    "taille": 45,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]Arouse[SP]Blank[SP]machine[SP]#8?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer à Arouse Blank n°8?[1431][NULL][NULL][0002][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
+    "script": 327,
     "offset": 350252,
     "taille": 45,
     "texte_orig": ">[SP]It's[SP]the[SP][1432][NULL][NULL][0014]Fortune's[SP]Reel[1432][NULL][NULL][0014][SP]bingo[SP]game.",
     "texte_fr": "> Le bingo [1432][NULL][NULL][0014]Fortune's Reel[1432][NULL][NULL][0014]."
+  },
+  {
+    "script": 327,
+    "offset": 350348,
+    "taille": 59,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]the[SP][1432][NULL][NULL][0014]Fortune's[SP]Reel[1432][NULL][NULL][0014][SP]bingo[SP]game?[1431][NULL][NULL][0002]\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Jouer au bingo [1432][NULL][NULL][0014]Fortune's Reel[1432][NULL][NULL][0014]?[1431][NULL][NULL][0002][SP][SP][SP][SP]\n[1208][0002]Oui\nNon\n"
   },
   {
     "script": 333,
@@ -2651,6 +3395,14 @@
     "taille": 115,
     "texte_orig": ">[SP]Saturday,[SP]9PM-10PM\n[1432][NULL][NULL][0014]Rainbow[SP]Joe[1432][NULL][NULL][0014]\nA[SP]drama[SP]starring[SP]an[SP]assassin[SP]named[SP]Joe[SP]with\nseven[SP]different[SP]personalities.",
     "texte_fr": "> Samedi, 21h-22h\n[1432][NULL][NULL][0014]Rainbow Joe[1432][NULL][NULL][0014]\nUn drama sur Joe, un tueur aux\nsept personnalités."
+  },
+  {
+    "script": 350,
+    "offset": 313620,
+    "taille": 25,
+    "manuel": true,
+    "texte_orig": ">[SP]Maya[SP]braved[SP]the[SP]meal...",
+    "texte_fr": "> Maya brave le repas..."
   },
   {
     "script": 359,
@@ -3004,11 +3756,27 @@
     "texte_fr": "> Une chaîne hi-fi neuve. C'est bien\nla seule chose propre ici."
   },
   {
+    "script": 362,
+    "offset": 343624,
+    "taille": 22,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]a[SP]CD?\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Écouter?[SP]\n[1208][0002]Oui\nNon\n"
+  },
+  {
     "script": 364,
     "offset": 320868,
     "taille": 67,
     "texte_orig": ">[SP]It's[SP]a[SP]new[SP]boom[SP]box.[SP]It's[SP]about[SP]the[SP]only\nclean[SP]thing[SP]in[SP]the[SP]room.",
     "texte_fr": "> Une chaîne hi-fi neuve. C'est bien\nla seule chose propre ici."
+  },
+  {
+    "script": 364,
+    "offset": 321008,
+    "taille": 22,
+    "manuel": true,
+    "texte_orig": ">[SP]Play[SP]a[SP]CD?\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Écouter?[SP]\n[1208][0002]Oui\nNon\n"
   },
   {
     "script": 371,
@@ -3102,6 +3870,30 @@
     "texte_fr": "> Lettre\n[1432][NULL][NULL][0014]Merci d'avoir participé au tirage.\nFélicitations ! Vous avez gagné !"
   },
   {
+    "script": 378,
+    "offset": 336030,
+    "taille": 97,
+    "manuel": true,
+    "texte_orig": "Please[SP]accept[SP]this[SP][1431][NULL][NULL][0004][120E][NULL][1431][NULL][NULL][0002]\nas[SP]your[SP]prize.[SP]We[SP]encourage[SP]you[SP]to[SP]continue\nentering[SP]in[SP]the[SP]future!",
+    "texte_fr": "Voici votre prix: [1431][NULL][NULL][0004][120E][NULL][1431][NULL][NULL][0002]\nNous vous invitons à participer\nencore à nos concours!"
+  },
+  {
+    "script": 378,
+    "offset": 336238,
+    "taille": 31,
+    "manuel": true,
+    "texte_orig": ">[SP]You[SP]have[SP]no[SP]room[SP]for[SP]another\n",
+    "texte_fr": "> Plus de place pour un autre\n"
+  },
+  {
+    "script": 379,
+    "offset": 283824,
+    "taille": 14,
+    "manuel": true,
+    "texte_orig": "[SP]obtained[SP][1431][NULL][NULL][0004]",
+    "texte_fr": " obtient [1431][NULL][NULL][0004]"
+  },
+  {
     "script": 380,
     "offset": 214142,
     "taille": 144,
@@ -3137,6 +3929,14 @@
     "texte_fr": "[1431][NULL][NULL][0010]Kenta [1432][NULL][NULL][0014]Toro[1432][NULL][NULL][0014] Yokouchi\nAncien de St. Hermelin. Vendeur au porte-\nà-porte vedette ; on dit que ses\nrecords sont dus à sa Persona.[1431][NULL][NULL][0002]"
   },
   {
+    "script": 387,
+    "offset": 246776,
+    "taille": 27,
+    "manuel": true,
+    "texte_orig": ">[SP]Warp[SP]to[SP]Sevens?\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Aller à Seven?\n[1208][0002]Oui\nNon\n"
+  },
+  {
     "script": 391,
     "offset": 240436,
     "taille": 39,
@@ -3149,6 +3949,14 @@
     "taille": 64,
     "texte_orig": "Insufficient[SP][1432][NULL][NULL][0014]temp[1432][NULL][NULL][0014][SP]stock[SP]spaces.\nPlease[SP]secure[SP]two[SP]slots.",
     "texte_fr": "Pas assez de place en stock [1432][NULL][NULL][0014]temp[1432][NULL][NULL][0014].\nLibérez deux places."
+  },
+  {
+    "script": 395,
+    "offset": 346276,
+    "taille": 28,
+    "manuel": true,
+    "texte_orig": ">[SP]Warp[SP]to[SP]Xibalba?\n[1208][0002]Yes\nNo\n",
+    "texte_fr": "> Vers Xibalba?[SP][SP]\n[1208][0002]Oui\nNon\n"
   },
   {
     "script": 396,

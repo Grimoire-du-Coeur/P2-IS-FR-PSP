@@ -429,7 +429,7 @@
         "data_size": 40,
         "slot_size": 40,
         "texte_orig": "Select[SP]a[SP]combination",
-        "texte_fr": "Choisir[SP]une[SP]combinai"
+        "texte_fr": "Choisir la fusion"
     },
     {
         "id": 4054,
@@ -485,7 +485,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Demon[SP]details",
-        "texte_fr": "Détails[SP]du[SP]dé"
+        "texte_fr": "Infos démon"
     },
     {
         "id": 4061,
@@ -501,7 +501,7 @@
         "data_size": 48,
         "slot_size": 48,
         "texte_orig": "Select[SP]a[SP]Persona[SP]to[SP]view",
-        "texte_fr": "Choisir[SP]Persona[SP]à[SP]affich"
+        "texte_fr": "Voir quel Persona?"
     },
     {
         "id": 4063,
@@ -509,7 +509,7 @@
         "data_size": 44,
         "slot_size": 44,
         "texte_orig": "Select[SP]a[SP]demon[SP]to[SP]view",
-        "texte_fr": "Choisir[SP]démon[SP]à[SP]affich"
+        "texte_fr": "Voir quel démon?"
     },
     {
         "id": 4064,
@@ -517,7 +517,7 @@
         "data_size": 34,
         "slot_size": 34,
         "texte_orig": "Skill[SP]description",
-        "texte_fr": "Description[SP]compé"
+        "texte_fr": "Infos compétence"
     },
     {
         "id": 4065,
@@ -613,7 +613,7 @@
         "data_size": 36,
         "slot_size": 36,
         "texte_orig": "View[SP]Incense[SP]Cards",
-        "texte_fr": "Voir[SP]cartes[SP]d'ence"
+        "texte_fr": "Voir cartes encens"
     },
     {
         "id": 4077,
@@ -621,7 +621,7 @@
         "data_size": 32,
         "slot_size": 32,
         "texte_orig": "View[SP]Skill[SP]Cards",
-        "texte_fr": "Voir[SP]cartes[SP]comp"
+        "texte_fr": "Cartes compét<0004>"
     },
     {
         "id": 4078,
@@ -645,7 +645,7 @@
         "data_size": 42,
         "slot_size": 42,
         "texte_orig": "Select[SP]a[SP]card[SP]to[SP]view",
-        "texte_fr": "Choisir[SP]carte[SP]à[SP]affic"
+        "texte_fr": "Voir quelle carte?"
     },
     {
         "id": 4081,
@@ -653,7 +653,7 @@
         "data_size": 44,
         "slot_size": 44,
         "texte_orig": "Select[SP]an[SP]item[SP]to[SP]view",
-        "texte_fr": "Choisir[SP]objet[SP]à[SP]affich"
+        "texte_fr": "Voir quel objet?"
     },
     {
         "id": 4082,
@@ -661,7 +661,7 @@
         "data_size": 30,
         "slot_size": 30,
         "texte_orig": "Select[SP]a[SP]target",
-        "texte_fr": "Choisir[SP]une[SP]cib"
+        "texte_fr": "Choisir cible"
     },
     {
         "id": 4083,
@@ -669,7 +669,7 @@
         "data_size": 42,
         "slot_size": 42,
         "texte_orig": "Select[SP]an[SP]item[SP]to[SP]use",
-        "texte_fr": "Choisir[SP]objet[SP]à[SP]utili"
+        "texte_fr": "Choisir un objet"
     },
     {
         "id": 4084,
@@ -805,7 +805,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "High[SP]Pressure",
-        "texte_fr": "Haute[SP]Pressio"
+        "texte_fr": "Haute Press<0004>"
     },
     {
         "id": 4101,
@@ -845,7 +845,7 @@
         "data_size": 38,
         "slot_size": 38,
         "texte_orig": "Select[SP]skill[SP]to[SP]use",
-        "texte_fr": "Choisir[SP]sort[SP]à[SP]util"
+        "texte_fr": "Choisir un sort"
     },
     {
         "id": 4106,
@@ -853,7 +853,7 @@
         "data_size": 32,
         "slot_size": 32,
         "texte_orig": "Select[SP]character",
-        "texte_fr": "Choisir[SP]personna"
+        "texte_fr": "Choisir perso"
     },
     {
         "id": 4107,
@@ -1005,7 +1005,7 @@
         "data_size": 36,
         "slot_size": 36,
         "texte_orig": "View[SP]cards[SP]on[SP]hand",
-        "texte_fr": "Voir[SP]cartes[SP]en[SP]mai"
+        "texte_fr": "Voir les cartes"
     },
     {
         "id": 4126,
@@ -1021,7 +1021,7 @@
         "data_size": 40,
         "slot_size": 40,
         "texte_orig": "Use[SP]expendable[SP]items",
-        "texte_fr": "Utiliser[SP]consommable"
+        "texte_fr": "Utiliser un objet"
     },
     {
         "id": 4128,
@@ -1165,7 +1165,7 @@
         "data_size": 8,
         "slot_size": 8,
         "texte_orig": "Hard",
-        "texte_fr": "Diff"
+        "texte_fr": "Dur"
     },
     {
         "id": 4146,
@@ -1381,7 +1381,7 @@
         "data_size": 10,
         "slot_size": 10,
         "texte_orig": "Aries",
-        "texte_fr": "Bélie"
+        "texte_fr": "Bél<0004>"
     },
     {
         "id": 4173,
@@ -1405,7 +1405,7 @@
         "data_size": 12,
         "slot_size": 12,
         "texte_orig": "Taurus",
-        "texte_fr": "Taurea"
+        "texte_fr": "Taur<0004>"
     },
     {
         "id": 4176,
@@ -1429,7 +1429,7 @@
         "data_size": 6,
         "slot_size": 6,
         "texte_orig": "Leo",
-        "texte_fr": "Lio"
+        "texte_fr": "Léo"
     },
     {
         "id": 4179,
@@ -1701,7 +1701,7 @@
         "data_size": 32,
         "slot_size": 32,
         "texte_orig": "Aerospace[SP]Museum",
-        "texte_fr": "Musée[SP]Aérospatia"
+        "texte_fr": "M<0004> Aérospatial"
     },
     {
         "id": 4213,
@@ -2229,7 +2229,7 @@
         "data_size": 32,
         "slot_size": 32,
         "texte_orig": "Aerospace[SP]Museum",
-        "texte_fr": "Musée[SP]Aérospatia"
+        "texte_fr": "M<0004> Aérospatial"
     },
     {
         "id": 4279,
@@ -5373,7 +5373,7 @@
         "data_size": 36,
         "slot_size": 36,
         "texte_orig": "Silver[SP]River[SP]Basin",
-        "texte_fr": "Bassin[SP]Riv.[SP]d'Arge"
+        "texte_fr": "Bassin Argent"
     },
     {
         "id": 4672,
@@ -5389,7 +5389,7 @@
         "data_size": 34,
         "slot_size": 34,
         "texte_orig": "Silver[SP]River[SP]Dock",
-        "texte_fr": "Quai[SP]Riv.[SP]d'Argen"
+        "texte_fr": "Quai Argent"
     },
     {
         "id": 4674,
@@ -5549,7 +5549,7 @@
         "data_size": 44,
         "slot_size": 44,
         "texte_orig": "Leo[SP]Temple[SP]3F[SP]Leo[SP]Hall",
-        "texte_fr": "T.[SP]du[SP]Lion[SP]3F[SP]Salle[SP]Li"
+        "texte_fr": "T<0004> Lion 3F Salle Lion"
     },
     {
         "id": 4694,
@@ -5557,7 +5557,7 @@
         "data_size": 44,
         "slot_size": 44,
         "texte_orig": "Leo[SP]Temple[SP]3F[SP]Leo[SP]Hall",
-        "texte_fr": "T.[SP]du[SP]Lion[SP]3F[SP]Salle[SP]Li"
+        "texte_fr": "T<0004> Lion 3F Salle Lion"
     },
     {
         "id": 4695,
@@ -5917,7 +5917,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Airship[SP]Cabin",
-        "texte_fr": "Cabine[SP]Dirige"
+        "texte_fr": "Cabine Dirig<0004>"
     },
     {
         "id": 4740,
@@ -5925,7 +5925,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Airship[SP]Cabin",
-        "texte_fr": "Cabine[SP]Dirige"
+        "texte_fr": "Cabine Dirig<0004>"
     },
     {
         "id": 4741,
@@ -6605,7 +6605,7 @@
         "data_size": 50,
         "slot_size": 50,
         "texte_orig": "Karukozaka[SP]High[SP]Classroom",
-        "texte_fr": "Lycée[SP]Karukozaka[SP]Classero"
+        "texte_fr": "Lycée Karukozaka Classe"
     },
     {
         "id": 4826,
@@ -6613,7 +6613,7 @@
         "data_size": 50,
         "slot_size": 50,
         "texte_orig": "Karukozaka[SP]High[SP]Classroom",
-        "texte_fr": "Lycée[SP]Karukozaka[SP]Classero"
+        "texte_fr": "Lycée Karukozaka Classe"
     },
     {
         "id": 4827,
@@ -6621,7 +6621,7 @@
         "data_size": 54,
         "slot_size": 54,
         "texte_orig": "Karukozaka[SP]High[SP]Classroom[SP]2",
-        "texte_fr": "Lycée[SP]Karukozaka[SP]Classeroom"
+        "texte_fr": "Lycée Karukozaka Salle 2"
     },
     {
         "id": 4828,
@@ -6629,7 +6629,7 @@
         "data_size": 54,
         "slot_size": 54,
         "texte_orig": "Karukozaka[SP]High[SP]Classroom[SP]1",
-        "texte_fr": "Lycée[SP]Karukozaka[SP]Classeroom"
+        "texte_fr": "Lycée Karukozaka Salle 1"
     },
     {
         "id": 4829,
@@ -6709,7 +6709,7 @@
         "data_size": 54,
         "slot_size": 54,
         "texte_orig": "Karukozaka[SP]High[SP]Classroom[SP]2",
-        "texte_fr": "Lycée[SP]Karukozaka[SP]Classeroom"
+        "texte_fr": "Lycée Karukozaka Salle 2"
     },
     {
         "id": 4839,
@@ -6757,7 +6757,7 @@
         "data_size": 54,
         "slot_size": 54,
         "texte_orig": "Karukozaka[SP]High[SP]Classroom[SP]1",
-        "texte_fr": "Lycée[SP]Karukozaka[SP]Classeroom"
+        "texte_fr": "Lycée Karukozaka Salle 1"
     },
     {
         "id": 4845,
@@ -6861,7 +6861,7 @@
         "data_size": 64,
         "slot_size": 64,
         "texte_orig": "Karukozaka[SP]High[SP]Open[SP]Classroom[SP]2",
-        "texte_fr": "Lycée[SP]Karukozaka[SP]Open[SP]Classeroom"
+        "texte_fr": "Karukozaka Salle ouverte 2"
     },
     {
         "id": 4858,
@@ -6901,7 +6901,7 @@
         "data_size": 64,
         "slot_size": 64,
         "texte_orig": "Karukozaka[SP]High[SP]Open[SP]Classroom[SP]1",
-        "texte_fr": "Lycée[SP]Karukozaka[SP]Open[SP]Classeroom"
+        "texte_fr": "Karukozaka Salle ouverte 1"
     },
     {
         "id": 4863,
@@ -6949,7 +6949,7 @@
         "data_size": 50,
         "slot_size": 50,
         "texte_orig": "Karukozaka[SP]High[SP]Sumo[SP]Team",
-        "texte_fr": "Lycée[SP]Karukozaka[SP]Club[SP]de[SP]"
+        "texte_fr": "Karukozaka Club Sumo"
     },
     {
         "id": 4869,
@@ -6957,7 +6957,7 @@
         "data_size": 54,
         "slot_size": 54,
         "texte_orig": "Karukozaka[SP]High[SP]Hockey[SP]Team",
-        "texte_fr": "Lycée[SP]Karukozaka[SP]Club[SP]de[SP]Ho"
+        "texte_fr": "Karukozaka Club Hockey"
     },
     {
         "id": 4870,
@@ -7021,7 +7021,7 @@
         "data_size": 56,
         "slot_size": 56,
         "texte_orig": "Karukozaka[SP]High[SP]School[SP]Gates",
-        "texte_fr": "Lycée[SP]Karukozaka[SP]School[SP]Gate"
+        "texte_fr": "Lycée Karukozaka Portail"
     },
     {
         "id": 4878,
@@ -7245,7 +7245,7 @@
         "data_size": 54,
         "slot_size": 54,
         "texte_orig": "Karukozaka[SP]High[SP]Classroom[SP]4",
-        "texte_fr": "Lycée[SP]Karukozaka[SP]Classeroom"
+        "texte_fr": "Lycée Karukozaka Salle 4"
     },
     {
         "id": 4906,
@@ -7253,7 +7253,7 @@
         "data_size": 54,
         "slot_size": 54,
         "texte_orig": "Karukozaka[SP]High[SP]Classroom[SP]3",
-        "texte_fr": "Lycée[SP]Karukozaka[SP]Classeroom"
+        "texte_fr": "Lycée Karukozaka Salle 3"
     },
     {
         "id": 4907,
@@ -7261,7 +7261,7 @@
         "data_size": 54,
         "slot_size": 54,
         "texte_orig": "Karukozaka[SP]High[SP]Classroom[SP]2",
-        "texte_fr": "Lycée[SP]Karukozaka[SP]Classeroom"
+        "texte_fr": "Lycée Karukozaka Salle 2"
     },
     {
         "id": 4908,
@@ -7269,7 +7269,7 @@
         "data_size": 54,
         "slot_size": 54,
         "texte_orig": "Karukozaka[SP]High[SP]Classroom[SP]1",
-        "texte_fr": "Lycée[SP]Karukozaka[SP]Classeroom"
+        "texte_fr": "Lycée Karukozaka Salle 1"
     },
     {
         "id": 4909,
@@ -7589,7 +7589,7 @@
         "data_size": 50,
         "slot_size": 50,
         "texte_orig": "Karukozaka[SP]High[SP]Sumo[SP]Team",
-        "texte_fr": "Lycée[SP]Karukozaka[SP]Club[SP]de[SP]"
+        "texte_fr": "Karukozaka Club Sumo"
     },
     {
         "id": 4949,
@@ -7597,7 +7597,7 @@
         "data_size": 54,
         "slot_size": 54,
         "texte_orig": "Karukozaka[SP]High[SP]Hockey[SP]Team",
-        "texte_fr": "Lycée[SP]Karukozaka[SP]Club[SP]de[SP]Ho"
+        "texte_fr": "Karukozaka Club Hockey"
     },
     {
         "id": 4950,
@@ -7661,7 +7661,7 @@
         "data_size": 56,
         "slot_size": 56,
         "texte_orig": "Karukozaka[SP]High[SP]School[SP]Gates",
-        "texte_fr": "Lycée[SP]Karukozaka[SP]School[SP]Gate"
+        "texte_fr": "Lycée Karukozaka Portail"
     },
     {
         "id": 4958,
@@ -7669,7 +7669,7 @@
         "data_size": 54,
         "slot_size": 54,
         "texte_orig": "Karukozaka[SP]High[SP]Boxing[SP]Club",
-        "texte_fr": "Lycée[SP]Karukozaka[SP]Club[SP]de[SP]Bo"
+        "texte_fr": "Karukozaka Club Boxe"
     },
     {
         "id": 4959,
@@ -7789,7 +7789,7 @@
         "data_size": 58,
         "slot_size": 58,
         "texte_orig": "St<0004>[SP]Hermelin[SP]High[SP]Boxing[SP]Club",
-        "texte_fr": "St<0004>[SP]Hermelin[SP]High[SP]Club[SP]de[SP]Box"
+        "texte_fr": "Hermelin Club Boxe"
     },
     {
         "id": 4974,
@@ -7797,7 +7797,7 @@
         "data_size": 56,
         "slot_size": 56,
         "texte_orig": "St<0004>[SP]Hermelin[SP]High[SP]Drama[SP]Club",
-        "texte_fr": "Hermelin[SP]Club[SP]Théâtre"
+        "texte_fr": "Hermelin Club Théâtre"
     },
     {
         "id": 4975,

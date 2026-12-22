@@ -26,6 +26,9 @@ from p2is.tables import E1, E2, E3, E4, NL
 from p2is.core.text import _needs_nl_suffix, _align_menu_text, _align_mid_text
 from p2is.core.text import text_to_bytes
 from p2is.parsers.bin_parser import find_dialogs, _rebuild_choice_body
+from p2is.parsers.messages_parser import appliquer_messages
+
+
 def encode_bin_from_json(
     bin_path: str, json_path: str, log_fn, out_path: str = None,
     nl_from_original: bool = False,
@@ -214,6 +217,11 @@ def encode_bnp_from_json(
     """
     data = bytearray(open(bin_path, "rb").read())
     dlgs = json.loads(open(json_path, encoding="utf-8").read(), strict=False)
+
+    # Messages sans nom (menus, profils) : réécrits à leur place, à taille fixe
+    messages = [d for d in dlgs if d.get("message")]
+    dlgs = [d for d in dlgs if not d.get("message")]
+    original = bytes(data)
 
     # Grouper les entrées par source
     direct = []  # pas de _source : offset direct dans BNP
@@ -511,10 +519,11 @@ def encode_bnp_from_json(
             continue
         data[gz_off : gz_off + orig_gz_size] = res_gz
 
+    if messages:
+        data = appliquer_messages(bytes(data), original, messages, log_fn, Path(bin_path).name)
+
     if out_path is None:
         out_path = bin_path
-    from pathlib import Path
-
     Path(out_path).parent.mkdir(parents=True, exist_ok=True)
     with open(out_path, "wb") as f:
         f.write(data)

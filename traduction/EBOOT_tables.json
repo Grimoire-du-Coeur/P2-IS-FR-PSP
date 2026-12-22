@@ -1,0 +1,1238 @@
+[
+  {
+    "offset": 4674572,
+    "taille": 17,
+    "texte_orig": ">[SP]The[SP]effects[SP]of[SP]",
+    "texte_fr": "> Les effets de "
+  },
+  {
+    "offset": 4674626,
+    "taille": 12,
+    "texte_orig": "[SP]wore[SP]off...",
+    "texte_fr": " cessent..."
+  },
+  {
+    "offset": 4674844,
+    "taille": 17,
+    "texte_orig": ">[SP]The[SP]effects[SP]of[SP]",
+    "texte_fr": "> Les effets de "
+  },
+  {
+    "offset": 4674898,
+    "taille": 12,
+    "texte_orig": "[SP]wore[SP]off...",
+    "texte_fr": " cessent..."
+  },
+  {
+    "offset": 4679784,
+    "taille": 32,
+    "texte_orig": ">[SP]You[SP]have[SP]already[SP]checked[SP]here.",
+    "texte_fr": "> Déjà fouillé."
+  },
+  {
+    "offset": 4680188,
+    "taille": 8,
+    "texte_orig": ">[SP]Found[SP]",
+    "texte_fr": "> Voici "
+  },
+  {
+    "offset": 4680240,
+    "taille": 28,
+    "texte_orig": ">[SP]You[SP]can't[SP]hold[SP]any[SP]more...",
+    "texte_fr": "> Inventaire plein..."
+  },
+  {
+    "offset": 4680532,
+    "taille": 8,
+    "texte_orig": ">[SP]Found[SP]",
+    "texte_fr": "> Voici "
+  },
+  {
+    "offset": 4680584,
+    "taille": 28,
+    "texte_orig": ">[SP]You[SP]can't[SP]hold[SP]any[SP]more...",
+    "texte_fr": "> Inventaire plein..."
+  },
+  {
+    "offset": 4680876,
+    "taille": 8,
+    "texte_orig": ">[SP]Found[SP]",
+    "texte_fr": "> Voici "
+  },
+  {
+    "offset": 4680928,
+    "taille": 28,
+    "texte_orig": ">[SP]You[SP]can't[SP]hold[SP]any[SP]more...",
+    "texte_fr": "> Inventaire plein..."
+  },
+  {
+    "offset": 4681220,
+    "taille": 8,
+    "texte_orig": ">[SP]Found[SP]",
+    "texte_fr": "> Voici "
+  },
+  {
+    "offset": 4681272,
+    "taille": 11,
+    "texte_orig": ">[SP]Obtained[SP]",
+    "texte_fr": "> Obtenu: "
+  },
+  {
+    "offset": 4681560,
+    "taille": 8,
+    "texte_orig": ">[SP]Found[SP]",
+    "texte_fr": "> Voici "
+  },
+  {
+    "offset": 4681612,
+    "taille": 11,
+    "texte_orig": ">[SP]Obtained[SP]",
+    "texte_fr": "> Obtenu: "
+  },
+  {
+    "offset": 4681900,
+    "taille": 8,
+    "texte_orig": ">[SP]Found[SP]",
+    "texte_fr": "> Voici "
+  },
+  {
+    "offset": 4681952,
+    "taille": 11,
+    "texte_orig": ">[SP]Obtained[SP]",
+    "texte_fr": "> Obtenu: "
+  },
+  {
+    "offset": 4682224,
+    "taille": 8,
+    "texte_orig": ">[SP]Found[SP]",
+    "texte_fr": "> Voici "
+  },
+  {
+    "offset": 4682276,
+    "taille": 33,
+    "texte_orig": ">[SP]You[SP]cannot[SP]hold[SP]any[SP]more[SP]money.",
+    "texte_fr": "> Portefeuille plein."
+  },
+  {
+    "offset": 4682560,
+    "taille": 8,
+    "texte_orig": ">[SP]Found[SP]",
+    "texte_fr": "> Voici "
+  },
+  {
+    "offset": 4682612,
+    "taille": 11,
+    "texte_orig": ">[SP]Obtained[SP]",
+    "texte_fr": "> Obtenu: "
+  },
+  {
+    "offset": 4682844,
+    "taille": 26,
+    "texte_orig": ">[SP]There[SP]is[SP]nothing[SP]inside.",
+    "texte_fr": "> C'est vide."
+  },
+  {
+    "table": 4714032,
+    "index": 1,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]a[SP]demon[SP]named[SP][1431][NULL][NULL][0006]Pyro[SP]Jack[1431][NULL][NULL][0002]?\nIt[SP]seems[SP]it[SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006]Dynamic[SP]Agilao[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais un démon nommé [1431][NULL][NULL][0006]Pyro Jack[1431][NULL][NULL][0002]?\nIl paraît qu'il peut utiliser\n[1431][NULL][NULL][0006]Agilao Ardent[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 2,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nIt[SP]seems[SP][1431][NULL][NULL][0006]Pyro[SP]Jack[1431][NULL][NULL][0002][SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006][1433][NULL][NULL][0033]Dynamic[SP]Agilao[1431][NULL][NULL][0002].[SP]Rumor[SP]has[SP]it[SP]that's[SP]a[SP]very\n[1431][NULL][NULL][0006]strong[1431][NULL][NULL][0002][SP]skill.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nOn dit que [1431][NULL][NULL][0006]Pyro Jack[1431][NULL][NULL][0002] peut utiliser\n[1431][NULL][NULL][0006][1433][NULL][NULL][0033]Agilao Ardent[1431][NULL][NULL][0002]. Ce serait une compétence\ntrès [1431][NULL][NULL][0006]puissante[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 3,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nIt[SP]seems[SP][1431][NULL][NULL][0006]Pyro[SP]Jack[1431][NULL][NULL][0002][SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006][1433][NULL][NULL][0017]Dynamic[SP]Agilao[1431][NULL][NULL][0002].[SP]Rumor[SP]has[SP]it[SP]that's[SP]a\n[1431][NULL][NULL][0006]weak[1431][NULL][NULL][0002][SP]skill.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nOn dit que [1431][NULL][NULL][0006]Pyro Jack[1431][NULL][NULL][0002] peut utiliser\n[1431][NULL][NULL][0006][1433][NULL][NULL][0017]Agilao Ardent[1431][NULL][NULL][0002]. Ce serait une compétence\nassez [1431][NULL][NULL][0006]faible[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 4,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nIt[SP]seems[SP][1431][NULL][NULL][0006]Pyro[SP]Jack[1431][NULL][NULL][0002][SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006][1433][NULL][NULL][0017]Dynamic[SP]Agilao[1431][NULL][NULL][0002].[SP]Rumor[SP]has[SP]it[SP]that's[SP]a[SP]pretty\n[1431][NULL][NULL][0006]useless[1431][NULL][NULL][0002][SP]skill,[SP]though.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nOn dit que [1431][NULL][NULL][0006]Pyro Jack[1431][NULL][NULL][0002] peut utiliser\n[1431][NULL][NULL][0006][1433][NULL][NULL][0017]Agilao Ardent[1431][NULL][NULL][0002]. Ce serait une compétence\nplutôt [1431][NULL][NULL][0006]inutile[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 5,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]a[SP]demon[SP]named[SP][1431][NULL][NULL][0006]Jack[SP]Frost[1431][NULL][NULL][0002]?\nIt[SP]seems[SP]it[SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006]Atomic[SP]Bufula[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais un démon nommé [1431][NULL][NULL][0006]Jack Frost[1431][NULL][NULL][0002]?\nIl paraît qu'il peut utiliser\n[1431][NULL][NULL][0006]Bufula Atome[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 6,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nIt[SP]seems[SP][1431][NULL][NULL][0006]Jack[SP]Frost[1431][NULL][NULL][0002][SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006][1433][NULL][NULL][0033]Atomic[SP]Bufula[1431][NULL][NULL][0002].[SP]Rumor[SP]has[SP]it[SP]that's[SP]a[SP]very\n[1431][NULL][NULL][0006]strong[1431][NULL][NULL][0002][SP]skill.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nOn dit que [1431][NULL][NULL][0006]Jack Frost[1431][NULL][NULL][0002] peut utiliser\n[1431][NULL][NULL][0006][1433][NULL][NULL][0033]Bufula Atome[1431][NULL][NULL][0002]. Ce serait une compétence\ntrès [1431][NULL][NULL][0006]puissante[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 7,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nIt[SP]seems[SP][1431][NULL][NULL][0006]Jack[SP]Frost[1431][NULL][NULL][0002][SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006][1433][NULL][NULL][0021]Atomic[SP]Bufula[1431][NULL][NULL][0002].[SP]Rumor[SP]has[SP]it[SP]that's[SP]a\n[1431][NULL][NULL][0006]weak[1431][NULL][NULL][0002][SP]skill.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nOn dit que [1431][NULL][NULL][0006]Jack Frost[1431][NULL][NULL][0002] peut utiliser\n[1431][NULL][NULL][0006][1433][NULL][NULL][0021]Bufula Atome[1431][NULL][NULL][0002]. Ce serait une compétence\nassez [1431][NULL][NULL][0006]faible[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 8,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nIt[SP]seems[SP][1431][NULL][NULL][0006]Jack[SP]Frost[1431][NULL][NULL][0002][SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006][1433][NULL][NULL][0021]Atomic[SP]Bufula[1431][NULL][NULL][0002].[SP]Rumor[SP]has[SP]it[SP]that's[SP]a[SP]pretty\n[1431][NULL][NULL][0006]useless[1431][NULL][NULL][0002][SP]skill,[SP]though.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nOn dit que [1431][NULL][NULL][0006]Jack Frost[1431][NULL][NULL][0002] peut utiliser\n[1431][NULL][NULL][0006][1433][NULL][NULL][0021]Bufula Atome[1431][NULL][NULL][0002]. Ce serait une compétence\nplutôt [1431][NULL][NULL][0006]inutile[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 9,
+    "texte_orig": "[1431][NULL][NULL]\"[120E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]a[SP]demon[SP]named[SP][1431][NULL][NULL][0006]Stymphalides[1431][NULL][NULL][0002]?\nIt[SP]seems[SP]it[SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006]Dangerous[SP]Garula[1431][NULL][NULL][0002].[1106][1102][1106][1102][1103]",
+    "texte_fr": "[1431][NULL][NULL]\"[120E][NULL][1431][NULL][NULL]\"Démon\nTu connais un démon nommé [1431][NULL][NULL][0006]Stymphalides[1431][NULL][NULL][0002]?\nIl paraît qu'il peut utiliser\n[1431][NULL][NULL][0006]Garula Dangereux[1431][NULL][NULL][0002].[1106][1102][1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 10,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nIt[SP]seems[SP][1431][NULL][NULL][0006]Stymphalides[1431][NULL][NULL][0002][SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006][1433][NULL][NULL][0033]Dangerous[SP]Garula[1431][NULL][NULL][0002].[SP]Rumor[SP]has[SP]it[SP]that's[SP]a[SP]very\n[1431][NULL][NULL][0006]strong[1431][NULL][NULL][0002][SP]skill.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nOn dit que [1431][NULL][NULL][0006]Stymphalides[1431][NULL][NULL][0002] peut utiliser\n[1431][NULL][NULL][0006][1433][NULL][NULL][0033]Garula Dangereux[1431][NULL][NULL][0002]. Ce serait une compétence\ntrès [1431][NULL][NULL][0006]puissante[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 11,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nIt[SP]seems[SP][1431][NULL][NULL][0006]Stymphalides[1431][NULL][NULL][0002][SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006][1433][NULL][NULL][0019]Dangerous[SP]Garula[1431][NULL][NULL][0002].[SP]Rumor[SP]has[SP]it[SP]that's[SP]a\n[1431][NULL][NULL][0006]weak[1431][NULL][NULL][0002][SP]skill.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nOn dit que [1431][NULL][NULL][0006]Stymphalides[1431][NULL][NULL][0002] peut utiliser\n[1431][NULL][NULL][0006][1433][NULL][NULL][0019]Garula Dangereux[1431][NULL][NULL][0002]. Ce serait une compétence\nassez [1431][NULL][NULL][0006]faible[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 12,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nIt[SP]seems[SP][1431][NULL][NULL][0006]Stymphalides[1431][NULL][NULL][0002][SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006][1433][NULL][NULL][0019]Dangerous[SP]Garula[1431][NULL][NULL][0002].[SP]Rumor[SP]has[SP]it[SP]that's[SP]a[SP]pretty\n[1431][NULL][NULL][0006]useless[1431][NULL][NULL][0002][SP]skill,[SP]though.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nOn dit que [1431][NULL][NULL][0006]Stymphalides[1431][NULL][NULL][0002] peut utiliser\n[1431][NULL][NULL][0006][1433][NULL][NULL][0019]Garula Dangereux[1431][NULL][NULL][0002]. Ce serait une compétence\nplutôt [1431][NULL][NULL][0006]inutile[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 13,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]a[SP]demon[SP]named[SP][1431][NULL][NULL][0006]Barbatos[1431][NULL][NULL][0002]?\nIt[SP]seems[SP]it[SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006]Great[SP]Magnus[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais un démon nommé [1431][NULL][NULL][0006]Barbatos[1431][NULL][NULL][0002]?\nIl paraît qu'il peut utiliser\n[1431][NULL][NULL][0006]Grand Magnus[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 14,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nIt[SP]seems[SP][1431][NULL][NULL][0006]Barbatos[1431][NULL][NULL][0002][SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006][1433][NULL][NULL][0033]Great[SP]Magnus[1431][NULL][NULL][0002].[SP]Rumor[SP]has[SP]it[SP]that's[SP]a[SP]very\n[1431][NULL][NULL][0006]strong[1431][NULL][NULL][0002][SP]skill.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nOn dit que [1431][NULL][NULL][0006]Barbatos[1431][NULL][NULL][0002] peut utiliser\n[1431][NULL][NULL][0006][1433][NULL][NULL][0033]Grand Magnus[1431][NULL][NULL][0002]. Ce serait une compétence\ntrès [1431][NULL][NULL][0006]puissante[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 15,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nIt[SP]seems[SP][1431][NULL][NULL][0006]Barbatos[1431][NULL][NULL][0002][SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006][1433][NULL][NULL][0020]Great[SP]Magnus[1431][NULL][NULL][0002].[SP]Rumor[SP]has[SP]it[SP]that's[SP]a\n[1431][NULL][NULL][0006]weak[1431][NULL][NULL][0002][SP]skill.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nOn dit que [1431][NULL][NULL][0006]Barbatos[1431][NULL][NULL][0002] peut utiliser\n[1431][NULL][NULL][0006][1433][NULL][NULL][0020]Grand Magnus[1431][NULL][NULL][0002]. Ce serait une compétence\nassez [1431][NULL][NULL][0006]faible[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 16,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nIt[SP]seems[SP][1431][NULL][NULL][0006]Barbatos[1431][NULL][NULL][0002][SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006][1433][NULL][NULL][0020]Great[SP]Magnus[1431][NULL][NULL][0002].[SP]Rumor[SP]has[SP]it[SP]that's[SP]a[SP]pretty\n[1431][NULL][NULL][0006]useless[1431][NULL][NULL][0002][SP]skill,[SP]though.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nOn dit que [1431][NULL][NULL][0006]Barbatos[1431][NULL][NULL][0002] peut utiliser\n[1431][NULL][NULL][0006][1433][NULL][NULL][0020]Grand Magnus[1431][NULL][NULL][0002]. Ce serait une compétence\nplutôt [1431][NULL][NULL][0006]inutile[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 17,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]a[SP]demon[SP]named[SP][1431][NULL][NULL][0006]Ankou[1431][NULL][NULL][0002]?\nIt[SP]seems[SP]it[SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006]Hyper[SP]Zionga[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais un démon nommé [1431][NULL][NULL][0006]Ankou[1431][NULL][NULL][0002]?\nIl paraît qu'il peut utiliser\n[1431][NULL][NULL][0006]Hyper Zionga[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 18,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nIt[SP]seems[SP][1431][NULL][NULL][0006]Ankou[1431][NULL][NULL][0002][SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006][1433][NULL][NULL][0033]Hyper[SP]Zionga[1431][NULL][NULL][0002].[SP]Rumor[SP]has[SP]it[SP]that's[SP]a[SP]very\n[1431][NULL][NULL][0006]strong[1431][NULL][NULL][0002][SP]skill.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nOn dit que [1431][NULL][NULL][0006]Ankou[1431][NULL][NULL][0002] peut utiliser\n[1431][NULL][NULL][0006][1433][NULL][NULL][0033]Hyper Zionga[1431][NULL][NULL][0002]. Ce serait une compétence\ntrès [1431][NULL][NULL][0006]puissante[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 19,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nIt[SP]seems[SP][1431][NULL][NULL][0006]Ankou[1431][NULL][NULL][0002][SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006][1433][NULL][NULL][0022]Hyper[SP]Zionga[1431][NULL][NULL][0002].[SP]Rumor[SP]has[SP]it[SP]that's[SP]a\n[1431][NULL][NULL][0006]weak[1431][NULL][NULL][0002][SP]skill.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nOn dit que [1431][NULL][NULL][0006]Ankou[1431][NULL][NULL][0002] peut utiliser\n[1431][NULL][NULL][0006][1433][NULL][NULL][0022]Hyper Zionga[1431][NULL][NULL][0002]. Ce serait une compétence\nassez [1431][NULL][NULL][0006]faible[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 20,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nIt[SP]seems[SP][1431][NULL][NULL][0006]Ankou[1431][NULL][NULL][0002][SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006][1433][NULL][NULL][0022]Hyper[SP]Zionga[1431][NULL][NULL][0002].[SP]Rumor[SP]has[SP]it[SP]that's[SP]a[SP]pretty\n[1431][NULL][NULL][0006]useless[1431][NULL][NULL][0002][SP]skill,[SP]though.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nOn dit que [1431][NULL][NULL][0006]Ankou[1431][NULL][NULL][0002] peut utiliser\n[1431][NULL][NULL][0006][1433][NULL][NULL][0022]Hyper Zionga[1431][NULL][NULL][0002]. Ce serait une compétence\nplutôt [1431][NULL][NULL][0006]inutile[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 21,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]a[SP]demon[SP]named[SP][1431][NULL][NULL][0006]Kanaloa[1431][NULL][NULL][0002]?\nIt[SP]seems[SP]it[SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006]Wondrous[SP]Aques[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais un démon nommé [1431][NULL][NULL][0006]Kanaloa[1431][NULL][NULL][0002]?\nIl paraît qu'il peut utiliser\n[1431][NULL][NULL][0006]Aques Sublime[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 22,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nIt[SP]seems[SP][1431][NULL][NULL][0006]Kanaloa[1431][NULL][NULL][0002][SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006][1433][NULL][NULL][0033]Wondrous[SP]Aques[1431][NULL][NULL][0002].[SP]Rumor[SP]has[SP]it[SP]that's[SP]a[SP]very\n[1431][NULL][NULL][0006]strong[1431][NULL][NULL][0002][SP]skill.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nOn dit que [1431][NULL][NULL][0006]Kanaloa[1431][NULL][NULL][0002] peut utiliser\n[1431][NULL][NULL][0006][1433][NULL][NULL][0033]Aques Sublime[1431][NULL][NULL][0002]. Ce serait une compétence\ntrès [1431][NULL][NULL][0006]puissante[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 23,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nIt[SP]seems[SP][1431][NULL][NULL][0006]Kanaloa[1431][NULL][NULL][0002][SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006][1433][NULL][NULL][0018]Wondrous[SP]Aques[1431][NULL][NULL][0002].[SP]Rumor[SP]has[SP]it[SP]that's[SP]a\n[1431][NULL][NULL][0006]weak[1431][NULL][NULL][0002][SP]skill.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nOn dit que [1431][NULL][NULL][0006]Kanaloa[1431][NULL][NULL][0002] peut utiliser\n[1431][NULL][NULL][0006][1433][NULL][NULL][0018]Aques Sublime[1431][NULL][NULL][0002]. Ce serait une compétence\nassez [1431][NULL][NULL][0006]faible[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 24,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nIt[SP]seems[SP][1431][NULL][NULL][0006]Kanaloa[1431][NULL][NULL][0002][SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006][1433][NULL][NULL][0018]Wondrous[SP]Aques[1431][NULL][NULL][0002].[SP]Rumor[SP]has[SP]it[SP]that's[SP]a[SP]pretty\n[1431][NULL][NULL][0006]useless[1431][NULL][NULL][0002][SP]skill,[SP]though.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nOn dit que [1431][NULL][NULL][0006]Kanaloa[1431][NULL][NULL][0002] peut utiliser\n[1431][NULL][NULL][0006][1433][NULL][NULL][0018]Aques Sublime[1431][NULL][NULL][0002]. Ce serait une compétence\nplutôt [1431][NULL][NULL][0006]inutile[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 25,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]a[SP]demon[SP]named[SP][1431][NULL][NULL][0006]Demeter[1431][NULL][NULL][0002]?\nIt[SP]seems[SP]it[SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006]Ultra[SP]Freila[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais un démon nommé [1431][NULL][NULL][0006]Demeter[1431][NULL][NULL][0002]?\nIl paraît qu'il peut utiliser\n[1431][NULL][NULL][0006]Ultra Freila[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 26,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nIt[SP]seems[SP][1431][NULL][NULL][0006]Demeter[1431][NULL][NULL][0002][SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006][1433][NULL][NULL][0033]Ultra[SP]Freila[1431][NULL][NULL][0002].[SP]Rumor[SP]has[SP]it[SP]that's[SP]a[SP]very\n[1431][NULL][NULL][0006]strong[1431][NULL][NULL][0002][SP]skill.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nOn dit que [1431][NULL][NULL][0006]Demeter[1431][NULL][NULL][0002] peut utiliser\n[1431][NULL][NULL][0006][1433][NULL][NULL][0033]Ultra Freila[1431][NULL][NULL][0002]. Ce serait une compétence\ntrès [1431][NULL][NULL][0006]puissante[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 27,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nIt[SP]seems[SP][1431][NULL][NULL][0006]Demeter[1431][NULL][NULL][0002][SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006][1433][NULL][NULL][0023]Ultra[SP]Freila[1431][NULL][NULL][0002].[SP]Rumor[SP]has[SP]it[SP]that's[SP]a\n[1431][NULL][NULL][0006]weak[1431][NULL][NULL][0002][SP]skill.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nOn dit que [1431][NULL][NULL][0006]Demeter[1431][NULL][NULL][0002] peut utiliser\n[1431][NULL][NULL][0006][1433][NULL][NULL][0023]Ultra Freila[1431][NULL][NULL][0002]. Ce serait une compétence\nassez [1431][NULL][NULL][0006]faible[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 28,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nIt[SP]seems[SP][1431][NULL][NULL][0006]Demeter[1431][NULL][NULL][0002][SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006][1433][NULL][NULL][0023]Ultra[SP]Freila[1431][NULL][NULL][0002].[SP]Rumor[SP]has[SP]it[SP]that's[SP]a[SP]pretty\n[1431][NULL][NULL][0006]useless[1431][NULL][NULL][0002][SP]skill,[SP]though.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nOn dit que [1431][NULL][NULL][0006]Demeter[1431][NULL][NULL][0002] peut utiliser\n[1431][NULL][NULL][0006][1433][NULL][NULL][0023]Ultra Freila[1431][NULL][NULL][0002]. Ce serait une compétence\nplutôt [1431][NULL][NULL][0006]inutile[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 29,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]a[SP]demon[SP]named[SP][1431][NULL][NULL][0006]Succubus[1431][NULL][NULL][0002]?\nIt[SP]seems[SP]it[SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006]Super[SP]Megido[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais un démon nommé [1431][NULL][NULL][0006]Succubus[1431][NULL][NULL][0002]?\nIl paraît qu'il peut utiliser\n[1431][NULL][NULL][0006]Super Megido[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 30,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nIt[SP]seems[SP][1431][NULL][NULL][0006]Succubus[1431][NULL][NULL][0002][SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006][1433][NULL][NULL][0033]Super[SP]Megido[1431][NULL][NULL][0002].[SP]Rumor[SP]has[SP]it[SP]that's[SP]a[SP]very\n[1431][NULL][NULL][0006]strong[1431][NULL][NULL][0002][SP]skill.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nOn dit que [1431][NULL][NULL][0006]Succubus[1431][NULL][NULL][0002] peut utiliser\n[1431][NULL][NULL][0006][1433][NULL][NULL][0033]Super Megido[1431][NULL][NULL][0002]. Ce serait une compétence\ntrès [1431][NULL][NULL][0006]puissante[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 31,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nIt[SP]seems[SP][1431][NULL][NULL][0006]Succubus[1431][NULL][NULL][0002][SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006][1433][NULL][NULL][0024]Super[SP]Megido[1431][NULL][NULL][0002].[SP]Rumor[SP]has[SP]it[SP]that's[SP]a\n[1431][NULL][NULL][0006]weak[1431][NULL][NULL][0002][SP]skill.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nOn dit que [1431][NULL][NULL][0006]Succubus[1431][NULL][NULL][0002] peut utiliser\n[1431][NULL][NULL][0006][1433][NULL][NULL][0024]Super Megido[1431][NULL][NULL][0002]. Ce serait une compétence\nassez [1431][NULL][NULL][0006]faible[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 32,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nIt[SP]seems[SP][1431][NULL][NULL][0006]Succubus[1431][NULL][NULL][0002][SP]can[SP]use[SP]a[SP]skill[SP]called\n[1431][NULL][NULL][0006][1433][NULL][NULL][0024]Super[SP]Megido[1431][NULL][NULL][0002].[SP]Rumor[SP]has[SP]it[SP]that's[SP]a[SP]pretty\n[1431][NULL][NULL][0006]useless[1431][NULL][NULL][0002][SP]skill,[SP]though.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nOn dit que [1431][NULL][NULL][0006]Succubus[1431][NULL][NULL][0002] peut utiliser\n[1431][NULL][NULL][0006][1433][NULL][NULL][0024]Super Megido[1431][NULL][NULL][0002]. Ce serait une compétence\nplutôt [1431][NULL][NULL][0006]inutile[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 33,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0006]Legendary[SP]Katana[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]the[SP]power[SP]of[SP]fire[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais le [1431][NULL][NULL][0006][1433][NULL][NULL][0006]Katana légendaire[1431][NULL][NULL][0002]?\nOn dit qu'il [1431][NULL][NULL][0006]renferme le pouvoir du feu[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 34,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0006]Legendary[SP]Katana[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]the[SP]power[SP]of[SP]water[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais le [1431][NULL][NULL][0006][1433][NULL][NULL][0006]Katana légendaire[1431][NULL][NULL][0002]?\nOn dit qu'il [1431][NULL][NULL][0006]renferme le pouvoir de l'eau[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 35,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0006]Legendary[SP]Katana[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]the[SP]power[SP]of[SP]wind[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais le [1431][NULL][NULL][0006][1433][NULL][NULL][0006]Katana légendaire[1431][NULL][NULL][0002]?\nOn dit qu'il [1431][NULL][NULL][0006]renferme le pouvoir du vent[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 36,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0006]Legendary[SP]Katana[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]the[SP]power[SP]of[SP]earth[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais le [1431][NULL][NULL][0006][1433][NULL][NULL][0006]Katana légendaire[1431][NULL][NULL][0002]?\nOn dit qu'il [1431][NULL][NULL][0006]renferme le pouvoir de la terre[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 37,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0006]Legendary[SP]Katana[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]true[SP]power[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais le [1431][NULL][NULL][0006][1433][NULL][NULL][0006]Katana légendaire[1431][NULL][NULL][0002]?\nOn dit qu'il [1431][NULL][NULL][0006]renferme un vrai pouvoir[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 38,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0006]Legendary[SP]Katana[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP]be[SP][1431][NULL][NULL][0006]just[SP]an[SP]ordinary[SP]sword[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais le [1431][NULL][NULL][0006][1433][NULL][NULL][0006]Katana légendaire[1431][NULL][NULL][0002]?\nOn dit qu'il n'est qu'[1431][NULL][NULL][0006]une épée ordinaire[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 39,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0006]Legendary[SP]Katana[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP]be[SP][1431][NULL][NULL][0006]a[SP]real[SP]piece[SP]of[SP]junk[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais le [1431][NULL][NULL][0006][1433][NULL][NULL][0006]Katana légendaire[1431][NULL][NULL][0002]?\nOn dit qu'il est [1431][NULL][NULL][0006]un vrai tas de ferraille[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 40,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0009]Legendary[SP]Gun[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]the[SP]power[SP]of[SP]fire[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais le [1431][NULL][NULL][0006][1433][NULL][NULL][0009]Pistolet légendaire[1431][NULL][NULL][0002]?\nOn dit qu'il [1431][NULL][NULL][0006]renferme le pouvoir du feu[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 41,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0009]Legendary[SP]Gun[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]the[SP]power[SP]of[SP]water[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais le [1431][NULL][NULL][0006][1433][NULL][NULL][0009]Pistolet légendaire[1431][NULL][NULL][0002]?\nOn dit qu'il [1431][NULL][NULL][0006]renferme le pouvoir de l'eau[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 42,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0009]Legendary[SP]Gun[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]the[SP]power[SP]of[SP]wind[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais le [1431][NULL][NULL][0006][1433][NULL][NULL][0009]Pistolet légendaire[1431][NULL][NULL][0002]?\nOn dit qu'il [1431][NULL][NULL][0006]renferme le pouvoir du vent[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 43,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0009]Legendary[SP]Gun[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]the[SP]power[SP]of[SP]earth[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais le [1431][NULL][NULL][0006][1433][NULL][NULL][0009]Pistolet légendaire[1431][NULL][NULL][0002]?\nOn dit qu'il [1431][NULL][NULL][0006]renferme le pouvoir de la terre[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 44,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0009]Legendary[SP]Gun[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]true[SP]power[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais le [1431][NULL][NULL][0006][1433][NULL][NULL][0009]Pistolet légendaire[1431][NULL][NULL][0002]?\nOn dit qu'il [1431][NULL][NULL][0006]renferme un vrai pouvoir[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 45,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0009]Legendary[SP]Gun[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP]be[SP][1431][NULL][NULL][0006]just[SP]an[SP]ordinary[SP]gun[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais le [1431][NULL][NULL][0006][1433][NULL][NULL][0009]Pistolet légendaire[1431][NULL][NULL][0002]?\nOn dit qu'il n'est qu'[1431][NULL][NULL][0006]un pistolet ordinaire[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 46,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0009]Legendary[SP]Gun[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP]be[SP][1431][NULL][NULL][0006]just[SP]a[SP]toy[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais le [1431][NULL][NULL][0006][1433][NULL][NULL][0009]Pistolet légendaire[1431][NULL][NULL][0002]?\nOn dit qu'il n'est qu'[1431][NULL][NULL][0006]un simple jouet[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 47,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0007]Legendary[SP]Case[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]the[SP]power[SP]of[SP]fire[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais l'[1431][NULL][NULL][0006][1433][NULL][NULL][0007]Étui légendaire[1431][NULL][NULL][0002]?\nOn dit qu'il [1431][NULL][NULL][0006]renferme le pouvoir du feu[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 48,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0007]Legendary[SP]Case[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]the[SP]power[SP]of[SP]water[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais l'[1431][NULL][NULL][0006][1433][NULL][NULL][0007]Étui légendaire[1431][NULL][NULL][0002]?\nOn dit qu'il [1431][NULL][NULL][0006]renferme le pouvoir de l'eau[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 49,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0007]Legendary[SP]Case[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]the[SP]power[SP]of[SP]wind[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais l'[1431][NULL][NULL][0006][1433][NULL][NULL][0007]Étui légendaire[1431][NULL][NULL][0002]?\nOn dit qu'il [1431][NULL][NULL][0006]renferme le pouvoir du vent[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 50,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0007]Legendary[SP]Case[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]the[SP]power[SP]of[SP]earth[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais l'[1431][NULL][NULL][0006][1433][NULL][NULL][0007]Étui légendaire[1431][NULL][NULL][0002]?\nOn dit qu'il [1431][NULL][NULL][0006]renferme le pouvoir de la terre[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 51,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0007]Legendary[SP]Case[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]true[SP]power[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais l'[1431][NULL][NULL][0006][1433][NULL][NULL][0007]Étui légendaire[1431][NULL][NULL][0002]?\nOn dit qu'il [1431][NULL][NULL][0006]renferme un vrai pouvoir[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 52,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0007]Legendary[SP]Case[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP]be[SP][1431][NULL][NULL][0006]just[SP]an[SP]ordinary[SP]case[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais l'[1431][NULL][NULL][0006][1433][NULL][NULL][0007]Étui légendaire[1431][NULL][NULL][0002]?\nOn dit qu'il n'est qu'[1431][NULL][NULL][0006]un étui ordinaire[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 53,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0007]Legendary[SP]Case[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP]be[SP][1431][NULL][NULL][0006]pretty[SP]crappy[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais l'[1431][NULL][NULL][0006][1433][NULL][NULL][0007]Étui légendaire[1431][NULL][NULL][0002]?\nOn dit qu'il est [1431][NULL][NULL][0006]plutôt minable[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 54,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0008]Legendary[SP]Gloves[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]the[SP]power[SP]of[SP]fire[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais les [1431][NULL][NULL][0006][1433][NULL][NULL][0008]Gants légendaires[1431][NULL][NULL][0002]?\nOn dit qu'ils [1431][NULL][NULL][0006]renferment le pouvoir du feu[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 55,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0008]Legendary[SP]Gloves[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]the[SP]power[SP]of[SP]water[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais les [1431][NULL][NULL][0006][1433][NULL][NULL][0008]Gants légendaires[1431][NULL][NULL][0002]?\nOn dit qu'ils [1431][NULL][NULL][0006]renferment le pouvoir de l'eau[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 56,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0008]Legendary[SP]Gloves[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]the[SP]power[SP]of[SP]wind[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais les [1431][NULL][NULL][0006][1433][NULL][NULL][0008]Gants légendaires[1431][NULL][NULL][0002]?\nOn dit qu'ils [1431][NULL][NULL][0006]renferment le pouvoir du vent[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 57,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0008]Legendary[SP]Gloves[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]the[SP]power[SP]of[SP]earth[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais les [1431][NULL][NULL][0006][1433][NULL][NULL][0008]Gants légendaires[1431][NULL][NULL][0002]?\nOn dit qu'ils [1431][NULL][NULL][0006]renferment la force de la terre[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 58,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0008]Legendary[SP]Gloves[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]true[SP]power[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais les [1431][NULL][NULL][0006][1433][NULL][NULL][0008]Gants légendaires[1431][NULL][NULL][0002]?\nOn dit qu'ils [1431][NULL][NULL][0006]renferment un vrai pouvoir[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 59,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0008]Legendary[SP]Gloves[1431][NULL][NULL][0002]?\nThey're[SP]rumored[SP]to[SP]be[SP][1431][NULL][NULL][0006]just[SP]ordinary[SP]gloves[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais les [1431][NULL][NULL][0006][1433][NULL][NULL][0008]Gants légendaires[1431][NULL][NULL][0002]?\nOn dit qu'ils ne sont que [1431][NULL][NULL][0006]des gants ordinaires[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 60,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0008]Legendary[SP]Gloves[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP]be[SP][1431][NULL][NULL][0006]surprisingly[SP]weak[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais les [1431][NULL][NULL][0006][1433][NULL][NULL][0008]Gants légendaires[1431][NULL][NULL][0002]?\nOn dit qu'ils sont [1431][NULL][NULL][0006]étonnamment faibles[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 61,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0011]Legendary[SP]Flower[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]the[SP]power[SP]of[SP]fire[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais la [1431][NULL][NULL][0006][1433][NULL][NULL][0011]Fleur légendaire[1431][NULL][NULL][0002]?\nOn dit qu'elle [1431][NULL][NULL][0006]renferme le pouvoir du feu[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 62,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0011]Legendary[SP]Flower[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]the[SP]power[SP]of[SP]water[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais la [1431][NULL][NULL][0006][1433][NULL][NULL][0011]Fleur légendaire[1431][NULL][NULL][0002]?\nOn dit qu'elle [1431][NULL][NULL][0006]renferme le pouvoir de l'eau[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 63,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0011]Legendary[SP]Flower[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]the[SP]power[SP]of[SP]wind[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais la [1431][NULL][NULL][0006][1433][NULL][NULL][0011]Fleur légendaire[1431][NULL][NULL][0002]?\nOn dit qu'elle [1431][NULL][NULL][0006]renferme le pouvoir du vent[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 64,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0011]Legendary[SP]Flower[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]the[SP]power[SP]of[SP]earth[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais la [1431][NULL][NULL][0006][1433][NULL][NULL][0011]Fleur légendaire[1431][NULL][NULL][0002]?\nOn dit qu'elle [1431][NULL][NULL][0006]renferme le pouvoir de la terre[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 65,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0011]Legendary[SP]Flower[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP][1431][NULL][NULL][0006]harbor[SP]true[SP]power[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais la [1431][NULL][NULL][0006][1433][NULL][NULL][0011]Fleur légendaire[1431][NULL][NULL][0002]?\nOn dit qu'elle [1431][NULL][NULL][0006]renferme un vrai pouvoir[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 66,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0011]Legendary[SP]Flower[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP]be[SP][1431][NULL][NULL][0006]just[SP]an[SP]ordinary[SP]flower[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais la [1431][NULL][NULL][0006][1433][NULL][NULL][0011]Fleur légendaire[1431][NULL][NULL][0002]?\nOn dit qu'elle n'est qu'[1431][NULL][NULL][0006]une fleur ordinaire[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 67,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nDo[SP]you[SP]know[SP]of[SP]the[SP][1431][NULL][NULL][0006][1433][NULL][NULL][0011]Legendary[SP]Flower[1431][NULL][NULL][0002]?\nIt's[SP]rumored[SP]to[SP]be[SP][1431][NULL][NULL][0006]just[SP]a[SP]weed[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nTu connais la [1431][NULL][NULL][0006][1433][NULL][NULL][0011]Fleur légendaire[1431][NULL][NULL][0002]?\nOn dit qu'elle n'est qu'[1431][NULL][NULL][0006]une mauvaise herbe[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 68,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nThe[SP][1431][NULL][NULL][0006]office[SP]switchboard[1431][NULL][NULL][0002][SP]in[SP]the[SP][1431][NULL][NULL][0006]Abandoned\nFactory[1431][NULL][NULL][0002][SP]seems[SP]to[SP]lead[SP]to[SP][1431][NULL][NULL][0006]a[SP]secret[SP]room[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nLe [1431][NULL][NULL][0006]standard du bureau[1431][NULL][NULL][0002] de l'[1431][NULL][NULL][0006]usine\nabandonnée[1431][NULL][NULL][0002] mènerait à [1431][NULL][NULL][0006]une salle secrète[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 69,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nThe[SP][1431][NULL][NULL][0006]door[SP]in[SP]the[SP]control[SP]room[1431][NULL][NULL][0002][SP]in[SP]the[SP][1431][NULL][NULL][0006]Abandoned\nFactory[1431][NULL][NULL][0002][SP]leads[SP]to[SP]the[SP][1431][NULL][NULL][0006]waste[SP]treatment[SP]plant[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nLa [1431][NULL][NULL][0006]porte de la salle de contrôle[1431][NULL][NULL][0002] de l'[1431][NULL][NULL][0006]usine\nabandonnée[1431][NULL][NULL][0002] mène au [1431][NULL][NULL][0006]traitement des déchets[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 70,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nThere's[SP]a[SP][1431][NULL][NULL][0006]legendary[SP]weapon[1431][NULL][NULL][0002][SP]for[SP]sale[SP]at\n[1431][NULL][NULL][0006]Clair[SP]de[SP]Lune[1431][NULL][NULL][0002].\n[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nIl y a une [1431][NULL][NULL][0006]arme légendaire[1431][NULL][NULL][0002] en vente\nau [1431][NULL][NULL][0006]Clair de Lune[1431][NULL][NULL][0002].\n[1106][1102][1103]"
+  },
+  {
+    "table": 4714032,
+    "index": 71,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Demon\nThere's[SP]a[SP][1431][NULL][NULL][0006]legendary[SP]weapon[1431][NULL][NULL][0002][SP]for[SP]sale[SP]at\n[1431][NULL][NULL][0006]Shiraishi[SP]Ramen[1431][NULL][NULL][0002].\n[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Démon\nIl y a une [1431][NULL][NULL][0006]arme légendaire[1431][NULL][NULL][0002] en vente\nchez [1431][NULL][NULL][0006]Shiraishi Ramen[1431][NULL][NULL][0002].\n[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 1,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Toku-san\nThe[SP]mysterious[SP]owner[SP]of[SP][1431][NULL][NULL][0006]Time[SP]Castle[1431][NULL][NULL][0002]...\nIt[SP]seems[SP]he's[SP]secretly[SP]selling[SP][1431][NULL][NULL][0006]real[SP]weapons[1431][NULL][NULL][0002].\nTheir[SP][1431][NULL][NULL][0006]quality[SP]and[SP]price[SP]is[SP]average[1431][NULL][NULL][0002],[SP]I[SP]hear.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Toku-san l'informateur\nLe mystérieux patron de [1431][NULL][NULL][0006]Time Castle[1431][NULL][NULL][0002]...\nIl vendrait en secret de [1431][NULL][NULL][0006]vraies armes[1431][NULL][NULL][0002].\n[1431][NULL][NULL][0006]Qualité et prix seraient moyens[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 2,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Toku-san\nDo[SP]you[SP]know[SP][1431][NULL][NULL][0006]Tony's[SP]Shop[1431][NULL][NULL][0002][SP]in[SP]Yumezaki?[SP]I[SP]hear\nhe[SP]sells[SP][1431][NULL][NULL][0006]real[SP]weapons[1431][NULL][NULL][0002].[SP]His[SP][1431][NULL][NULL][0006]selection[SP]is[SP]good,\nbut[SP]the[SP]resale[SP]value[SP]there[SP]is[SP]low[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Toku-san l'informateur\nTu connais [1431][NULL][NULL][0006]chez Tony[1431][NULL][NULL][0002] à Yumezaki? Il\nvendrait de [1431][NULL][NULL][0006]vraies armes[1431][NULL][NULL][0002]. [1431][NULL][NULL][0006]Bon choix,\nmais il rachète à bas prix[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 3,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Toku-san\nDo[SP]you[SP]know[SP][1431][NULL][NULL][0006]Clair[SP]de[SP]Lune[1431][NULL][NULL][0002][SP]in[SP]Aoba?[SP]I[SP]hear\nyou[SP]can[SP]buy[SP][1431][NULL][NULL][0006]real[SP]weapons[1431][NULL][NULL][0002][SP]there.[SP]The[SP][1431][NULL][NULL][0006]selection\nis[SP]bad,[SP]but[SP]the[SP]resale[SP]prices[SP]are[SP]good[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Toku-san l'informateur\nTu connais le [1431][NULL][NULL][0006]Clair de Lune[1431][NULL][NULL][0002] à Aoba? On y\nvendrait de [1431][NULL][NULL][0006]vraies armes[1431][NULL][NULL][0002]. [1431][NULL][NULL][0006]Peu de choix,\nmais de bons prix de rachat[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 4,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Toku-san\nThere's[SP]a[SP]cafe[SP]called[SP][1431][NULL][NULL][0006]Jolly[SP]Roger[1431][NULL][NULL][0002][SP]in[SP]Kounan,\nwhere[SP]it[SP]seems[SP]you[SP]can[SP]buy[SP][1431][NULL][NULL][0006]real[SP]weapons[1431][NULL][NULL][0002].[SP]Rumor\nis[SP]their[SP][1431][NULL][NULL][0006]quality[SP]and[SP]price[SP]is[SP]average[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Toku-san l'informateur\nIl y a un café, le [1431][NULL][NULL][0006]Jolly Roger[1431][NULL][NULL][0002], à Kounan.\nOn y achèterait de [1431][NULL][NULL][0006]vraies armes[1431][NULL][NULL][0002]. [1431][NULL][NULL][0006]Qualité\net prix seraient moyens[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 5,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Toku-san\nDo[SP]you[SP]know[SP]the[SP]boutique[SP][1431][NULL][NULL][0006]Rosa[SP]Candida[1431][NULL][NULL][0002]?[SP]It[SP]seems\nyou[SP]can[SP]actually[SP]buy[SP][1431][NULL][NULL][0006]real[SP]armor[1431][NULL][NULL][0002][SP]there.[SP]Rumor\nhas[SP]it[SP]their[SP][1431][NULL][NULL][0006]quality[SP]and[SP]prices[SP]are[SP]average[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Toku-san l'informateur\nTu connais la boutique [1431][NULL][NULL][0006]Rosa Candida[1431][NULL][NULL][0002]? On\npourrait y acheter de [1431][NULL][NULL][0006]vraies armures[1431][NULL][NULL][0002].\n[1431][NULL][NULL][0006]Qualité et prix seraient moyens[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 6,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Toku-san\nDo[SP]you[SP]know[SP][1431][NULL][NULL][0006]Anima[SP]Mundi[1431][NULL][NULL][0002][SP]in[SP]Yumezaki?[SP]It[SP]seems\nthey[SP]sell[SP][1431][NULL][NULL][0006]real[SP]armor[1431][NULL][NULL][0002][SP]there.[SP]The[SP][1431][NULL][NULL][0006]quality[SP]and\nprice[SP]of[SP]their[SP]goods[SP]is[SP]normal[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Toku-san l'informateur\nTu connais [1431][NULL][NULL][0006]Anima Mundi[1431][NULL][NULL][0002] à Yumezaki? On y\nvendrait de [1431][NULL][NULL][0006]vraies armures[1431][NULL][NULL][0002]. [1431][NULL][NULL][0006]Qualité\net prix y sont normaux[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 7,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Toku-san\nThere's[SP]a[SP]branch[SP]of[SP][1431][NULL][NULL][0006]Rosa[SP]Candida[1431][NULL][NULL][0002][SP]in[SP]Aoba,[SP]and\nword[SP]is[SP]they[SP]sell[SP][1431][NULL][NULL][0006]real[SP]armor[1431][NULL][NULL][0002].[SP]Their[SP][1431][NULL][NULL][0006]selection\nis[SP]paltry,[SP]but[SP]their[SP]resale[SP]prices[SP]are[SP]good[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Toku-san l'informateur\nIl y a un [1431][NULL][NULL][0006]Rosa Candida[1431][NULL][NULL][0002] à Aoba, qui\nvendrait de [1431][NULL][NULL][0006]vraies armures[1431][NULL][NULL][0002]. [1431][NULL][NULL][0006]Peu de\nchoix, mais de bons prix de rachat[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 8,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Toku-san\nThere's[SP]a[SP]European-styled[SP]shop,[SP][1431][NULL][NULL][0006]London[SP]Clothier[1431][NULL][NULL][0002],\nin[SP]Kounan.[SP]You[SP]can[SP]buy[SP][1431][NULL][NULL][0006]real[SP]armor[1431][NULL][NULL][0002][SP]there.[SP][1431][NULL][NULL][0006]Their\nselection[SP]is[SP]good,[SP]but[SP]the[SP]resale[SP]value[SP]isn't[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Toku-san l'informateur\n[1431][NULL][NULL][0006]London Clothier[1431][NULL][NULL][0002], un magasin européen de\nKounan, vend de [1431][NULL][NULL][0006]vraies armures[1431][NULL][NULL][0002]. [1431][NULL][NULL][0006]Bon\nchoix, mais le rachat est faible[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 9,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Toku-san\nMy[SP]turn.[SP]You[SP]know[SP]the[SP][1431][NULL][NULL][0006]magazine[SP]sweepstakes[1431][NULL][NULL][0002]?[SP]It\nseems[SP]people[SP]win[SP][1431][NULL][NULL][0006]real[SP]weapons[SP]and[SP]rare[SP]items[1431][NULL][NULL][0002].\nIt's[SP][1431][NULL][NULL][0006]hard[SP]to[SP]win,[SP]but[SP]the[SP]prizes[SP]are[SP]good[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Toku-san l'informateur\nÀ moi. Tu connais les [1431][NULL][NULL][0006]concours de magazine[1431][NULL][NULL][0002]?\nOn y gagne de [1431][NULL][NULL][0006]vraies armes et objets rares[1431][NULL][NULL][0002].\nC'est [1431][NULL][NULL][0006]dur, mais les prix sont bons[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 10,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Toku-san\nIt[SP]seems[SP]they[SP]offer[SP][1431][NULL][NULL][0006]real[SP]gambling[1431][NULL][NULL][0002][SP]at[SP][1431][NULL][NULL][0006]Mu[1431][NULL][NULL][0002].\nThe[SP]rumor[SP]is[SP]that[SP][1431][NULL][NULL][0006]poker[SP]is[SP]the[SP]easiest\ngame[SP]to[SP]win[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Toku-san l'informateur\nOn pourrait [1431][NULL][NULL][0006]jouer pour de vrai[1431][NULL][NULL][0002] au [1431][NULL][NULL][0006]Mu[1431][NULL][NULL][0002].\nLa rumeur dit que c'est au [1431][NULL][NULL][0006]poker\nqu'on gagne le plus facilement[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 11,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Toro\nWell,[SP]here's[SP]what[SP]I've[SP]got.[SP]You[SP]know[SP]the[SP]store\n[1431][NULL][NULL][0006]Time[SP]Castle[1431][NULL][NULL][0002]?[SP]I[SP]hear[SP]they[SP]sell[SP][1431][NULL][NULL][0006]real[SP]weapons[1431][NULL][NULL][0002].\nThey're[SP][1431][NULL][NULL][0006]high[SP]quality,[SP]but[SP]expensive[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Toro l'informateur\nVoilà ce que j'ai. Tu connais le magasin\n[1431][NULL][NULL][0006]Time Castle[1431][NULL][NULL][0002]? Il vend de [1431][NULL][NULL][0006]vraies armes[1431][NULL][NULL][0002].\nC'est [1431][NULL][NULL][0006]de qualité, mais cher[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 12,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Toro\nRumor[SP]is[SP]you[SP]can[SP]buy[SP][1431][NULL][NULL][0006]real[SP]weapons[1431][NULL][NULL][0002][SP]at[SP][1431][NULL][NULL][0006]Tony's\nShop[1431][NULL][NULL][0002][SP]in[SP]Yumezaki.[SP]They're[SP][1431][NULL][NULL][0006]cheap,[SP]but[SP]low\nquality[1431][NULL][NULL][0002].[SP]Well?[SP]Worth[SP]your[SP]while,[SP]huh?[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Toro l'informateur\nOn vendrait de [1431][NULL][NULL][0006]vraies armes[1431][NULL][NULL][0002] à la [1431][NULL][NULL][0006]boutique\nde Tony[1431][NULL][NULL][0002], à Yumezaki. C'est [1431][NULL][NULL][0006]pas cher, mais\nmédiocre[1431][NULL][NULL][0002]. Alors? Ça vaut le coup, hein?[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 13,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Toro\nI[SP]hear[SP]that[SP][1431][NULL][NULL][0006]Clair[SP]de[SP]Lune[1431][NULL][NULL][0002][SP]sells[SP][1431][NULL][NULL][0006]real[SP]weapons[1431][NULL][NULL][0002].\nThey're[SP][1431][NULL][NULL][0006]cheap[SP]and[SP]low[SP]quality[1431][NULL][NULL][0002]...[SP]completely\nthe[SP]opposite[SP]of[SP]their[SP]food.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Toro l'informateur\nIl paraît que [1431][NULL][NULL][0006]Clair de Lune[1431][NULL][NULL][0002] vend de [1431][NULL][NULL][0006]vraies\narmes[1431][NULL][NULL][0002]. [1431][NULL][NULL][0006]Pas chères et médiocres[1431][NULL][NULL][0002]... Tout\nle contraire de leur cuisine.[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 14,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Toro\nYou[SP]know[SP]the[SP][1431][NULL][NULL][0006]Jolly[SP]Roger[1431][NULL][NULL][0002][SP]cafe[SP]in[SP]Kounan?\nThey[SP]supposedly[SP]sell[SP][1431][NULL][NULL][0006]real[SP]weapons[1431][NULL][NULL][0002].[SP]Their\nselection[SP]is[SP][1431][NULL][NULL][0006]cheap[SP]and[SP]low[SP]quality[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Toro l'informateur\nTu connais le café [1431][NULL][NULL][0006]Jolly Roger[1431][NULL][NULL][0002] à Kounan?\nOn y vendrait de [1431][NULL][NULL][0006]vraies armes[1431][NULL][NULL][0002]. C'est\n[1431][NULL][NULL][0006]bon marché, mais médiocre[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 15,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Toro\nThe[SP]rumor[SP]is[SP]that[SP][1431][NULL][NULL][0006]Rosa[SP]Candida[1431][NULL][NULL][0002][SP]sells\n[1431][NULL][NULL][0006]real[SP]armor[1431][NULL][NULL][0002].[SP]They[SP]have[SP][1431][NULL][NULL][0006]reasonable[SP]prices,\nbut[SP]low-quality[SP]stuff[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Toro l'informateur\nLa rumeur dit que [1431][NULL][NULL][0006]Rosa Candida[1431][NULL][NULL][0002] vend de\n[1431][NULL][NULL][0006]vraies armures[1431][NULL][NULL][0002]. [1431][NULL][NULL][0006]Les prix sont corrects,\nmais la qualité est médiocre[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 16,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Toro\nThere's[SP]a[SP]rumor[SP]you[SP]can[SP]buy[SP][1431][NULL][NULL][0006]real[SP]armor[1431][NULL][NULL][0002][SP]at\n[1431][NULL][NULL][0006]Anima[SP]Mundi[1431][NULL][NULL][0002][SP]in[SP]Yumezaki.[SP]Their[SP]stuff[SP]is\n[1431][NULL][NULL][0006]cheap[SP]and[SP]subpar[SP]quality[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Toro l'informateur\nOn pourrait acheter de [1431][NULL][NULL][0006]vraies armures[1431][NULL][NULL][0002] à\n[1431][NULL][NULL][0006]Anima Mundi[1431][NULL][NULL][0002], à Yumezaki. C'est [1431][NULL][NULL][0006]pas\ncher, mais de qualité moyenne[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 17,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Toro\nDo[SP]you[SP]know[SP][1431][NULL][NULL][0006]Rosa[SP]Candida[1431][NULL][NULL][0002][SP]in[SP]Aoba?[SP]I[SP]hear[SP]they\nsell[SP][1431][NULL][NULL][0006]real[SP]armor[1431][NULL][NULL][0002][SP]there.[SP]The[SP][1431][NULL][NULL][0006]quality[SP]and[SP]prices\nare[SP]average[1431][NULL][NULL][0002].[SP]Does[SP]that[SP]mean[SP]they're[SP]fixed?[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Toro l'informateur\nTu connais [1431][NULL][NULL][0006]Rosa Candida[1431][NULL][NULL][0002] à Aoba? On y vend\nde [1431][NULL][NULL][0006]vraies armures[1431][NULL][NULL][0002]. [1431][NULL][NULL][0006]Qualité et prix\nsont moyens[1431][NULL][NULL][0002]. Ils sont fixes, alors?[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 18,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Toro\nThere's[SP]a[SP]shop[SP]called[SP][1431][NULL][NULL][0006]London[SP]Clothier[1431][NULL][NULL][0002][SP]in[SP]Kounan\nthat[SP]even[SP]tailors[SP][1431][NULL][NULL][0006]real[SP]armor[1431][NULL][NULL][0002].[SP]The[SP][1431][NULL][NULL][0006]quality[SP]is\nsubpar,[SP]but[SP]they're[SP]cheap[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Toro l'informateur\nÀ Kounan, [1431][NULL][NULL][0006]London Clothier[1431][NULL][NULL][0002] taille même de\n[1431][NULL][NULL][0006]vraies armures[1431][NULL][NULL][0002]. [1431][NULL][NULL][0006]La qualité est moyenne,\nmais c'est pas cher[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 19,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Toro\nYou[SP]know[SP]those[SP][1431][NULL][NULL][0006]magazine[SP]sweepstakes[1431][NULL][NULL][0002]?[SP]I[SP]hear[SP]you\ncan[SP]win[SP][1431][NULL][NULL][0006]real[SP]weapons[SP]and[SP]rare[SP]items[1431][NULL][NULL][0002].[SP]They're\n[1431][NULL][NULL][0006]seldom[SP]won,[SP]but[SP]the[SP]prizes[SP]are[SP]very[SP]rare[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Toro l'informateur\nTu sais, les [1431][NULL][NULL][0006]concours de magazine[1431][NULL][NULL][0002]? On y\ngagne de [1431][NULL][NULL][0006]vraies armes et objets rares[1431][NULL][NULL][0002].\n[1431][NULL][NULL][0006]On gagne peu, mais c'est du très rare[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 20,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Toro\nDo[SP]you[SP]know[SP]the[SP]arcade[SP][1431][NULL][NULL][0006]Mu[1431][NULL][NULL][0002]?[SP]I[SP]hear[SP]that[SP]place\nis[SP]really[SP]a[SP][1431][NULL][NULL][0006]casino[1431][NULL][NULL][0002],[SP]and[SP]people[SP]can[SP]make[SP]a[SP][1431][NULL][NULL][0006]ton\nof[SP]money[SP]on[SP]the[SP]slots[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Toro l'informateur\nTu connais la salle de jeux [1431][NULL][NULL][0006]Mu[1431][NULL][NULL][0002]? Ce serait\nun vrai [1431][NULL][NULL][0006]casino[1431][NULL][NULL][0002], et les gens s'y font [1431][NULL][NULL][0006]un\ntas d'argent aux machines à sous[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 21,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Chikarin\nThat[SP]store[SP][1431][NULL][NULL][0006]Time[SP]Castle[1431][NULL][NULL][0002][SP]sells[SP]more[SP]than[SP]clocks--\nthey[SP]sell[SP][1431][NULL][NULL][0006]weapons[1431][NULL][NULL][0002][SP]too![SP]I[SP]hear[SP][1431][NULL][NULL][0006]their[SP]prices\nare[SP]good,[SP]but[SP]the[SP]quality[SP]sucks[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Commère Chikarin\n[1431][NULL][NULL][0006]Time Castle[1431][NULL][NULL][0002] ne vend pas que des montres,\nil y a aussi des [1431][NULL][NULL][0006]armes[1431][NULL][NULL][0002]! [1431][NULL][NULL][0006]Les prix sont\nbons, mais la qualité est nulle[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 22,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Chikarin\nThere's[SP]this[SP]place[SP][1431][NULL][NULL][0006]Tony's[SP]Shop[1431][NULL][NULL][0002][SP]in[SP]Yumezaki.\nRumor[SP]is[SP]you[SP]can[SP]buy[SP][1431][NULL][NULL][0006]real[SP]weapons[1431][NULL][NULL][0002][SP]there!\nHis[SP][1431][NULL][NULL][0006]prices[SP]and[SP]quality[SP]are[SP]okay[1431][NULL][NULL][0002],[SP]I[SP]guess.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Commère Chikarin\nIl y a [1431][NULL][NULL][0006]chez Tony[1431][NULL][NULL][0002], à Yumezaki. On\npourrait y acheter de [1431][NULL][NULL][0006]vraies armes[1431][NULL][NULL][0002]!\n[1431][NULL][NULL][0006]Prix et qualité sont corrects[1431][NULL][NULL][0002], je crois.[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 23,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Chikarin\nDo[SP]you[SP]know[SP][1431][NULL][NULL][0006]Clair[SP]de[SP]Lune[1431][NULL][NULL][0002][SP]in[SP]Aoba?[SP]I[SP]heard[SP]you\ncan[SP]buy[SP][1431][NULL][NULL][0006]real[SP]weapons[1431][NULL][NULL][0002][SP]there.[SP]They're[SP][1431][NULL][NULL][0006]good-\nquality,[SP]but[SP]expensive[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Commère Chikarin\nTu connais le [1431][NULL][NULL][0006]Clair de Lune[1431][NULL][NULL][0002] à Aoba? On y\nvendrait de [1431][NULL][NULL][0006]vraies armes[1431][NULL][NULL][0002]. C'est [1431][NULL][NULL][0006]de\nqualité, mais cher[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 24,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Chikarin\nOkay,[SP]did[SP]you[SP]know[SP]the[SP][1431][NULL][NULL][0006]Jolly[SP]Roger[1431][NULL][NULL][0002][SP]cafe[SP]in\nKounan[SP][1431][NULL][NULL][0006]sells[SP]real[SP]weapons[1431][NULL][NULL][0002]?[SP]Their[SP][1431][NULL][NULL][0006]selection[SP]is\ngreat,[SP]but[SP]their[SP]resale[SP]prices[SP]are[SP]the[SP]pits[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Commère Chikarin\nTu savais que le café [1431][NULL][NULL][0006]Jolly Roger[1431][NULL][NULL][0002] de\nKounan [1431][NULL][NULL][0006]vend de vraies armes[1431][NULL][NULL][0002]? [1431][NULL][NULL][0006]Super\nchoix, mais ils rachètent pour rien[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 25,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Chikarin\n[1431][NULL][NULL][0006]Rosa[SP]Candida[1431][NULL][NULL][0002][SP]in[SP]Rengedai[SP]now[SP]has[SP][1431][NULL][NULL][0006]real[SP]armor[1431][NULL][NULL][0002]\nfor[SP]sale.[SP]I[SP]hear[SP]the[SP][1431][NULL][NULL][0006]quality[SP]is[SP]great,[SP]but\nthose[SP]prices--yikes[1431][NULL][NULL][0002]![1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Commère Chikarin\n[1431][NULL][NULL][0006]Rosa Candida[1431][NULL][NULL][0002], à Rengedai, vend de [1431][NULL][NULL][0006]vraies\narmures[1431][NULL][NULL][0002]. [1431][NULL][NULL][0006]La qualité est super, mais\nles prix... aïe[1431][NULL][NULL][0002]![1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 26,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Chikarin\nThat[SP]store[SP][1431][NULL][NULL][0006]Anima[SP]Mundi[1431][NULL][NULL][0002][SP]around[SP]here[SP]sells[SP][1431][NULL][NULL][0006]real\nweapons[1431][NULL][NULL][0002].[SP]They[SP]have[SP][1431][NULL][NULL][0006]an[SP]amazing[SP]selection,[SP]but\npretty[SP]low[SP]buyback[SP]prices[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Commère Chikarin\nLe magasin [1431][NULL][NULL][0006]Anima Mundi[1431][NULL][NULL][0002], ici, vend de\n[1431][NULL][NULL][0006]vraies armures[1431][NULL][NULL][0002]. [1431][NULL][NULL][0006]Un choix incroyable, mais\ndes prix de rachat assez bas[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 27,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Chikarin\nDid[SP]you[SP]know[SP]there's[SP]a[SP][1431][NULL][NULL][0006]Rosa[SP]Candida[1431][NULL][NULL][0002][SP]in[SP]Aoba\ntoo?[SP]They[SP]sell[SP][1431][NULL][NULL][0006]real[SP]armor[1431][NULL][NULL][0002][SP]there.[SP]It's[SP][1431][NULL][NULL][0006]super\nhigh[SP]quality,[SP]but[SP]also[SP]super[SP]expensive[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Commère Chikarin\nTu savais qu'il y a un [1431][NULL][NULL][0006]Rosa Candida[1431][NULL][NULL][0002] à\nAoba aussi? Ils vendent de [1431][NULL][NULL][0006]vraies armures[1431][NULL][NULL][0002].\n[1431][NULL][NULL][0006]Super qualité, mais super cher aussi[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 28,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Chikarin\nOkay,[SP]here's[SP]mine.[SP][1431][NULL][NULL][0006]London[SP]Clothier[1431][NULL][NULL][0002][SP]in[SP]Kounan\neven[SP]tailors[SP][1431][NULL][NULL][0006]armor[1431][NULL][NULL][0002]![SP]The[SP][1431][NULL][NULL][0006]quality[SP]is[SP]great,\nbut[SP]it's[SP]very[SP]pricey[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Commère Chikarin\nÀ mon tour. [1431][NULL][NULL][0006]London Clothier[1431][NULL][NULL][0002], à Kounan,\ntaille même des [1431][NULL][NULL][0006]armures[1431][NULL][NULL][0002]! [1431][NULL][NULL][0006]La qualité est\nsuper, mais c'est très cher[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 29,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Chikarin\nIf[SP]you[SP]win[SP]the[SP][1431][NULL][NULL][0006]magazine[SP]sweepstakes[1431][NULL][NULL][0002],[SP]you[SP]get\n[1431][NULL][NULL][0006]real[SP]weapons[SP]and[SP]items[1431][NULL][NULL][0002].[SP]I[SP]hear[SP][1431][NULL][NULL][0006]it's[SP]easy[SP]to\nwin,[SP]but[SP]the[SP]prizes[SP]are[SP]kinda[SP]lame[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Commère Chikarin\nSi tu gagnes les [1431][NULL][NULL][0006]concours de magazine[1431][NULL][NULL][0002], tu\nas [1431][NULL][NULL][0006]de vraies armes et des objets[1431][NULL][NULL][0002]. [1431][NULL][NULL][0006]C'est\nfacile, mais les lots sont nuls[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 30,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Chikarin\n[1431][NULL][NULL][0006]Mu[1431][NULL][NULL][0002][SP]in[SP]Yumezaki[SP]is[SP]secretly[SP]a[SP][1431][NULL][NULL][0006]casino[1431][NULL][NULL][0002]![SP]From[SP]what\nI[SP]hear,[SP]several[SP]people[SP]won[SP]big[SP]at[SP][1431][NULL][NULL][0006]blackjack[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Commère Chikarin\nLe [1431][NULL][NULL][0006]Mu[1431][NULL][NULL][0002] de Yumezaki est un [1431][NULL][NULL][0006]casino[1431][NULL][NULL][0002] secret!\nIl paraît que plein de gens ont gagné gros\nau [1431][NULL][NULL][0006]blackjack[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 31,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Sumaru[SP]Genie\nThey[SP]tell[SP]of[SP][1431][NULL][NULL][0006]Tony's[SP]Shop[1431][NULL][NULL][0002][SP]in[SP]Yumezaki,[SP]which\nsells[SP][1431][NULL][NULL][0006]real[SP]weapons[1431][NULL][NULL][0002].[SP]Their[SP][1431][NULL][NULL][0006]quality[SP]is[SP]exquisite,\nthough[SP]the[SP]prices[SP]are[SP]high[1431][NULL][NULL][0002].[SP]How[SP]dangerous...[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Génie de Sumaru\nOn parle de la [1431][NULL][NULL][0006]boutique de Tony[1431][NULL][NULL][0002], à Yumezaki,\nqui vend de [1431][NULL][NULL][0006]vraies armes[1431][NULL][NULL][0002]. [1431][NULL][NULL][0006]Qualité exquise,\nmais prix élevés[1431][NULL][NULL][0002]. Que c'est dangereux...[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 32,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Sumaru[SP]Genie\nBut[SP]no[SP]matter.[SP]My[SP]tale[SP]for[SP]you[SP]concerns[SP][1431][NULL][NULL][0006]Clair\nde[SP]Lune[1431][NULL][NULL][0002][SP]in[SP]Aoba,[SP]which[SP]sells[SP][1431][NULL][NULL][0006]real[SP]weapons[1431][NULL][NULL][0002].\nTheir[SP][1431][NULL][NULL][0006]quality[SP]and[SP]prices[SP]are[SP]average[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Génie de Sumaru\nPeu importe. Mon récit porte sur le [1431][NULL][NULL][0006]Clair\nde Lune[1431][NULL][NULL][0002] d'Aoba, qui vend de [1431][NULL][NULL][0006]vraies armes[1431][NULL][NULL][0002].\n[1431][NULL][NULL][0006]Qualité et prix y sont moyens[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 33,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Sumaru[SP]Genie\nIt[SP]would[SP]appear[SP][1431][NULL][NULL][0006]Jolly[SP]Roger[1431][NULL][NULL][0002][SP]sells[SP][1431][NULL][NULL][0006]real[SP]weapons[1431][NULL][NULL][0002].\nI'm[SP]quite[SP]surprised[SP]that[SP]one[SP]so[SP]near[SP]to[SP]us[SP]would\nsell[SP][1431][NULL][NULL][0006]high-quality,[SP]high-price[SP]armaments[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Génie de Sumaru\nLe [1431][NULL][NULL][0006]Jolly Roger[1431][NULL][NULL][0002] vendrait de [1431][NULL][NULL][0006]vraies armes[1431][NULL][NULL][0002].\nJe m'étonne que si près de nous, on vende\ndes [1431][NULL][NULL][0006]armes de qualité à prix élevé[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 34,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Sumaru[SP]Genie\nI[SP]am[SP]told[SP]you[SP]can[SP]buy[SP][1431][NULL][NULL][0006]real[SP]armor[1431][NULL][NULL][0002][SP]at[SP][1431][NULL][NULL][0006]Anima[SP]Mundi[1431][NULL][NULL][0002]\nin[SP]Yumezaki.[SP]It's[SP][1431][NULL][NULL][0006]high[SP]quality,[SP]but[SP]expensive[1431][NULL][NULL][0002]...\nThough[SP]I[SP]haven't[SP]confirmed[SP]the[SP]tale[SP]for[SP]myself.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Génie de Sumaru\nOn achèterait de [1431][NULL][NULL][0006]vraies armures[1431][NULL][NULL][0002] à [1431][NULL][NULL][0006]Anima Mundi[1431][NULL][NULL][0002],\nà Yumezaki. [1431][NULL][NULL][0006]De qualité, mais chères[1431][NULL][NULL][0002]...\nJe n'ai pas pu le vérifier moi-même.[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 35,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Sumaru[SP]Genie\nThe[SP][1431][NULL][NULL][0006]Aoba[SP]branch[SP]of[SP]Rosa[SP]Candida[1431][NULL][NULL][0002][SP]appears[SP]to\nsell[SP][1431][NULL][NULL][0006]real[SP]armor[1431][NULL][NULL][0002].[SP]Their[SP][1431][NULL][NULL][0006]selection[SP]is[SP]impeccable,\nbut[SP]their[SP]resale[SP]prices[SP]are[SP]lacking[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Génie de Sumaru\nLe [1431][NULL][NULL][0006]Rosa Candida d'Aoba[1431][NULL][NULL][0002] vendrait de\n[1431][NULL][NULL][0006]vraies armures[1431][NULL][NULL][0002]. [1431][NULL][NULL][0006]Le choix est impeccable,\nmais les prix de rachat déçoivent[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 36,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Sumaru[SP]Genie\nAs[SP]for[SP]me,[SP]I[SP]tell[SP]the[SP]tale[SP]of[SP][1431][NULL][NULL][0006]London[SP]Clothier[1431][NULL][NULL][0002],\nwhich[SP]sells[SP][1431][NULL][NULL][0006]real[SP]armor[1431][NULL][NULL][0002].[SP]Their[SP][1431][NULL][NULL][0006]selection[SP]is\npoor,[SP]but[SP]their[SP]resale[SP]prices[SP]are[SP]high[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Génie de Sumaru\nJe vous conterai [1431][NULL][NULL][0006]London Clothier[1431][NULL][NULL][0002], qui\nvend de [1431][NULL][NULL][0006]vraies armures[1431][NULL][NULL][0002]. [1431][NULL][NULL][0006]Peu de choix,\nmais des prix de rachat élevés[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 37,
+    "texte_orig": "[1205][NULL][121E][NULL][1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Baofu\nLocation:[1431][NULL][NULL][0006][SP]Aoba[SP]-[SP]Clair[SP]de[SP]Lune[1431][NULL][NULL][0002]\nRumor:[1431][NULL][NULL][0006][SP]You[SP]can[SP]buy[SP]real[SP]weapons[1431][NULL][NULL][0002]\nComments:[1431][NULL][NULL][0006][SP]Good[SP]stock.[SP]Low[SP]trade-in[SP]value.[1431][NULL][NULL][0002][1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1205][NULL][121E][NULL][1431][NULL][NULL]\"Colporteur Baofu\nEndroit:[1431][NULL][NULL][0006] Aoba - Clair de Lune[1431][NULL][NULL][0002]\nRumeur:[1431][NULL][NULL][0006] On y vend de vraies armes[1431][NULL][NULL][0002]\nAvis:[1431][NULL][NULL][0006] Bon choix. Rachat faible.[1431][NULL][NULL][0002][1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 38,
+    "texte_orig": "[1205][NULL][121E][NULL][1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Baofu\nLocation:[1431][NULL][NULL][0006][SP]Kounan[SP]-[SP]Jolly[SP]Roger[1431][NULL][NULL][0002]\nRumor:[1431][NULL][NULL][0006][SP]You[SP]can[SP]buy[SP]real[SP]weapons[1431][NULL][NULL][0002]\nComments:[1431][NULL][NULL][0006][SP]Bad[SP]stock.[SP]High[SP]trade-in[SP]value.[1431][NULL][NULL][0002][1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1205][NULL][121E][NULL][1431][NULL][NULL]\"Colporteur Baofu\nEndroit:[1431][NULL][NULL][0006] Kounan - Jolly Roger[1431][NULL][NULL][0002]\nRumeur:[1431][NULL][NULL][0006] On y vend de vraies armes[1431][NULL][NULL][0002]\nAvis:[1431][NULL][NULL][0006] Peu de choix. Bon rachat.[1431][NULL][NULL][0002][1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 39,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Baofu\nLocation:[1431][NULL][NULL][0006][SP]Aoba[SP]-[SP]Rosa[SP]Candida[1431][NULL][NULL][0002]\nRumor:[1431][NULL][NULL][0006][SP]You[SP]can[SP]buy[SP]real[SP]weapons[1431][NULL][NULL][0002]\nComments:[1431][NULL][NULL][0006][SP]Low[SP]price.[SP]Low[SP]quality.[1431][NULL][NULL][0002][1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Colporteur Baofu\nEndroit:[1431][NULL][NULL][0006] Aoba - Rosa Candida[1431][NULL][NULL][0002]\nRumeur:[1431][NULL][NULL][0006] On y vend de vraies armures[1431][NULL][NULL][0002]\nAvis:[1431][NULL][NULL][0006] Pas cher. Qualité médiocre.[1431][NULL][NULL][0002][1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 40,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Baofu\nLocation:[1431][NULL][NULL][0006][SP]Kounan[SP]-[SP]London[SP]Clothier[1431][NULL][NULL][0002]\nRumor:[1431][NULL][NULL][0006][SP]You[SP]can[SP]buy[SP]real[SP]armor[1431][NULL][NULL][0002]\nComments:[1431][NULL][NULL][0006][SP]Quality[SP]and[SP]price[SP]average.[1431][NULL][NULL][0002][1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Colporteur Baofu\nEndroit:[1431][NULL][NULL][0006] Kounan - London Clothier[1431][NULL][NULL][0002]\nRumeur:[1431][NULL][NULL][0006] On y vend de vraies armures[1431][NULL][NULL][0002]\nAvis:[1431][NULL][NULL][0006] Qualité et prix moyens.[1431][NULL][NULL][0002][1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 41,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Toku-san\nThe[SP][1431][NULL][NULL][0006]legendary[SP]weapon[SP]at[SP]Time[SP]Castle[1431][NULL][NULL][0002][SP]hasn't[SP]been\ndelivered[SP]yet...[SP]The[SP][1431][NULL][NULL][0006]owner[SP]is[SP]too[SP]scared[SP]to[SP]pick\nit[SP]up[SP]from[SP]the[SP]abandoned[SP]factory[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Toku-san l'informateur\nL'[1431][NULL][NULL][0006]arme légendaire de Time Castle[1431][NULL][NULL][0002] n'est pas\nencore livrée... Le [1431][NULL][NULL][0006]patron a trop peur\nd'aller la chercher à l'usine abandonnée[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 42,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Toro\nYou[SP]know[SP]the[SP][1431][NULL][NULL][0006]legendary[SP]weapon[SP]at[SP]Time[SP]Castle[1431][NULL][NULL][0002]?\nYeah,[SP][1431][NULL][NULL][0006]a[SP]demon[SP]stole[SP]it[1431][NULL][NULL][0002].[SP]No[SP]wonder[SP]he[SP]won't\nsell[SP]it[SP]to[SP]you[SP]if[SP]you[SP]go[SP]there.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Toro l'informateur\nTu sais, l'[1431][NULL][NULL][0006]arme légendaire de Time Castle[1431][NULL][NULL][0002]?\nOuais, [1431][NULL][NULL][0006]un démon l'a volée[1431][NULL][NULL][0002]. Normal qu'il\nte la vende pas si t'y vas.[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 43,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Chikarin\nThat[SP][1431][NULL][NULL][0006]legendary[SP]weapon[SP]at[SP]Time[SP]Castle[1431][NULL][NULL][0002][SP]seems[SP]to\nhave[SP]been[SP]sold[SP]already...[SP]Some[SP][1431][NULL][NULL][0006]unlucky[SP]woman\nbought[SP]it[SP]up[1431][NULL][NULL][0002]...[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Commère Chikarin\nL'[1431][NULL][NULL][0006]arme légendaire de Time Castle[1431][NULL][NULL][0002] serait\ndéjà vendue... Une [1431][NULL][NULL][0006]pauvre femme l'aurait\nachetée[1431][NULL][NULL][0002]...[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 44,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Baofu\nLocation:[1431][NULL][NULL][0006][SP]Rengedai[SP]-[SP]Time[SP]Castle[1431][NULL][NULL][0002]\nRumor:[1431][NULL][NULL][0006][SP]Legendary[SP]weapon[SP]sold[SP]there[1431][NULL][NULL][0002]\nComments:[1431][NULL][NULL][0006][SP]Given[SP]away[SP]to[SP]a[SP]woman?[1431][NULL][NULL][0002][1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Colporteur Baofu\nEndroit:[1431][NULL][NULL][0006] Rengedai - Time Castle[1431][NULL][NULL][0002]\nRumeur:[1431][NULL][NULL][0006] Arme légendaire en vente[1431][NULL][NULL][0002]\nAvis:[1431][NULL][NULL][0006] Donnée à une femme?[1431][NULL][NULL][0002][1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 45,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Rumormonger[SP]Sumaru[SP]Genie\nThey[SP]tell[SP]of[SP]a[SP][1431][NULL][NULL][0006]legendary[SP]weapon[SP]at[SP]Time[SP]Castle[1431][NULL][NULL][0002],\nwhose[SP]owner[SP]hides[SP]it[SP]away[SP]to[SP][1431][NULL][NULL][0006]charge[SP]exorbitant\nprices[1431][NULL][NULL][0002].[SP]What[SP]a[SP]despicable[SP]villain...[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Génie de Sumaru\nOn parle d'une [1431][NULL][NULL][0006]arme légendaire à Time Castle[1431][NULL][NULL][0002].\nLe patron la cacherait pour [1431][NULL][NULL][0006]la vendre à un\nprix exorbitant[1431][NULL][NULL][0002]. Quel ignoble scélérat...[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 51,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Bandaged[SP]male[SP]student\nI-I[SP]saw[SP]her![SP]It[SP]was[SP]really[SP][1431][NULL][NULL][0006]Hanako[1431][NULL][NULL][0002]![SP]I[SP]always\nheard[SP]rumors,[SP]but...[SP]They're[SP]true![SP]Why[SP]won't\nanyone[SP]believe[SP]me!?[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Lycéen blessé\nJ-Je l'ai vue! C'était vraiment [1431][NULL][NULL][0006]Hanako[1431][NULL][NULL][0002]! Je\ncroyais à une rumeur, mais... C'est vrai!\nPourquoi personne ne me croit!?[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 52,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Effeminate[SP]male[SP]student\nI-I-I[SP]saw[SP]her![SP]I[SP]saw[SP]her,[SP]I[SP]swear![SP]That\ncertain[SP]popular[SP]feature[SP]of[SP]school[SP]ghost\nstories,[SP][1431][NULL][NULL][0006]Bukimi[1431][NULL][NULL][0002]![1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Lycéen efféminé\nJ-J-Je l'ai vu! Je le jure! Ce célèbre\npersonnage des histoires de fantômes\ndu lycée, [1431][NULL][NULL][0006]Bukimi[1431][NULL][NULL][0002]![1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 53,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Maniac\nThere[SP]was[SP]this[SP]singer[SP]who[SP]got[SP]lost[SP]in[SP]Aoba[SP]Park\non[SP]the[SP]way[SP]to[SP]a[SP]concert.[SP]Rumor[SP]is[SP][1431][NULL][NULL][0006]she[SP]starved\nto[SP]death[SP]and[SP]her[SP]ghost[SP]still[SP]haunts[SP]the[SP]park[1431][NULL][NULL][0002].[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Fan obsédé\nUne chanteuse s'est perdue au parc Aoba\nen allant à un concert. [1431][NULL][NULL][0006]Morte de faim, elle\nhanterait encore le parc[1431][NULL][NULL][0002].[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 54,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Old[SP]man[SP]playing[SP]dumb\nI[SP]saw[SP]her[SP]at[SP]Mt.[SP]Iwato.[SP]You[SP]know[SP]who[SP]I[SP]mean...\nThat[SP][1431][NULL][NULL][0006]urban[SP]legend,[SP]Kuchisake-onna[1431][NULL][NULL][0002].[SP]I[SP]saw[SP]a\nwoman[SP]wearing[SP]a[SP]mask[SP]out[SP]there.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Vieil homme qui fait le sourd\nJe l'ai vue au Mt Iwato. Vous savez, cette\n[1431][NULL][NULL][0006]légende urbaine, Kuchisake-onna[1431][NULL][NULL][0002]. J'ai vu\nune femme masquée là-bas.[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 55,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Pale[SP]man\nScariest[SP]story[SP]I[SP]ever[SP]heard...[SP]What[SP]kind[SP]of\nstory,[SP]you[SP]ask?[SP]No![SP]I'm[SP]trying[SP]to[SP]forget\nabout[SP][1431][NULL][NULL][0006]Kudan[1431][NULL][NULL][0002][SP]at[SP]the[SP]abandoned[SP]factory...[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Homme blême\nL'histoire la plus effrayante... Laquelle?\nNon! J'essaie d'oublier [1431][NULL][NULL][0006]Kudan[1431][NULL][NULL][0002], à l'usine\nabandonnée...[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 56,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Little[SP]Chii\nOh[SP]yeah,[SP]now[SP]I[SP]remember![SP]It's[SP]called[SP]a[SP][1431][NULL][NULL][0006]Dresser\nHag[1431][NULL][NULL][0002]![SP]It[SP]yelled[SP]at[SP]me[SP]real[SP]loud[SP]to[SP]climb[SP]inside![1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Petite Chii\nAh oui, je me souviens! Ça s'appelle la\n[1431][NULL][NULL][0006]Mégère à Commode[1431][NULL][NULL][0002]! Elle m'a crié d'entrer![1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 57,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Fuyuko\nThe[SP]story[SP]I[SP]just[SP]told[SP]you[SP]is[SP]true.[SP]I[SP]saw[SP]the\nreal[SP][1431][NULL][NULL][0006]Cursed[SP]Taxi[1431][NULL][NULL][0002][SP]myself![SP]It[SP]was[SP]parked[SP]at[SP]the\n[1431][NULL][NULL][0006]abandoned[SP]factory[1431][NULL][NULL][0002]![1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Fuyuko\nL'histoire est vraie. J'ai vu le vrai [1431][NULL][NULL][0006]Taxi\nMaudit[1431][NULL][NULL][0002] de mes yeux! Il était garé à\nl'[1431][NULL][NULL][0006]usine abandonnée[1431][NULL][NULL][0002]![1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 58,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Fuyuko\nListen[SP]up.[SP]A[SP]Yacht[SP]Hat[SP]has[SP]no[SP]business[SP]being\ninside[SP]a[SP]taxi,[SP]does[SP]it?[SP]That[SP]escort[SP]taxi\nmust[SP]have[SP]been[SP]a[SP][1431][NULL][NULL][0006]Cursed[SP]Escort[1431][NULL][NULL][0002]![1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Fuyuko\nÉcoutez. Un Yacht Hat n'a rien à faire dans\nun taxi, non? Ce taxi d'escorte était sûrement\nune [1431][NULL][NULL][0006]Escorte Maudite[1431][NULL][NULL][0002]![1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 59,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Hiker\nThe[SP][1431][NULL][NULL][0006]Jumping[SP]Geezer[1431][NULL][NULL][0002],[SP]man![SP]The[SP]Jumping[SP]Geezer!\nI[SP]saw[SP]an[SP]old[SP]man[SP]hopping[SP]from[SP]branch[SP]to[SP]branch\nlast[SP]time[SP]I[SP]was[SP]here.[SP]No[SP]kidding![1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Randonneur\nLe [1431][NULL][NULL][0006]Vieux Sauteur[1431][NULL][NULL][0002], mec! Le Vieux Sauteur!\nJ'ai vu un vieux sauter de branche en branche\nla dernière fois. Sans blague![1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 60,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Officer\nThere's[SP]supposedly[SP]a[SP][1431][NULL][NULL][0006]secret[SP]CD[1431][NULL][NULL][0002][SP]at[SP][1431][NULL][NULL][0006]Giga[SP]Macho[1431][NULL][NULL][0002]\nthat[SP]I[SP]promised[SP]to[SP]buy[SP]her.[SP]I[SP]don't[SP]even[SP]know\nif[SP]it[SP]really[SP]exists...[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Agent\nIl y aurait un [1431][NULL][NULL][0006]CD secret[1431][NULL][NULL][0002] à [1431][NULL][NULL][0006]Giga Macho[1431][NULL][NULL][0002].\nJ'ai promis de le lui acheter. Je ne sais\nmême pas s'il existe...[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 61,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Kozy\nThat[SP]reminds[SP]me...[SP]Rumor[SP]has[SP]it[SP]that[SP][1431][NULL][NULL][0006]the\nramen[SP]shop[SP]in[SP]Kameya[SP]Alley[SP]sells[SP]weapons[1431][NULL][NULL][0002]...[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Kozy\nÇa me rappelle... Il paraît que [1431][NULL][NULL][0006]le\nrestaurant de ramen de l'allée Kameya vend\ndes armes[1431][NULL][NULL][0002]...[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 63,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Ma'am\nSome[SP]people[SP]been[SP]sayin'[SP][1431][NULL][NULL][0006]I[SP]sell[SP]a[SP]legendary\ncase[SP]here[1431][NULL][NULL][0002],[SP]right?[SP]Who'd[SP]go[SP]startin'[SP]a[SP]rumor\nlike[SP]that?[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Patronne\nDes gens racontent que [1431][NULL][NULL][0006]je vends un étui\nlégendaire ici[1431][NULL][NULL][0002], hein? Qui irait lancer\nune rumeur pareille?[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 65,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Garcon[SP]Soejima\nI[SP]don't[SP]know[SP]where[SP]it[SP]started,[SP]but[SP]there[SP]is[SP]a\nrumor[SP]circulating[SP]that[SP][1431][NULL][NULL][0006]our[SP]restaurant[SP]carries\na[SP]legendary[SP]gun[1431][NULL][NULL][0002].[SP]As[SP]if[SP]that[SP]were[SP]true...[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Garçon Soejima\nJ'ignore d'où ça vient, mais une rumeur dit\nque [1431][NULL][NULL][0006]notre restaurant vend un pistolet\nlégendaire[1431][NULL][NULL][0002]. Comme si c'était vrai...[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 66,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Employee\nI[SP]wonder[SP]if[SP]the[SP]rumor[SP]about[SP][1431][NULL][NULL][0006]the[SP]maze[SP]on[SP]the\nsecond[SP]floor[1431][NULL][NULL][0002][SP]is[SP]true...[SP]I[SP]hear[SP][1431][NULL][NULL][0006]there's[SP]good\nstuff[SP]up[SP]there[1431][NULL][NULL][0002],[SP]but[SP]I[SP]can't[SP]go[SP]on[SP]my[SP]own.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Employé\nEt si la rumeur du [1431][NULL][NULL][0006]labyrinthe au premier\nétage[1431][NULL][NULL][0002] était vraie... Il y aurait [1431][NULL][NULL][0006]de bonnes\nchoses là-haut[1431][NULL][NULL][0002], mais seul, je peux pas.[1106][1102][1103]"
+  },
+  {
+    "table": 4732532,
+    "index": 67,
+    "texte_orig": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Man\nWould[SP]you[SP]believe[SP]me[SP]if[SP]I[SP]said[SP][1431][NULL][NULL][0006]flowers[SP]can\ntalk[1431][NULL][NULL][0002]?[SP]Most[SP]people[SP]wouldn't.[SP]But[SP]there[SP]is\nsomeone[SP]in[SP]this[SP]park[SP]who[SP]speaks[SP]to[SP]flowers.[1106][1102][1103]",
+    "texte_fr": "[1205][NULL][121E][NULL][1431][NULL][NULL]\"Homme\nVous me croiriez si je disais que [1431][NULL][NULL][0006]les fleurs\nparlent[1431][NULL][NULL][0002]? La plupart, non. Mais dans ce\nparc, quelqu'un parle aux fleurs.[1106][1102][1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 1,
+    "texte_orig": "Quality[SP]and[SP]price[SP]are[SP]normal.\n[1103]",
+    "texte_fr": "Qualite et prix normaux.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 2,
+    "texte_orig": "Quality[SP]is[SP]good,[SP]but[SP]it's[SP]expensive.\n[1103]",
+    "texte_fr": "Bonne qualite, mais cher.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 3,
+    "texte_orig": "They're[SP]cheap,[SP]but[SP]low[SP]quality.\n[1103]",
+    "texte_fr": "Pas cher, mais mauvaise qualite.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 4,
+    "texte_orig": "Selection's[SP]good,[SP]but[SP]buyback[SP]price[SP]is[SP]low.\n[1103]",
+    "texte_fr": "Bon choix, mais rachat a bas prix.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 5,
+    "texte_orig": "Selection's[SP]bad,[SP]but[SP]buyback[SP]price[SP]is[SP]high.\n[1103]",
+    "texte_fr": "Peu de choix, mais bon rachat.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 6,
+    "texte_orig": "Hard[SP]to[SP]win,[SP]but[SP]prizes[SP]are[SP]good.\n[1103]",
+    "texte_fr": "Dur a gagner, mais bons lots.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 7,
+    "texte_orig": "Very[SP]hard[SP]to[SP]win,[SP]but[SP]prizes[SP]are[SP]great.\n[1103]",
+    "texte_fr": "Tres dur a gagner, mais super lots.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 8,
+    "texte_orig": "Easy[SP]to[SP]win,[SP]but[SP]prizes[SP]are[SP]boring.\n[1103]",
+    "texte_fr": "Facile a gagner, mais lots nuls.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 9,
+    "texte_orig": "It's[SP]easy[SP]to[SP]win[SP]at[SP]poker.\n[1103]",
+    "texte_fr": "On gagne facilement au poker.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 10,
+    "texte_orig": "It's[SP]easy[SP]to[SP]win[SP]the[SP]slots.\n[1103]",
+    "texte_fr": "Les machines a sous rapportent.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 11,
+    "texte_orig": "The[SP]payout[SP]at[SP]blackjack[SP]is[SP]high.\n[1103]",
+    "texte_fr": "Le blackjack rapporte gros.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 12,
+    "texte_orig": "Count[SP]is[SP]trying[SP]to[SP]raise[SP]the[SP]price.\n[1103]",
+    "texte_fr": "Le Comte veut monter le prix.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 13,
+    "texte_orig": "Dealer[SP]is[SP]at[SP]the[SP]abandoned[SP]factory.\n[1103]",
+    "texte_fr": "Le vendeur est a l'usine.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 14,
+    "texte_orig": "It[SP]was[SP]stolen[SP]by[SP]demons.\n[1103]",
+    "texte_fr": "Des demons l'ont volee.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 15,
+    "texte_orig": "It[SP]has[SP]already[SP]been[SP]sold.\n[1103]",
+    "texte_fr": "Elle est deja vendue.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 16,
+    "texte_orig": "The[SP]Count[SP]gave[SP]it[SP]as[SP]a[SP]gift.\n[1103]",
+    "texte_fr": "Le Comte l'a offerte.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 17,
+    "texte_orig": "A[SP]legendary[SP]weapon[SP]is[SP]for[SP]sale.\n[1103]",
+    "texte_fr": "Arme legendaire en vente.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 18,
+    "texte_orig": "It[SP]was[SP]seen[SP]at[SP]Sevens.\n[1103]",
+    "texte_fr": "Vu a Seven Sisters.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 19,
+    "texte_orig": "It[SP]was[SP]seen[SP]at[SP]Kasugayama[SP]High.\n[1103]",
+    "texte_fr": "Vu au Lycee Kasu.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 20,
+    "texte_orig": "It[SP]was[SP]seen[SP]at[SP]the[SP]abandoned[SP]factory.\n[1103]",
+    "texte_fr": "Vu a l'usine abandonnee.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 21,
+    "texte_orig": "It[SP]was[SP]seen[SP]at[SP]Aoba[SP]Park.\n[1103]",
+    "texte_fr": "Vu au parc Aoba.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 22,
+    "texte_orig": "It[SP]was[SP]seen[SP]at[SP]Mt.[SP]Iwato.\n[1103]",
+    "texte_fr": "Vu au Mt Iwato.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 23,
+    "texte_orig": "It[SP]was[SP]seen[SP]at[SP]Mt.[SP]Katatsumuri.\n[1103]",
+    "texte_fr": "Vu au Mt Katatsumuri.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 24,
+    "texte_orig": "It's[SP]for[SP]sale[SP]at[SP]Giga[SP]Macho.\n[1103]",
+    "texte_fr": "En vente chez Giga Macho.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 25,
+    "texte_orig": "She[SP]sells[SP]real[SP]weapons.\n[1103]",
+    "texte_fr": "Elle vend de vraies armes.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 26,
+    "texte_orig": "The[SP]principal's[SP]statue[SP]at[SP]Sevens[SP]walks.\n[1103]",
+    "texte_fr": "La statue du proviseur marche.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 27,
+    "texte_orig": "Zodiac's[SP]second[SP]floor[SP]is[SP]a[SP]huge[SP]maze.\n[1103]",
+    "texte_fr": "Un labyrinthe a l'etage du Zodiac.\n[1103]"
+  },
+  {
+    "table": 4757264,
+    "index": 28,
+    "texte_orig": "The[SP]flowers[SP]at[SP]Aoba[SP]Park[SP]can[SP]talk.\n[1103]",
+    "texte_fr": "Les fleurs du parc Aoba parlent.\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 1,
+    "texte_orig": "You[SP]can[SP]buy[SP]weapons[SP]at[SP]Time[SP]Castle.\n[1103]",
+    "texte_fr": "On vend des armes a Time Castle.\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 2,
+    "texte_orig": "You[SP]can[SP]buy[SP]weapons[SP]at[SP]Tony's[SP]Shop.\n[1103]",
+    "texte_fr": "On vend des armes chez Tony.\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 3,
+    "texte_orig": "Clair[SP]de[SP]Lune[SP]sells[SP]weapons?\n[1103]",
+    "texte_fr": "Clair de Lune vend des armes?\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 4,
+    "texte_orig": "You[SP]can[SP]buy[SP]weapons[SP]at[SP]Jolly[SP]Roger.\n[1103]",
+    "texte_fr": "On vend des armes au Jolly Roger.\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 5,
+    "texte_orig": "Rosa[SP]Candida[SP]in[SP]Rengedai[SP]sells[SP]armor?\n[1103]",
+    "texte_fr": "Rosa Candida (Rengedai): armures?\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 6,
+    "texte_orig": "You[SP]can[SP]buy[SP]armor[SP]at[SP]Anima[SP]Mundi.\n[1103]",
+    "texte_fr": "Anima Mundi vend des armures.\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 7,
+    "texte_orig": "Rosa[SP]Candida[SP]in[SP]Aoba[SP]sells[SP]armor?\n[1103]",
+    "texte_fr": "Rosa Candida (Aoba): armures?\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 8,
+    "texte_orig": "You[SP]can[SP]buy[SP]armor[SP]at[SP]London[SP]Clothier.\n[1103]",
+    "texte_fr": "London Clothier vend des armures.\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 9,
+    "texte_orig": "You[SP]can[SP]win[SP]weapons[SP]in[SP]the[SP]sweepstakes.\n[1103]",
+    "texte_fr": "Des armes a gagner aux concours.\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 10,
+    "texte_orig": "There's[SP]a[SP]casino[SP]at[SP]Mu.\n[1103]",
+    "texte_fr": "Il y a un casino au Mu.\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 11,
+    "texte_orig": "Shiraishi[SP]Ramen[SP]has[SP]a[SP]legendary[SP]weapon!\n[1103]",
+    "texte_fr": "Arme legendaire: Shiraishi Ramen!\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 13,
+    "texte_orig": "Clair[SP]de[SP]Lune[SP]has[SP]a[SP]legendary[SP]weapon!\n[1103]",
+    "texte_fr": "Arme legendaire: Clair de Lune!\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 14,
+    "texte_orig": "Does[SP]Time[SP]Castle[SP]have[SP]a[SP]legendary[SP]weapon?\n[1103]",
+    "texte_fr": "Arme legendaire: Time Castle?\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 16,
+    "texte_orig": "Hanako[SP]has[SP]been[SP]sighted!\n[1103]",
+    "texte_fr": "On a vu Hanako!\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 17,
+    "texte_orig": "Bukimi[SP]has[SP]been[SP]sighted!\n[1103]",
+    "texte_fr": "On a vu Bukimi!\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 18,
+    "texte_orig": "The[SP]Dresser[SP]Hag[SP]has[SP]been[SP]sighted!\n[1103]",
+    "texte_fr": "On a vu la Megere a Commode!\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 19,
+    "texte_orig": "An[SP]idol's[SP]ghost[SP]has[SP]been[SP]sighted!\n[1103]",
+    "texte_fr": "On a vu le fantome d'une idole!\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 20,
+    "texte_orig": "A[SP]Cursed[SP]Taxi[SP]has[SP]been[SP]sighted!\n[1103]",
+    "texte_fr": "On a vu un Taxi Maudit!\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 21,
+    "texte_orig": "A[SP]Cursed[SP]Escort[SP]has[SP]been[SP]sighted!\n[1103]",
+    "texte_fr": "On a vu une Escorte Maudite!\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 22,
+    "texte_orig": "Kuchisake-onna[SP]has[SP]been[SP]sighted!\n[1103]",
+    "texte_fr": "On a vu Kuchisake-onna!\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 23,
+    "texte_orig": "The[SP]Jumping[SP]Geezer[SP]has[SP]been[SP]sighted!\n[1103]",
+    "texte_fr": "On a vu le Vieux Sauteur!\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 25,
+    "texte_orig": "There's[SP]a[SP]secret[SP]CD.\n[1103]",
+    "texte_fr": "Il existe un CD secret.\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 26,
+    "texte_orig": "The[SP]ramen[SP]shop[SP]owner[SP]is[SP]an[SP]ex-spy.\n[1103]",
+    "texte_fr": "La patronne des ramen: ex-espionne.\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 28,
+    "texte_orig": "Zodiac's[SP]second[SP]floor...\n[1103]",
+    "texte_fr": "L'etage du Zodiac...\n[1103]"
+  },
+  {
+    "table": 4759332,
+    "index": 29,
+    "texte_orig": "Flowers[SP]can[SP]talk.\n[1103]",
+    "texte_fr": "Les fleurs parlent.\n[1103]"
+  }
+]

@@ -33,6 +33,7 @@ dans Obsidian comme sur GitHub, et la vue graphe relie toutes les notes. Le doss
 | `TM_EVE.BNP` | Réponses des démons (Contacts) | `TM_EVE.json` |
 | `CD_SHOP.BNP` | Boutique de CD | `CD_SHOP.json` |
 | `EBOOT.BIN` | Menus, noms, descriptions | `EBOOT_decoupe/` |
+| `EBOOT.BIN` | Rumeurs, fouille | `EBOOT_tables.json` |
 | `q00.bin` | Climax Theater | `climax_theater/` *(prévu avec les DLC)* |
 | `movie/*.pmf` | Cinématiques (19 vidéos) | `cinematiques/` (sous-titres incrustés) |
 
