@@ -5428,5 +5428,29 @@
     "texte_orig": "Let's[SP]retrieve[SP]the[SP]skull[SP]there[SP]before[SP]we\nventure[SP]in[SP]here.",
     "nom_fr": "Jun",
     "texte_fr": "Prenons le crâne là-bas avant d'entrer\nici."
+  },
+  {
+    "id": 362,
+    "message": true,
+    "offset": 455444,
+    "taille": 101,
+    "texte_orig": "Should[SP]we[SP]search[SP]through[SP]here?\n[1208][0002][1432][NULL][NULL][0014]Yeah,[SP]let's[SP]check[SP]it[SP]out.[1432][NULL][NULL][0014]\n[1432][NULL][NULL][0014]No,[SP]this[SP]isn't[SP]the[SP]place.[1432][NULL][NULL][0014]\n",
+    "texte_fr": "On fouille ici?[SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP]\n[1208][0002][1432][NULL][NULL][0014]Oui, allons voir.[1432][NULL][NULL][0014]\n[1432][NULL][NULL][0014]Non, ce n'est pas ici.[1432][NULL][NULL][0014]\n"
+  },
+  {
+    "id": 363,
+    "message": true,
+    "offset": 458316,
+    "taille": 101,
+    "texte_orig": "Should[SP]we[SP]search[SP]through[SP]here?\n[1208][0002][1432][NULL][NULL][0014]Yeah,[SP]let's[SP]check[SP]it[SP]out.[1432][NULL][NULL][0014]\n[1432][NULL][NULL][0014]No,[SP]this[SP]isn't[SP]the[SP]place.[1432][NULL][NULL][0014]\n",
+    "texte_fr": "On fouille ici?[SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP]\n[1208][0002][1432][NULL][NULL][0014]Oui, allons voir.[1432][NULL][NULL][0014]\n[1432][NULL][NULL][0014]Non, ce n'est pas ici.[1432][NULL][NULL][0014]\n"
+  },
+  {
+    "id": 364,
+    "message": true,
+    "offset": 458826,
+    "taille": 139,
+    "texte_orig": "[1431][NULL][NULL][0011]Ulala[SP]Serizawa\nMaya's[SP]friend[SP]who[SP]works[SP]at[SP]a[SP]lingerie[SP]company.\nA[SP]quick-tempered[SP]beauty[SP]who's[SP]frustrated[SP]by\nher[SP]bad[SP]luck[SP]with[SP]men...[1431][NULL][NULL][0002]\n",
+    "texte_fr": "[1431][NULL][NULL][0011]Ulala Serizawa\nAmie de Maya, employée dans la lingerie.\nUne beauté au sang chaud, frustrée par\nsa malchance avec les hommes...[1431][NULL][NULL][0002]\n"
   }
 ]

@@ -159,3 +159,22 @@ def test_un_texte_trop_long_ne_deborde_pas(tmp_path, encodeur):
     encodeur(str(source), str(carte), log_fn=None, out_path=str(sortie))
 
     assert len(sortie.read_bytes()) == len(source.read_bytes())
+
+
+def test_bnp_message_sans_nom(tmp_path):
+    """Menus et profils des MMAP : texte sans nom, réécrit sur place."""
+    from p2is.core.text import text_to_bytes
+    en, fr = ">[SP]Ride[SP]the[SP]car?\n[1208][0002]Yes\nNo\n", "> Monter?\n[1208][0002]Oui\nNon\n"
+    corps = text_to_bytes(en)
+    source = tmp_path / "source.BNP"
+    source.write_bytes(b"\x00" * 16 + corps + b"\x09\x11" + b"\x00" * 16)
+    js = tmp_path / "trad.json"
+    js.write_text(json.dumps([{"message": True, "offset": 16, "taille": len(corps) // 2,
+                               "texte_orig": en, "texte_fr": fr}]), encoding="utf-8")
+    sortie = tmp_path / "sortie.BNP"
+    encode_bnp_from_json(str(source), str(js), lambda *a: None, out_path=str(sortie))
+    d = sortie.read_bytes()
+    assert len(d) == source.stat().st_size
+    assert d[:16] == b"\x00" * 16 and d[16 + len(corps):] == source.read_bytes()[16 + len(corps):]
+    assert text_to_bytes("Monter?") in d
+    assert text_to_bytes("Yes") not in d

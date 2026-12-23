@@ -34,6 +34,17 @@ COPIE = 400  # octets : en dessous, on encode une copie exacte de l'image préc�
 QP_GRANDE, QP_PETITE = 12, 40
 
 
+# Le jeu étale la vidéo sur la largeur de l'écran (480x272) et coupe ce qui dépasse
+# en haut et en bas : sur 320x240, seules les 181 lignes du milieu sont visibles.
+ECRAN_L, ECRAN_H = 480, 272
+
+
+def marge_basse(largeur: int, hauteur: int) -> int:
+    """Distance entre le bas de l'image et le bas du texte, pour qu'il reste à l'écran."""
+    coupe = max(0, hauteur - largeur * ECRAN_H // ECRAN_L)
+    return (coupe + 1) // 2 + hauteur // 24
+
+
 def _ts(t: float) -> str:
     h, r = divmod(t, 3600)
     m, s = divmod(r, 60)
@@ -48,7 +59,7 @@ def ecrire_ass(subs, chemin, largeur, hauteur):
         "[V4+ Styles]",
         "Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, "
         "BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV",
-        f"Style: Default,Arial,{taille},&H00FFFFFF,&H00000000,&H80000000,-1,1,1.5,0.5,2,8,8,{hauteur // 24}",
+        f"Style: Default,Arial,{taille},&H00FFFFFF,&H00000000,&H80000000,-1,1,1.5,0.5,2,8,8,{marge_basse(largeur, hauteur)}",
         "", "[Events]", "Format: Layer, Start, End, Style, Text",
     ]
     for s in subs:

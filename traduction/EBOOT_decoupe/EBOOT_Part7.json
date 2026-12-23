@@ -773,7 +773,7 @@
         "data_size": 34,
         "slot_size": 34,
         "texte_orig": "Used[SP]Record[SP]Store",
-        "texte_fr": "Record[SP]Store"
+        "texte_fr": "Disquaire"
     },
     {
         "id": 6097,
@@ -1413,7 +1413,7 @@
         "data_size": 14,
         "slot_size": 14,
         "texte_orig": "Library",
-        "texte_fr": "Librair"
+        "texte_fr": "Biblio<0004>"
     },
     {
         "id": 6177,
@@ -1421,7 +1421,7 @@
         "data_size": 28,
         "slot_size": 28,
         "texte_orig": "3<4[SP]Manga[SP]Club",
-        "texte_fr": "3-4[SP]Club[SP]Manga"
+        "texte_fr": "3-4 Club Manga"
     },
     {
         "id": 6178,
@@ -1429,7 +1429,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "3<2[SP]Film[SP]Club",
-        "texte_fr": "3-2[SP]Ciné-club"
+        "texte_fr": "3-2 Club Film"
     },
     {
         "id": 6179,
@@ -1453,7 +1453,7 @@
         "data_size": 36,
         "slot_size": 36,
         "texte_orig": "2<3[SP]Astronomy[SP]Club",
-        "texte_fr": "2-3[SP]Club[SP]Astro"
+        "texte_fr": "2-3 Club Astro"
     },
     {
         "id": 6182,
@@ -1461,7 +1461,7 @@
         "data_size": 34,
         "slot_size": 34,
         "texte_orig": "2<2[SP]Haunted[SP]House",
-        "texte_fr": "2-2[SP]Maison[SP]Hantée"
+        "texte_fr": "2-2 Maison Hantée"
     },
     {
         "id": 6183,
@@ -1485,7 +1485,7 @@
         "data_size": 36,
         "slot_size": 36,
         "texte_orig": "Photo[SP]Club[SP]Gallery",
-        "texte_fr": "Club[SP]Gallery"
+        "texte_fr": "Galerie Club Photo"
     },
     {
         "id": 6186,
@@ -1637,7 +1637,7 @@
         "data_size": 32,
         "slot_size": 32,
         "texte_orig": "Home[SP]Goods[SP]Store",
-        "texte_fr": "Goods[SP]Store"
+        "texte_fr": "Articles Maison"
     },
     {
         "id": 6205,
@@ -2309,7 +2309,7 @@
         "data_size": 12,
         "slot_size": 12,
         "texte_orig": "Cancel",
-        "texte_fr": "Annul."
+        "texte_fr": "Annul<0004>"
     },
     {
         "id": 6289,
@@ -2389,7 +2389,7 @@
         "data_size": 18,
         "slot_size": 18,
         "texte_orig": "SP[SP]Damage",
-        "texte_fr": "Damage"
+        "texte_fr": "Dégâts SP"
     },
     {
         "id": 6299,
@@ -2413,7 +2413,7 @@
         "data_size": 8,
         "slot_size": 8,
         "texte_orig": "Door",
-        "texte_fr": "Port"
+        "texte_fr": "Pte"
     },
     {
         "id": 6302,
@@ -2437,7 +2437,7 @@
         "data_size": 18,
         "slot_size": 18,
         "texte_orig": "HP[SP]Damage",
-        "texte_fr": "Damage"
+        "texte_fr": "Dégâts HP"
     },
     {
         "id": 6305,
@@ -2565,7 +2565,7 @@
         "data_size": 42,
         "slot_size": 42,
         "texte_orig": "Confirm[SP]your[SP]request<0004>",
-        "texte_fr": "your[SP]request<0004>"
+        "texte_fr": "Confirmer la demande<0004>"
     },
     {
         "id": 6321,
@@ -2573,7 +2573,7 @@
         "data_size": 58,
         "slot_size": 58,
         "texte_orig": "Choose[SP]which[SP]rumor[SP]to[SP]spread<0004>",
-        "texte_fr": "Choose[SP]which[SP]rumor[SP]t"
+        "texte_fr": "Choisir la rumeur à répandre<0004>"
     },
     {
         "id": 6322,
@@ -2789,7 +2789,7 @@
         "data_size": 32,
         "slot_size": 32,
         "texte_orig": "Redeem[SP]for[SP]armor",
-        "texte_fr": "Échanger[SP]:[SP]armur"
+        "texte_fr": "Échanger: armure"
     },
     {
         "id": 6349,
@@ -2901,7 +2901,7 @@
         "data_size": 40,
         "slot_size": 40,
         "texte_orig": "Select[SP]a[SP]Skill[SP]Card<0004>",
-        "texte_fr": "Choisir[SP]carte[SP]compé<0004>"
+        "texte_fr": "Choisir une carte<0004>"
     },
     {
         "id": 6363,
@@ -3141,7 +3141,7 @@
         "data_size": 28,
         "slot_size": 28,
         "texte_orig": "Now[SP]playing<0006>[SP]'",
-        "texte_fr": "playing<0006>[SP]'"
+        "texte_fr": "Lecture<0006> '"
     },
     {
         "id": 6393,
@@ -3245,7 +3245,7 @@
         "data_size": 10,
         "slot_size": 10,
         "texte_orig": "Agree",
-        "texte_fr": "Accep"
+        "texte_fr": "OK"
     },
     {
         "id": 6406,
@@ -3253,7 +3253,7 @@
         "data_size": 56,
         "slot_size": 56,
         "texte_orig": "Do[SP]you[SP]agree[SP]to[SP]these[SP]terms<0008>",
-        "texte_fr": "Acceptez-vous[SP]ces[SP]condition<0008>"
+        "texte_fr": "Acceptez-vous ceci<0008>"
     },
     {
         "id": 6407,
@@ -3261,7 +3261,7 @@
         "data_size": 82,
         "slot_size": 82,
         "texte_orig": "command[SP]menu[SP]to[SP]end[SP]the[SP]quest[SP]right[SP]away<0004>",
-        "texte_fr": "du menu de commande pour quitter la quêt<0004>"
+        "texte_fr": "du menu pour quitter la quête<0004>"
     },
     {
         "id": 6408,
@@ -3269,7 +3269,7 @@
         "data_size": 92,
         "slot_size": 92,
         "texte_orig": "Select[SP](Abandon([SP]from[SP]the[SP](System([SP]menu[SP]in[SP]the",
-        "texte_fr": "Sélectionnez \"Abandonner\" dans le menu (Systèm"
+        "texte_fr": "Choisissez \"Abandonner\" dans \"Système\""
     },
     {
         "id": 6409,
@@ -3317,7 +3317,7 @@
         "data_size": 68,
         "slot_size": 68,
         "texte_orig": "will[SP]be[SP]retained[SP]in[SP]the[SP]main[SP]game<0004>",
-        "texte_fr": "seront conservées dans le jeu pri<0004>"
+        "texte_fr": "sont conservés dans le jeu<0004>"
     },
     {
         "id": 6415,
@@ -3349,7 +3349,7 @@
         "data_size": 202,
         "slot_size": 202,
         "texte_orig": "Upon[SP]receiving[SP]a[SP]request[SP]from[SP]Nameless<0003>[SP]the[SP]Velvet<FF03>Room&s[SP]pianist<0003>[SP]the[SP]party[SP]goes[SP]to[SP]Karukozaka[SP]High<0004>",
-        "texte_fr": "À la demande de Nameless<0003>[SP]pianiste de la Velvet<FF03>Room<0003>[SP]l'équipe se rend au lycée Karuko<0004>"
+        "texte_fr": "À la demande de Nameless<0003> pianiste de la Velvet<FF03>Room<0003> l'équipe va au lycée Karukozaka<0004>"
     },
     {
         "id": 6419,
@@ -3485,7 +3485,7 @@
         "data_size": 22,
         "slot_size": 22,
         "texte_orig": "Random[SP]loop",
-        "texte_fr": "Lecture[SP]alé"
+        "texte_fr": "Aléatoire"
     },
     {
         "id": 6436,
@@ -3917,7 +3917,7 @@
         "data_size": 38,
         "slot_size": 38,
         "texte_orig": "Ginko&s[SP]Theme[SP])Sad*",
-        "texte_fr": "Thème[SP]Ginko[SP](Tr.)"
+        "texte_fr": "Thème Ginko (Tr.)"
     },
     {
         "id": 6490,
@@ -4085,7 +4085,7 @@
         "data_size": 40,
         "slot_size": 40,
         "texte_orig": "Yukino&s[SP]Theme[SP])Sad*",
-        "texte_fr": "Thème[SP]Yukino[SP](Tr.)"
+        "texte_fr": "Thème Yukino (Tr.)"
     },
     {
         "id": 6511,
@@ -4117,7 +4117,7 @@
         "data_size": 36,
         "slot_size": 36,
         "texte_orig": "Maya&s[SP]Theme[SP])Sad*",
-        "texte_fr": "Thème[SP]Maya[SP](Tr.)"
+        "texte_fr": "Thème Maya (Tr.)"
     },
     {
         "id": 6515,

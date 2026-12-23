@@ -133,7 +133,7 @@
         "data_size": 146,
         "slot_size": 146,
         "texte_orig": "A[SP]crystal[SP]skull[SP]King[SP]Leo[SP]had<0004>[SP]It&s[SP]an<FF03>OOPart[SP]that[SP]collects[SP]Ideal[SP]energy<0004><FF03>",
-        "texte_fr": "Un crâne de cristal que détenait le Roi Lion<0004><FF03>Il est chargé d'une chale<0004><FF03>"
+        "texte_fr": "Crâne de cristal du Roi Lion<0004> OOPart<FF03>qui recueille l'énergie Idéale<0004><FF03>"
     },
     {
         "id": 3017,
@@ -189,7 +189,7 @@
         "data_size": 16,
         "slot_size": 16,
         "texte_orig": "All[SP]Card",
-        "texte_fr": "Carte[SP]Vi"
+        "texte_fr": "Tout"
     },
     {
         "id": 3024,
@@ -389,7 +389,7 @@
         "data_size": 28,
         "slot_size": 28,
         "texte_orig": "Holylight[SP]Card",
-        "texte_fr": "Carte[SP]Ste-Lumi"
+        "texte_fr": "Carte Sacrée"
     },
     {
         "id": 3049,
@@ -397,7 +397,7 @@
         "data_size": 22,
         "slot_size": 22,
         "texte_orig": "Recarm[SP]Card",
-        "texte_fr": "Cart Recram"
+        "texte_fr": "C<0004> Recarm"
     },
     {
         "id": 3050,
@@ -437,7 +437,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Blessing[SP]Card",
-        "texte_fr": "Carte[SP]Bénédic"
+        "texte_fr": "Carte Bénie"
     },
     {
         "id": 3055,
@@ -485,7 +485,7 @@
         "data_size": 24,
         "slot_size": 24,
         "texte_orig": "Nuclear[SP]Card",
-        "texte_fr": "Cart Atomiqe"
+        "texte_fr": "Carte Nuclé<0004>"
     },
     {
         "id": 3061,
@@ -509,7 +509,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Pressure[SP]Card",
-        "texte_fr": "Carte[SP]Pressio"
+        "texte_fr": "Carte Press<0004>"
     },
     {
         "id": 3064,
@@ -533,7 +533,7 @@
         "data_size": 30,
         "slot_size": 30,
         "texte_orig": "Wavelength[SP]Card",
-        "texte_fr": "Carte[SP]Fréquence"
+        "texte_fr": "Carte Onde"
     },
     {
         "id": 3067,
@@ -557,7 +557,7 @@
         "data_size": 28,
         "slot_size": 28,
         "texte_orig": "Scorching[SP]Card",
-        "texte_fr": "Carte[SP]Fournais"
+        "texte_fr": "Carte Brasier"
     },
     {
         "id": 3070,
@@ -629,7 +629,7 @@
         "data_size": 20,
         "slot_size": 20,
         "texte_orig": "Quake[SP]Card",
-        "texte_fr": "Carte[SP]Séis"
+        "texte_fr": "C<0004> Séisme"
     },
     {
         "id": 3079,
@@ -677,7 +677,7 @@
         "data_size": 18,
         "slot_size": 18,
         "texte_orig": "Gale[SP]Card",
-        "texte_fr": "Carte[SP]Bou"
+        "texte_fr": "C<0004> Vent"
     },
     {
         "id": 3085,
@@ -885,7 +885,7 @@
         "data_size": 24,
         "slot_size": 24,
         "texte_orig": "Crimson[SP]Wing",
-        "texte_fr": "Aile[SP]Cramois"
+        "texte_fr": "Aile Pourpre"
     },
     {
         "id": 3111,
@@ -949,7 +949,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Rune[SP]Monument",
-        "texte_fr": "Monument[SP]Runi"
+        "texte_fr": "Stèle Runes"
     },
     {
         "id": 3119,
@@ -1133,7 +1133,7 @@
         "data_size": 12,
         "slot_size": 12,
         "texte_orig": "Lovers",
-        "texte_fr": "Amourx"
+        "texte_fr": "Amants"
     },
     {
         "id": 3142,
@@ -1149,7 +1149,7 @@
         "data_size": 14,
         "slot_size": 14,
         "texte_orig": "Emperor",
-        "texte_fr": "Empreur"
+        "texte_fr": "Empr<0004>"
     },
     {
         "id": 3144,
@@ -1157,7 +1157,7 @@
         "data_size": 14,
         "slot_size": 14,
         "texte_orig": "Empress",
-        "texte_fr": "Impratr"
+        "texte_fr": "Impér<0004>"
     },
     {
         "id": 3145,
@@ -2317,7 +2317,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Cursed[SP]Escort",
-        "texte_fr": "Escorte[SP]Maudi"
+        "texte_fr": "Esc<0004> Maudite"
     },
     {
         "id": 3290,
@@ -2365,7 +2365,7 @@
         "data_size": 30,
         "slot_size": 30,
         "texte_orig": "Aquarius[SP]Mask[SP]3",
-        "texte_fr": "Verseau[SP]Masque[SP]"
+        "texte_fr": "Masq<0004> Verseau 3"
     },
     {
         "id": 3296,
@@ -2373,7 +2373,7 @@
         "data_size": 30,
         "slot_size": 30,
         "texte_orig": "Aquarius[SP]Mask[SP]2",
-        "texte_fr": "Verseau[SP]Masque[SP]"
+        "texte_fr": "Masq<0004> Verseau 2"
     },
     {
         "id": 3297,
@@ -2381,7 +2381,7 @@
         "data_size": 30,
         "slot_size": 30,
         "texte_orig": "Aquarius[SP]Mask[SP]1",
-        "texte_fr": "Verseau[SP]Masque[SP]"
+        "texte_fr": "Masq<0004> Verseau 1"
     },
     {
         "id": 3298,
@@ -2389,7 +2389,7 @@
         "data_size": 36,
         "slot_size": 36,
         "texte_orig": "Aquarius[SP]Mask[SP]Real",
-        "texte_fr": "Verseau[SP]Masque[SP]Rea"
+        "texte_fr": "Masq<0004> Verseau Réel"
     },
     {
         "id": 3299,
@@ -2397,7 +2397,7 @@
         "data_size": 28,
         "slot_size": 28,
         "texte_orig": "Scorpio[SP]Mask[SP]3",
-        "texte_fr": "Scorpion[SP]Masqu"
+        "texte_fr": "M<0004> Scorpion 3"
     },
     {
         "id": 3300,
@@ -2405,7 +2405,7 @@
         "data_size": 28,
         "slot_size": 28,
         "texte_orig": "Scorpio[SP]Mask[SP]2",
-        "texte_fr": "Scorpion[SP]Masqu"
+        "texte_fr": "M<0004> Scorpion 2"
     },
     {
         "id": 3301,
@@ -2413,7 +2413,7 @@
         "data_size": 28,
         "slot_size": 28,
         "texte_orig": "Scorpio[SP]Mask[SP]1",
-        "texte_fr": "Scorpion[SP]Masqu"
+        "texte_fr": "M<0004> Scorpion 1"
     },
     {
         "id": 3302,
@@ -2421,7 +2421,7 @@
         "data_size": 34,
         "slot_size": 34,
         "texte_orig": "Scorpio[SP]Mask[SP]Real",
-        "texte_fr": "Scorpion[SP]Masque[SP]R"
+        "texte_fr": "M<0004> Scorpion Réel"
     },
     {
         "id": 3303,
@@ -2429,7 +2429,7 @@
         "data_size": 20,
         "slot_size": 20,
         "texte_orig": "Leo[SP]Mask[SP]3",
-        "texte_fr": "Lion[SP]Masqu"
+        "texte_fr": "M<0004> Lion 3"
     },
     {
         "id": 3304,
@@ -2437,7 +2437,7 @@
         "data_size": 20,
         "slot_size": 20,
         "texte_orig": "Leo[SP]Mask[SP]2",
-        "texte_fr": "Lion[SP]Masqu"
+        "texte_fr": "M<0004> Lion 2"
     },
     {
         "id": 3305,
@@ -2445,7 +2445,7 @@
         "data_size": 20,
         "slot_size": 20,
         "texte_orig": "Leo[SP]Mask[SP]1",
-        "texte_fr": "Lion[SP]Masqu"
+        "texte_fr": "M<0004> Lion 1"
     },
     {
         "id": 3306,
@@ -2453,7 +2453,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Leo[SP]Mask[SP]Real",
-        "texte_fr": "Lion[SP]Masque[SP]R"
+        "texte_fr": "M<0004> Lion Réel"
     },
     {
         "id": 3307,
@@ -2461,7 +2461,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Taurus[SP]Mask[SP]3",
-        "texte_fr": "Taureau[SP]Masqu"
+        "texte_fr": "M<0004> Taureau 3"
     },
     {
         "id": 3308,
@@ -2469,7 +2469,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Taurus[SP]Mask[SP]2",
-        "texte_fr": "Taureau[SP]Masqu"
+        "texte_fr": "M<0004> Taureau 2"
     },
     {
         "id": 3309,
@@ -2477,7 +2477,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Taurus[SP]Mask[SP]1",
-        "texte_fr": "Taureau[SP]Masqu"
+        "texte_fr": "M<0004> Taureau 1"
     },
     {
         "id": 3310,
@@ -2485,7 +2485,7 @@
         "data_size": 32,
         "slot_size": 32,
         "texte_orig": "Taurus[SP]Mask[SP]Real",
-        "texte_fr": "Taureau[SP]Masque[SP]R"
+        "texte_fr": "M<0004> Taureau Réel"
     },
     {
         "id": 3311,
@@ -4533,7 +4533,7 @@
         "data_size": 26,
         "slot_size": 26,
         "texte_orig": "Prince[SP]Taurus",
-        "texte_fr": "Prince[SP]Taurea"
+        "texte_fr": "Pce<0004> Taureau"
     },
     {
         "id": 3567,
@@ -4573,7 +4573,7 @@
         "data_size": 126,
         "slot_size": 126,
         "texte_orig": "One[SP]of[SP]the[SP]Seven[SP]Lucky[SP]Gods[SP]who<FF03>brings[SP]good[SP]luck[SP]to[SP]fishermen<0004><FF03>",
-        "texte_fr": "L'un[SP]des[SP]Sept[SP]Dieux[SP]du[SP]Bonheur<0004>[SP]Il[SP]apporte<FF03>la[SP]chance[SP]aux[SP]pêch<0004><FF03>"
+        "texte_fr": "Un des Sept Dieux du Bonheur<0004><FF03>Il porte chance aux pêcheurs<0004><FF03>"
     },
     {
         "id": 3572,
@@ -4589,7 +4589,7 @@
         "data_size": 130,
         "slot_size": 130,
         "texte_orig": "Hero[SP]of[SP]Celtic[SP]lore[SP]whose[SP]battle<FF03>rage[SP]gives[SP]him[SP]monstrous[SP]power<0004><FF03>",
-        "texte_fr": "Hero[SP]of[SP]Celte[SP]lore[SP]whose[SP]battle<FF03>rage[SP]gives[SP]him[SP]monstrous[SP]power<0004><FF03>"
+        "texte_fr": "Héros celte dont la rage au combat<FF03>décuple la force<0004><FF03>"
     },
     {
         "id": 3574,
@@ -4621,7 +4621,7 @@
         "data_size": 54,
         "slot_size": 54,
         "texte_orig": "God[SP]of[SP]wine[SP]in[SP]Roman[SP]lore<0004><FF03>",
-        "texte_fr": "Dieu[SP]du[SP]vin[SP]dans[SP]la[SP]mytho<0004><FF03>"
+        "texte_fr": "Dieu romain du vin<0004><FF03>"
     },
     {
         "id": 3578,
@@ -4861,7 +4861,7 @@
         "data_size": 46,
         "slot_size": 46,
         "texte_orig": "Sun[SP]god[SP]of[SP]Roman[SP]lore<0004><FF03>",
-        "texte_fr": "Sun[SP]dieu[SP]of[SP]Roman[SP]lor<0004><FF03>"
+        "texte_fr": "Dieu romain du soleil<0004><FF03>"
     },
     {
         "id": 3608,
@@ -4885,7 +4885,7 @@
         "data_size": 126,
         "slot_size": 126,
         "texte_orig": "Beautiful[SP]Zoroastrian[SP]demoness<FF03>associated[SP]with[SP]shooting[SP]stars<0004><FF03>",
-        "texte_fr": "Beautiful[SP]Zoroastrian[SP]démone<FF03>associated[SP]with[SP]shooting[SP]stars<0004><FF03>"
+        "texte_fr": "Belle démone zoroastrienne<FF03>liée aux étoiles filantes<0004><FF03>"
     },
     {
         "id": 3611,
@@ -4909,7 +4909,7 @@
         "data_size": 136,
         "slot_size": 136,
         "texte_orig": "One[SP]of[SP]the[SP]twelve[SP]gods[SP]of[SP]Olympus<0004><FF03>Goddess[SP]of[SP]hunting[SP]and[SP]the[SP]moon<0004><FF03>",
-        "texte_fr": "L'un[SP]des[SP]douze[SP]dieux[SP]de[SP]l'Olympe<0004><FF03>Déesse[SP]de[SP]la[SP]chasse[SP]et[SP]de[SP]la[SP]lun<0004><FF03>"
+        "texte_fr": "Une des douze dieux de l'Olympe<0004><FF03>Déesse de la chasse et la lune<0004><FF03>"
     },
     {
         "id": 3614,
@@ -4925,7 +4925,7 @@
         "data_size": 62,
         "slot_size": 62,
         "texte_orig": "Moon[SP]god[SP]of[SP]Mesopotamian[SP]lore<0004><FF03>",
-        "texte_fr": "Moon[SP]dieu[SP]of[SP]Mesopotamian[SP]lor<0004><FF03>"
+        "texte_fr": "Dieu lune de Mésopotamie<0004><FF03>"
     },
     {
         "id": 3616,
@@ -5061,7 +5061,7 @@
         "data_size": 94,
         "slot_size": 94,
         "texte_orig": "Half<woman<0003>[SP]half<bird[SP]monster[SP]from<FF03>Greek[SP]lore<0004><FF03>",
-        "texte_fr": "Half-woman<0003>[SP]half-bird[SP]monster[SP]from<FF03>Grec[SP]lore<0004><FF03>"
+        "texte_fr": "Monstre grec<0003> mi-femme<0003><FF03>mi-oiseau<0004><FF03>"
     },
     {
         "id": 3633,
@@ -5157,7 +5157,7 @@
         "data_size": 122,
         "slot_size": 122,
         "texte_orig": "The[SP]Great[SP]Marquis[SP]of[SP]Hell[SP]who[SP]appears<FF03>in[SP]the[SP]form[SP]of[SP]a[SP]bird<0004><FF03>",
-        "texte_fr": "Grand[SP]marquis[SP]des[SP]Enfers[SP]apparaissant[SP]sous<FF03>la[SP]forme[SP]d'un[SP]oi<0004><FF03>"
+        "texte_fr": "Grand marquis des Enfers qui<FF03>apparaît en oiseau<0004><FF03>"
     },
     {
         "id": 3645,
@@ -5237,7 +5237,7 @@
         "data_size": 120,
         "slot_size": 120,
         "texte_orig": "One[SP]of[SP]the[SP]twelve[SP]gods[SP]of[SP]Olympus<0004><FF03>Acts[SP]as[SP]their[SP]messenger<0004><FF03>",
-        "texte_fr": "L'un[SP]des[SP]douze[SP]dieux[SP]de[SP]l'Olympe<0004><FF03>Messager[SP]officiel[SP]des[SP]di<0004><FF03>"
+        "texte_fr": "Un des douze dieux de l'Olympe<0004><FF03>Il est leur messager<0004><FF03>"
     },
     {
         "id": 3655,
@@ -5341,7 +5341,7 @@
         "data_size": 140,
         "slot_size": 140,
         "texte_orig": "Dragon[SP]that[SP]accompanied[SP]Sanzang[SP]Fashi<FF03>as[SP]a[SP]horse[SP]in[SP]his[SP]journey[SP]west<0004><FF03>",
-        "texte_fr": "Dragon[SP]accompagnant[SP]Sanzang[SP]Fashi[SP]sous[SP]forme<FF03>de[SP]cheval[SP]dans[SP]son[SP]voya<0004><FF03>"
+        "texte_fr": "Dragon devenu le cheval de<FF03>Sanzang Fashi dans son voyage<0004><FF03>"
     },
     {
         "id": 3668,
@@ -5389,7 +5389,7 @@
         "data_size": 126,
         "slot_size": 126,
         "texte_orig": "Ruthless[SP]Celtic[SP]thunder[SP]god[SP]who<FF03>symbolizes[SP]destructive[SP]storms<0004><FF03>",
-        "texte_fr": "Ruthless[SP]Celte[SP]thunder[SP]dieu[SP]who<FF03>symbolizes[SP]destructive[SP]storms<0004><FF03>"
+        "texte_fr": "Impitoyable dieu celte du tonnerre<0003><FF03>symbole des tempêtes<0004><FF03>"
     },
     {
         "id": 3674,
@@ -5669,7 +5669,7 @@
         "data_size": 166,
         "slot_size": 166,
         "texte_orig": "Popular[SP]goddess[SP]worshipped[SP]at[SP]Mt<0004>[SP]Tai<0004><FF03>Also[SP]called[SP]Tianxian[SP]Shengmu[SP]Bixia[SP]Yuanjun<0004><FF03>",
-        "texte_fr": "Popular[SP]déesse[SP]worshipped[SP]at[SP]Mt<0004>[SP]Tai<0004><FF03>Also[SP]called[SP]Tianxian[SP]Shengmu[SP]Bixia[SP]Yuanjun<0004><FF03>"
+        "texte_fr": "Déesse populaire vénérée au Mt<0004> Tai<0004><FF03>Dite aussi Tianxian Shengmu Bixia Yuanjun<0004><FF03>"
     },
     {
         "id": 3709,
@@ -5693,7 +5693,7 @@
         "data_size": 100,
         "slot_size": 100,
         "texte_orig": "Goddess[SP]who[SP]gave[SP]birth[SP]to[SP]Japan<FF03>and[SP]all[SP]its[SP]gods<0004><FF03>",
-        "texte_fr": "Déesse[SP]ayant[SP]donné[SP]naissance[SP]au[SP]Japon<FF03>et[SP]à[SP]l'ens<0004><FF03>"
+        "texte_fr": "Déesse mère du Japon<FF03>et de tous ses dieux<0004><FF03>"
     },
     {
         "id": 3712,
@@ -5733,7 +5733,7 @@
         "data_size": 152,
         "slot_size": 152,
         "texte_orig": "Ancestor[SP]of[SP]Tsuchimikado[SP]Family[SP]ruling<FF03>over[SP]Japan&s[SP]most[SP]powerful[SP]onmyouji<0004><FF03>",
-        "texte_fr": "Ancestor[SP]of[SP]Tsuchimikado[SP]Family[SP]ruling<FF03>over[SP]Japan[SP]most[SP]powerful[SP]onmyouji<0004><FF03>"
+        "texte_fr": "Ancêtre de la famille Tsuchimikado<0003><FF03>les plus puissants onmyouji du Japon<0004><FF03>"
     },
     {
         "id": 3717,
@@ -5773,7 +5773,7 @@
         "data_size": 130,
         "slot_size": 130,
         "texte_orig": "Said[SP]to[SP]haunt[SP]school[SP]restrooms<0004><FF03>A[SP]popular[SP]ghost[SP]story[SP]with[SP]kids<0004><FF03>",
-        "texte_fr": "Hante[SP]les[SP]toilettes[SP]d'école<0004>[SP]Histoire[SP]de<FF03>fantôme[SP]populaire[SP]chez<0004><FF03>"
+        "texte_fr": "Hante les toilettes d'école<0004><FF03>Histoire connue des enfants<0004><FF03>"
     },
     {
         "id": 3722,
@@ -5781,7 +5781,7 @@
         "data_size": 126,
         "slot_size": 126,
         "texte_orig": "Said[SP]to[SP]haunt[SP]school[SP]restrooms<0004><FF03>Most[SP]likely[SP]related[SP]to[SP]Hanako<0004><FF03>",
-        "texte_fr": "Hante[SP]les[SP]toilettes[SP]d'école<0004>[SP]Très[SP]probablement<FF03>liée[SP]à[SP]la[SP]lége<0004><FF03>"
+        "texte_fr": "Hante les toilettes d'école<0004><FF03>Sans doute liée à Hanako<0004><FF03>"
     },
     {
         "id": 3723,
@@ -5813,7 +5813,7 @@
         "data_size": 86,
         "slot_size": 86,
         "texte_orig": "A[SP]haglike[SP]creature[SP]who[SP]lives[SP]in<FF03>a[SP]dresser<0004><FF03>",
-        "texte_fr": "Créature[SP]semblable[SP]à[SP]une[SP]harpie[SP]vivant<FF03>da<0004><FF03>"
+        "texte_fr": "Sorte de mégère vivant dans<FF03>une commode<0004><FF03>"
     },
     {
         "id": 3727,
@@ -5821,7 +5821,7 @@
         "data_size": 122,
         "slot_size": 122,
         "texte_orig": "A[SP]ghost[SP]taxi<0004>[SP]Rumored[SP]to[SP]be<FF03>partners[SP]with[SP]the[SP]Cursed[SP]Escort<0004><FF03>",
-        "texte_fr": "Taxi[SP]fantôme<0004>[SP]La[SP]rumeur[SP]en[SP]fait[SP]l'associé<FF03>de[SP]l'Escorte[SP]Maud<0004><FF03>"
+        "texte_fr": "Taxi fantôme<0004> Il serait l'associé<FF03>de l'Escorte Maudite<0004><FF03>"
     },
     {
         "id": 3728,
@@ -5845,7 +5845,7 @@
         "data_size": 66,
         "slot_size": 66,
         "texte_orig": "Hip<hop[SP]kids[SP]who[SP]became[SP]zombies<0004><FF03>",
-        "texte_fr": "Hip-hop[SP]kids[SP]who[SP]became[SP]zombies<0004><FF03>"
+        "texte_fr": "Jeunes hip-hop devenus zombies<0004><FF03>"
     },
     {
         "id": 3731,
@@ -5869,7 +5869,7 @@
         "data_size": 94,
         "slot_size": 94,
         "texte_orig": "WWII<era[SP]Japanese[SP]soldiers[SP]who[SP]became<FF03>zombies<0004><FF03>",
-        "texte_fr": "WWII-era[SP]Japonais[SP]soldiers[SP]who[SP]became<FF03>zombies<0004><FF03>"
+        "texte_fr": "Soldats japonais de 39-45<FF03>devenus zombies<0004><FF03>"
     },
     {
         "id": 3734,
@@ -5885,7 +5885,7 @@
         "data_size": 98,
         "slot_size": 98,
         "texte_orig": "Masked[SP]Circle[SP]fighter[SP]who[SP]serves<FF03>Queen[SP]Aquarius<0004><FF03>",
-        "texte_fr": "Cercle[SP]Masqué[SP]combattant[SP]who[SP]serves<FF03>Queen[SP]Verse<0004><FF03>"
+        "texte_fr": "Membre du Cercle masqué<0003><FF03>sert la Reine Verseau<0004><FF03>"
     },
     {
         "id": 3736,
@@ -5917,7 +5917,7 @@
         "data_size": 94,
         "slot_size": 94,
         "texte_orig": "Masked[SP]Circle[SP]fighter[SP]who[SP]serves<FF03>Lady[SP]Scorpio<0004><FF03>",
-        "texte_fr": "Cercle[SP]Masqué[SP]combattant[SP]who[SP]serves<FF03>Lady[SP]Scor<0004><FF03>"
+        "texte_fr": "Membre du Cercle masqué<0003><FF03>sert Dame Scorpion<0004><FF03>"
     },
     {
         "id": 3740,
@@ -5925,7 +5925,7 @@
         "data_size": 98,
         "slot_size": 98,
         "texte_orig": "Masked[SP]Circle[SP]fighter[SP]who[SP]serves<FF03>Shadow[SP]Eikichi<0004><FF03>",
-        "texte_fr": "Cercle[SP]Masqué[SP]combattant[SP]who[SP]serves<FF03>Shadow[SP]Eiki<0004><FF03>"
+        "texte_fr": "Membre du Cercle masqué<0003><FF03>sert Ombre d'Eikichi<0004><FF03>"
     },
     {
         "id": 3741,
@@ -5949,7 +5949,7 @@
         "data_size": 86,
         "slot_size": 86,
         "texte_orig": "Masked[SP]Circle[SP]fighter[SP]who[SP]serves<FF03>King[SP]Leo<0004><FF03>",
-        "texte_fr": "Cercle[SP]Masqué[SP]combattant[SP]who[SP]serves<FF03>King[SP]<0004><FF03>"
+        "texte_fr": "Membre du Cercle masqué<0003><FF03>sert Roi Lion<0004><FF03>"
     },
     {
         "id": 3744,
@@ -5957,7 +5957,7 @@
         "data_size": 86,
         "slot_size": 86,
         "texte_orig": "Masked[SP]Circle[SP]fighter[SP]who[SP]serves<FF03>Shadow[SP]<FF11><0004><FF03>",
-        "texte_fr": "Cercle[SP]Masqué[SP]combattant[SP]who[SP]serves<FF03>Sha[SP]<FF11><0004><FF03>"
+        "texte_fr": "Membre du Cercle masqué<0003><FF03>sert Ombre de <FF11><0004><FF03>"
     },
     {
         "id": 3745,
@@ -5981,7 +5981,7 @@
         "data_size": 96,
         "slot_size": 96,
         "texte_orig": "Masked[SP]Circle[SP]fighter[SP]who[SP]serves<FF03>Prince[SP]Taurus<0004><FF03>",
-        "texte_fr": "Cercle[SP]Masqué[SP]combattant[SP]who[SP]serves<FF03>Prince[SP]Tau<0004><FF03>"
+        "texte_fr": "Membre du Cercle masqué<0003><FF03>sert Prince Taureau<0004><FF03>"
     },
     {
         "id": 3748,
@@ -5989,7 +5989,7 @@
         "data_size": 94,
         "slot_size": 94,
         "texte_orig": "Masked[SP]Circle[SP]fighter[SP]who[SP]serves<FF03>Shadow[SP]Ginko<0004><FF03>",
-        "texte_fr": "Cercle[SP]Masqué[SP]combattant[SP]who[SP]serves<FF03>Shadow[SP]Gi<0004><FF03>"
+        "texte_fr": "Membre du Cercle masqué<0003><FF03>sert Ombre de Ginko<0004><FF03>"
     },
     {
         "id": 3749,
@@ -6013,7 +6013,7 @@
         "data_size": 116,
         "slot_size": 116,
         "texte_orig": "Mechanical[SP]Last[SP]Battalion[SP]infantry<FF03>with[SP]inhuman[SP]strength<0004><FF03>",
-        "texte_fr": "Infanterie[SP]mécanique[SP]du[SP]Bataillon[SP]dotée<FF03>d'une[SP]force[SP]surh<0004><FF03>"
+        "texte_fr": "Infanterie mécanique du Bataillon<0003><FF03>à la force surhumaine<0004><FF03>"
     },
     {
         "id": 3752,
@@ -6061,7 +6061,7 @@
         "data_size": 96,
         "slot_size": 96,
         "texte_orig": "Prototype[SP]Last[SP]Battalion[SP]unmanned<FF03>battle[SP]drone<0004><FF03>",
-        "texte_fr": "Prototype[SP]de[SP]drone[SP]de[SP]combat[SP]autonome<FF03>du[SP]Batai<0004><FF03>"
+        "texte_fr": "Prototype de drone de combat<FF03>du Bataillon<0004><FF03>"
     },
     {
         "id": 3758,
@@ -6077,7 +6077,7 @@
         "data_size": 110,
         "slot_size": 110,
         "texte_orig": "Advanced[SP]type[SP]of[SP]Last[SP]Battalion<FF03>unmanned[SP]battle[SP]drone<0004><FF03>",
-        "texte_fr": "Version[SP]avancée[SP]du[SP]drone[SP]de[SP]combat[SP]autonome<FF03>du[SP]Batail<0004><FF03>"
+        "texte_fr": "Version avancée du drone<FF03>de combat du Bataillon<0004><FF03>"
     },
     {
         "id": 3760,
@@ -6205,7 +6205,7 @@
         "data_size": 126,
         "slot_size": 126,
         "texte_orig": "Beautiful[SP]Zoroastrian[SP]demoness<FF03>associated[SP]with[SP]shooting[SP]stars<0004><FF03>",
-        "texte_fr": "Beautiful[SP]Zoroastrian[SP]démone<FF03>associated[SP]with[SP]shooting[SP]stars<0004><FF03>"
+        "texte_fr": "Belle démone zoroastrienne<FF03>liée aux étoiles filantes<0004><FF03>"
     },
     {
         "id": 3776,
@@ -6301,7 +6301,7 @@
         "data_size": 106,
         "slot_size": 106,
         "texte_orig": "A[SP]viscous[SP]life[SP]form[SP]that[SP]digests<FF03>and[SP]absorbs[SP]humans<0004><FF03>",
-        "texte_fr": "Forme[SP]de[SP]vie[SP]visqueuse[SP]qui[SP]digère[SP]et[SP]absorbe<FF03>les[SP]êt<0004><FF03>"
+        "texte_fr": "Forme de vie visqueuse<FF03>qui digère les humains<0004><FF03>"
     },
     {
         "id": 3788,
@@ -6349,7 +6349,7 @@
         "data_size": 122,
         "slot_size": 122,
         "texte_orig": "Aztec[SP]creator[SP]god[SP]whose[SP]name[SP]signifies<FF03>conflicts[SP]and[SP]change<0004><FF03>",
-        "texte_fr": "Aztec[SP]creator[SP]dieu[SP]whose[SP]name[SP]signifies<FF03>conflicts[SP]and[SP]chang<0004><FF03>"
+        "texte_fr": "Dieu créateur aztèque<0003> son nom<FF03>évoque conflit et changement<0004><FF03>"
     },
     {
         "id": 3794,
@@ -6381,7 +6381,7 @@
         "data_size": 124,
         "slot_size": 124,
         "texte_orig": "Spirit[SP]of[SP]the[SP]restless[SP]dead[SP]in[SP]the[SP]form<FF03>of[SP]a[SP]hooded[SP]skeleton<0004><FF03>",
-        "texte_fr": "Esprit[SP]des[SP]défunts[SP]errants[SP]sous[SP]la[SP]forme[SP]d'un<FF03>squelette[SP]enca<0004><FF03>"
+        "texte_fr": "Esprit des morts errants<0003><FF03>squelette à capuche<0004><FF03>"
     },
     {
         "id": 3798,
@@ -6413,7 +6413,7 @@
         "data_size": 130,
         "slot_size": 130,
         "texte_orig": "An[SP]Aztec[SP]deity[SP]that[SP]fights[SP]against[SP]the<FF03>sun[SP]and[SP]symbolizes[SP]night<0004><FF03>",
-        "texte_fr": "Divinité[SP]aztèque[SP]luttant[SP]contre[SP]le[SP]soleil[SP]et<FF03>symbolisant[SP]la[SP]nui<0004><FF03>"
+        "texte_fr": "Divinité aztèque en lutte contre<FF03>le soleil<0003> symbole de la nuit<0004><FF03>"
     },
     {
         "id": 3802,
@@ -6421,7 +6421,7 @@
         "data_size": 94,
         "slot_size": 94,
         "texte_orig": "Half<woman<0003>[SP]half<bird[SP]monster[SP]from<FF03>Greek[SP]lore<0004><FF03>",
-        "texte_fr": "Half-woman<0003>[SP]half-bird[SP]monster[SP]from<FF03>Grec[SP]lore<0004><FF03>"
+        "texte_fr": "Monstre grec<0003> mi-femme<0003><FF03>mi-oiseau<0004><FF03>"
     },
     {
         "id": 3803,
@@ -6461,7 +6461,7 @@
         "data_size": 100,
         "slot_size": 100,
         "texte_orig": "Monstrous[SP]Mayan[SP]bird[SP]with[SP]shining<FF03>teeth[SP]and[SP]eyes<0004><FF03>",
-        "texte_fr": "Oiseau[SP]monstrueux[SP]maya[SP]aux[SP]dents[SP]et[SP]yeux<FF03>étincel<0004><FF03>"
+        "texte_fr": "Oiseau monstre maya aux<FF03>dents et yeux brillants<0004><FF03>"
     },
     {
         "id": 3808,
@@ -6541,7 +6541,7 @@
         "data_size": 122,
         "slot_size": 122,
         "texte_orig": "The[SP]Great[SP]Marquis[SP]of[SP]Hell[SP]who[SP]appears<FF03>in[SP]the[SP]form[SP]of[SP]a[SP]bird<0004><FF03>",
-        "texte_fr": "Grand[SP]marquis[SP]des[SP]Enfers[SP]apparaissant[SP]sous<FF03>la[SP]forme[SP]d'un[SP]oi<0004><FF03>"
+        "texte_fr": "Grand marquis des Enfers qui<FF03>apparaît en oiseau<0004><FF03>"
     },
     {
         "id": 3818,
@@ -6573,7 +6573,7 @@
         "data_size": 162,
         "slot_size": 162,
         "texte_orig": "Duke[SP]of[SP]Hell[SP]shown[SP]as[SP]a[SP]black[SP]angel[SP]that<FF03>tutors[SP]its[SP]summoners[SP]in[SP]various[SP]things<0004><FF03>",
-        "texte_fr": "Duc[SP]des[SP]Enfers[SP]sous[SP]l'aspect[SP]d'un[SP]ange[SP]noir<FF03>enseignant[SP]divers[SP]savoirs[SP]à[SP]ses[SP]inv<0004><FF03>"
+        "texte_fr": "Duc des Enfers<0003> un ange noir qui<FF03>enseigne maints savoirs à ses maîtres<0004><FF03>"
     },
     {
         "id": 3822,
@@ -6645,7 +6645,7 @@
         "data_size": 86,
         "slot_size": 86,
         "texte_orig": "Spotted<0003>[SP]reddish[SP]hellhound[SP]of[SP]Celtic[SP]lore<0004><FF03>",
-        "texte_fr": "Spotted<0003>[SP]reddish[SP]hellhound[SP]of[SP]Celte[SP]lore<0004><FF03>"
+        "texte_fr": "Chien infernal roux et tacheté<0003> celte<0004><FF03>"
     },
     {
         "id": 3831,
@@ -6653,7 +6653,7 @@
         "data_size": 130,
         "slot_size": 130,
         "texte_orig": "Legendary[SP]beast[SP]of[SP]eastern[SP]Ethiopia<0004><FF03>Those[SP]who[SP]look[SP]upon[SP]it[SP]die<0004><FF03>",
-        "texte_fr": "Bête[SP]légendaire[SP]de[SP]l'est[SP]de[SP]l'Éthiopie<0004><FF03>Quiconque[SP]croise[SP]son[SP]re<0004><FF03>"
+        "texte_fr": "Bête légendaire d'Éthiopie<0004><FF03>Qui croise son regard meurt<0004><FF03>"
     },
     {
         "id": 3832,
@@ -6677,7 +6677,7 @@
         "data_size": 152,
         "slot_size": 152,
         "texte_orig": "Was[SP]betrayed[SP]by[SP]the[SP]priest[SP]Anjin[SP]and[SP]set<FF03>fire[SP]to[SP]the[SP]bell[SP]he[SP]was[SP]hiding[SP]in<0004><FF03>",
-        "texte_fr": "Trahie[SP]par[SP]le[SP]moine[SP]Anjin<0003>[SP]elle[SP]incendia[SP]la[SP]cloche<FF03>dans[SP]laquelle[SP]il[SP]se[SP]cac<0004><FF03>"
+        "texte_fr": "Trahie par le moine Anjin<0003> elle brûla<FF03>la cloche où il se cachait<0004><FF03>"
     },
     {
         "id": 3835,
@@ -6733,7 +6733,7 @@
         "data_size": 126,
         "slot_size": 126,
         "texte_orig": "Ruthless[SP]Celtic[SP]thunder[SP]god[SP]who<FF03>symbolizes[SP]destructive[SP]storms<0004><FF03>",
-        "texte_fr": "Ruthless[SP]Celte[SP]thunder[SP]dieu[SP]who<FF03>symbolizes[SP]destructive[SP]storms<0004><FF03>"
+        "texte_fr": "Impitoyable dieu celte du tonnerre<0003><FF03>symbole des tempêtes<0004><FF03>"
     },
     {
         "id": 3842,
@@ -6741,7 +6741,7 @@
         "data_size": 126,
         "slot_size": 126,
         "texte_orig": "Evil[SP]beings[SP]of[SP]Hinduism<0004>[SP]Known[SP]as<FF03>Rasetsuten[SP]in[SP]Buddhist[SP]lore<0004><FF03>",
-        "texte_fr": "Êtres[SP]maléfiques[SP]de[SP]l'hindouisme<0004>[SP]Connus<FF03>comme[SP]Rasetsuten[SP]dan<0004><FF03>"
+        "texte_fr": "Êtres maléfiques hindous<0004> Dits<FF03>Rasetsuten dans le bouddhisme<0004><FF03>"
     },
     {
         "id": 3843,
@@ -6805,7 +6805,7 @@
         "data_size": 112,
         "slot_size": 112,
         "texte_orig": "Dionysus&[SP]servants[SP]in[SP]Greek[SP]lore<0004><FF03>Half[SP]god<0003>[SP]half[SP]beast<0004><FF03>",
-        "texte_fr": "Dionysus&[SP]servants[SP]in[SP]Grec[SP]lore<0004><FF03>Half[SP]dieu<0003>[SP]half[SP]beast<0004><FF03>"
+        "texte_fr": "Serviteurs grecs de Dionysos<0004><FF03>Mi-dieux<0003> mi-bêtes<0004><FF03>"
     },
     {
         "id": 3851,
@@ -6845,7 +6845,7 @@
         "data_size": 100,
         "slot_size": 100,
         "texte_orig": "Goddess[SP]who[SP]gave[SP]birth[SP]to[SP]Japan<FF03>and[SP]all[SP]its[SP]gods<0004><FF03>",
-        "texte_fr": "Déesse[SP]ayant[SP]donné[SP]naissance[SP]au[SP]Japon<FF03>et[SP]à[SP]l'ens<0004><FF03>"
+        "texte_fr": "Déesse mère du Japon<FF03>et de tous ses dieux<0004><FF03>"
     },
     {
         "id": 3856,
@@ -6941,7 +6941,7 @@
         "data_size": 36,
         "slot_size": 36,
         "texte_orig": "Seems[SP]to[SP]be[SP]a[SP]weed",
-        "texte_fr": "Une mauvaise herbe"
+        "texte_fr": "Mauvaise herbe"
     },
     {
         "id": 3868,
@@ -6965,7 +6965,7 @@
         "data_size": 52,
         "slot_size": 52,
         "texte_orig": "Harbors[SP]the[SP]power[SP]of[SP]earth",
-        "texte_fr": "Abrite le pouvoir earth"
+        "texte_fr": "Abrite le pouvoir terre"
     },
     {
         "id": 3871,
@@ -6973,7 +6973,7 @@
         "data_size": 50,
         "slot_size": 50,
         "texte_orig": "Harbors[SP]the[SP]power[SP]of[SP]wind",
-        "texte_fr": "Abrite le pouvoir wind"
+        "texte_fr": "Abrite le pouvoir vent"
     },
     {
         "id": 3872,
@@ -6981,7 +6981,7 @@
         "data_size": 52,
         "slot_size": 52,
         "texte_orig": "Harbors[SP]the[SP]power[SP]of[SP]water",
-        "texte_fr": "Abrite le pouvoir water"
+        "texte_fr": "Abrite le pouvoir eau"
     },
     {
         "id": 3873,
@@ -6989,7 +6989,7 @@
         "data_size": 50,
         "slot_size": 50,
         "texte_orig": "Harbors[SP]the[SP]power[SP]of[SP]fire",
-        "texte_fr": "Abrite le pouvoir fire"
+        "texte_fr": "Abrite le pouvoir feu"
     },
     {
         "id": 3874,
@@ -7005,7 +7005,7 @@
         "data_size": 52,
         "slot_size": 52,
         "texte_orig": "Seems[SP]like[SP]ordinary[SP]gloves",
-        "texte_fr": "Semble[SP]like[SP]ordinary[SP]glove"
+        "texte_fr": "De simples gants banals"
     },
     {
         "id": 3876,
@@ -7021,7 +7021,7 @@
         "data_size": 52,
         "slot_size": 52,
         "texte_orig": "Harbors[SP]the[SP]power[SP]of[SP]earth",
-        "texte_fr": "Abrite le pouvoir earth"
+        "texte_fr": "Abrite le pouvoir terre"
     },
     {
         "id": 3878,
@@ -7029,7 +7029,7 @@
         "data_size": 50,
         "slot_size": 50,
         "texte_orig": "Harbors[SP]the[SP]power[SP]of[SP]wind",
-        "texte_fr": "Abrite le pouvoir wind"
+        "texte_fr": "Abrite le pouvoir vent"
     },
     {
         "id": 3879,
@@ -7037,7 +7037,7 @@
         "data_size": 52,
         "slot_size": 52,
         "texte_orig": "Harbors[SP]the[SP]power[SP]of[SP]water",
-        "texte_fr": "Abrite le pouvoir water"
+        "texte_fr": "Abrite le pouvoir eau"
     },
     {
         "id": 3880,
@@ -7045,7 +7045,7 @@
         "data_size": 50,
         "slot_size": 50,
         "texte_orig": "Harbors[SP]the[SP]power[SP]of[SP]fire",
-        "texte_fr": "Abrite le pouvoir fire"
+        "texte_fr": "Abrite le pouvoir feu"
     },
     {
         "id": 3881,
@@ -7077,7 +7077,7 @@
         "data_size": 52,
         "slot_size": 52,
         "texte_orig": "Harbors[SP]the[SP]power[SP]of[SP]earth",
-        "texte_fr": "Abrite le pouvoir earth"
+        "texte_fr": "Abrite le pouvoir terre"
     },
     {
         "id": 3885,
@@ -7085,7 +7085,7 @@
         "data_size": 50,
         "slot_size": 50,
         "texte_orig": "Harbors[SP]the[SP]power[SP]of[SP]wind",
-        "texte_fr": "Abrite le pouvoir wind"
+        "texte_fr": "Abrite le pouvoir vent"
     },
     {
         "id": 3886,
@@ -7093,7 +7093,7 @@
         "data_size": 52,
         "slot_size": 52,
         "texte_orig": "Harbors[SP]the[SP]power[SP]of[SP]water",
-        "texte_fr": "Abrite le pouvoir water"
+        "texte_fr": "Abrite le pouvoir eau"
     },
     {
         "id": 3887,
@@ -7101,7 +7101,7 @@
         "data_size": 50,
         "slot_size": 50,
         "texte_orig": "Harbors[SP]the[SP]power[SP]of[SP]fire",
-        "texte_fr": "Abrite le pouvoir fire"
+        "texte_fr": "Abrite le pouvoir feu"
     },
     {
         "id": 3888,
@@ -7109,7 +7109,7 @@
         "data_size": 34,
         "slot_size": 34,
         "texte_orig": "Seems[SP]to[SP]be[SP]a[SP]toy",
-        "texte_fr": "Semble[SP]to[SP]be[SP]a[SP]to"
+        "texte_fr": "Semble un jouet"
     },
     {
         "id": 3889,
@@ -7117,7 +7117,7 @@
         "data_size": 52,
         "slot_size": 52,
         "texte_orig": "Seems[SP]like[SP]an[SP]ordinary[SP]gun",
-        "texte_fr": "Semble[SP]like[SP]an[SP]ordinary[SP]ar"
+        "texte_fr": "Une simple arme ordinaire"
     },
     {
         "id": 3890,
@@ -7133,7 +7133,7 @@
         "data_size": 52,
         "slot_size": 52,
         "texte_orig": "Harbors[SP]the[SP]power[SP]of[SP]earth",
-        "texte_fr": "Abrite le pouvoir earth"
+        "texte_fr": "Abrite le pouvoir terre"
     },
     {
         "id": 3892,
@@ -7141,7 +7141,7 @@
         "data_size": 50,
         "slot_size": 50,
         "texte_orig": "Harbors[SP]the[SP]power[SP]of[SP]wind",
-        "texte_fr": "Abrite le pouvoir wind"
+        "texte_fr": "Abrite le pouvoir vent"
     },
     {
         "id": 3893,
@@ -7149,7 +7149,7 @@
         "data_size": 52,
         "slot_size": 52,
         "texte_orig": "Harbors[SP]the[SP]power[SP]of[SP]water",
-        "texte_fr": "Abrite le pouvoir water"
+        "texte_fr": "Abrite le pouvoir eau"
     },
     {
         "id": 3894,
@@ -7157,7 +7157,7 @@
         "data_size": 50,
         "slot_size": 50,
         "texte_orig": "Harbors[SP]the[SP]power[SP]of[SP]fire",
-        "texte_fr": "Abrite le pouvoir fire"
+        "texte_fr": "Abrite le pouvoir feu"
     },
     {
         "id": 3895,
@@ -7189,7 +7189,7 @@
         "data_size": 52,
         "slot_size": 52,
         "texte_orig": "Harbors[SP]the[SP]power[SP]of[SP]earth",
-        "texte_fr": "Abrite le pouvoir earth"
+        "texte_fr": "Abrite le pouvoir terre"
     },
     {
         "id": 3899,
@@ -7197,7 +7197,7 @@
         "data_size": 50,
         "slot_size": 50,
         "texte_orig": "Harbors[SP]the[SP]power[SP]of[SP]wind",
-        "texte_fr": "Abrite le pouvoir wind"
+        "texte_fr": "Abrite le pouvoir vent"
     },
     {
         "id": 3900,
@@ -7205,7 +7205,7 @@
         "data_size": 52,
         "slot_size": 52,
         "texte_orig": "Harbors[SP]the[SP]power[SP]of[SP]water",
-        "texte_fr": "Abrite le pouvoir water"
+        "texte_fr": "Abrite le pouvoir eau"
     },
     {
         "id": 3901,
@@ -7213,7 +7213,7 @@
         "data_size": 50,
         "slot_size": 50,
         "texte_orig": "Harbors[SP]the[SP]power[SP]of[SP]fire",
-        "texte_fr": "Abrite le pouvoir fire"
+        "texte_fr": "Abrite le pouvoir feu"
     },
     {
         "id": 3902,
@@ -7245,7 +7245,7 @@
         "data_size": 50,
         "slot_size": 50,
         "texte_orig": "Seems[SP]to[SP]use[SP]Super[SP]Megido",
-        "texte_fr": "Semble[SP]to[SP]utiliser[SP]Super[SP]"
+        "texte_fr": "Utiliserait Super Megido"
     },
     {
         "id": 3906,
@@ -7277,7 +7277,7 @@
         "data_size": 50,
         "slot_size": 50,
         "texte_orig": "Seems[SP]to[SP]use[SP]Ultra[SP]Freila",
-        "texte_fr": "Semble[SP]to[SP]utiliser[SP]Ultra[SP]"
+        "texte_fr": "Utiliserait Ultra Freila"
     },
     {
         "id": 3910,
@@ -7309,7 +7309,7 @@
         "data_size": 54,
         "slot_size": 54,
         "texte_orig": "Seems[SP]to[SP]use[SP]Wondrous[SP]Aques",
-        "texte_fr": "Semble[SP]to[SP]utiliser[SP]Wondrous"
+        "texte_fr": "Utiliserait Aques Sublime"
     },
     {
         "id": 3914,
@@ -7341,7 +7341,7 @@
         "data_size": 50,
         "slot_size": 50,
         "texte_orig": "Seems[SP]to[SP]use[SP]Hyper[SP]Zionga",
-        "texte_fr": "Semble[SP]to[SP]utiliser[SP]Hyper[SP]"
+        "texte_fr": "Utiliserait Hyper Zionga"
     },
     {
         "id": 3918,
@@ -7373,7 +7373,7 @@
         "data_size": 50,
         "slot_size": 50,
         "texte_orig": "Seems[SP]to[SP]use[SP]Great[SP]Magnus",
-        "texte_fr": "Semble[SP]to[SP]utiliser[SP]Great[SP]"
+        "texte_fr": "Utiliserait Grand Magnus"
     },
     {
         "id": 3922,
@@ -7405,7 +7405,7 @@
         "data_size": 58,
         "slot_size": 58,
         "texte_orig": "Seems[SP]to[SP]use[SP]Dangerous[SP]Garula",
-        "texte_fr": "Semble[SP]to[SP]utiliser[SP]Dangerous[SP]"
+        "texte_fr": "Utiliserait Garula Dangereux"
     },
     {
         "id": 3926,
@@ -7437,7 +7437,7 @@
         "data_size": 52,
         "slot_size": 52,
         "texte_orig": "Seems[SP]to[SP]use[SP]Atomic[SP]Bufula",
-        "texte_fr": "Semble[SP]to[SP]utiliser[SP]Atomic[SP]"
+        "texte_fr": "Utiliserait Bufula Atome"
     },
     {
         "id": 3930,
@@ -7469,7 +7469,7 @@
         "data_size": 54,
         "slot_size": 54,
         "texte_orig": "Seems[SP]to[SP]use[SP]Dynamic[SP]Agilao",
-        "texte_fr": "Semble[SP]to[SP]utiliser[SP]Dynamic[SP]"
+        "texte_fr": "Utiliserait Agilao Ardent"
     },
     {
         "id": 3934,
@@ -7493,7 +7493,7 @@
         "data_size": 42,
         "slot_size": 42,
         "texte_orig": "Shiraishi[SP]Ramen[SP]rumor",
-        "texte_fr": "Shiraishi[SP]Ramen[SP]rumeu"
+        "texte_fr": "Rumeur: S<0004> Ramen"
     },
     {
         "id": 3937,
@@ -7501,7 +7501,7 @@
         "data_size": 38,
         "slot_size": 38,
         "texte_orig": "Clair[SP]de[SP]Lune[SP]rumor",
-        "texte_fr": "Clair[SP]de[SP]Lune[SP]rumeu"
+        "texte_fr": "Rumeur: C<0004> de Lune"
     },
     {
         "id": 3938,
@@ -7525,7 +7525,7 @@
         "data_size": 48,
         "slot_size": 48,
         "texte_orig": "Rumored[SP]legendary[SP]flower",
-        "texte_fr": "Rumeur : legendary flowe"
+        "texte_fr": "Fleur légendaire"
     },
     {
         "id": 3941,
@@ -7533,7 +7533,7 @@
         "data_size": 48,
         "slot_size": 48,
         "texte_orig": "Rumored[SP]legendary[SP]flower",
-        "texte_fr": "Rumeur : legendary flowe"
+        "texte_fr": "Fleur légendaire"
     },
     {
         "id": 3942,
@@ -7541,7 +7541,7 @@
         "data_size": 48,
         "slot_size": 48,
         "texte_orig": "Rumored[SP]legendary[SP]flower",
-        "texte_fr": "Rumeur : legendary flowe"
+        "texte_fr": "Fleur légendaire"
     },
     {
         "id": 3943,
@@ -7549,7 +7549,7 @@
         "data_size": 48,
         "slot_size": 48,
         "texte_orig": "Rumored[SP]legendary[SP]flower",
-        "texte_fr": "Rumeur : legendary flowe"
+        "texte_fr": "Fleur légendaire"
     },
     {
         "id": 3944,
@@ -7557,7 +7557,7 @@
         "data_size": 48,
         "slot_size": 48,
         "texte_orig": "Rumored[SP]legendary[SP]flower",
-        "texte_fr": "Rumeur : legendary flowe"
+        "texte_fr": "Fleur légendaire"
     },
     {
         "id": 3945,
@@ -7565,7 +7565,7 @@
         "data_size": 48,
         "slot_size": 48,
         "texte_orig": "Rumored[SP]legendary[SP]flower",
-        "texte_fr": "Rumeur : legendary flowe"
+        "texte_fr": "Fleur légendaire"
     },
     {
         "id": 3946,
@@ -7573,7 +7573,7 @@
         "data_size": 48,
         "slot_size": 48,
         "texte_orig": "Rumored[SP]legendary[SP]flower",
-        "texte_fr": "Rumeur : legendary flowe"
+        "texte_fr": "Fleur légendaire"
     },
     {
         "id": 3947,
@@ -7581,7 +7581,7 @@
         "data_size": 44,
         "slot_size": 44,
         "texte_orig": "Rumored[SP]legendary[SP]fist",
-        "texte_fr": "Rumeur : legendary fis"
+        "texte_fr": "Gants légendaires"
     },
     {
         "id": 3948,
@@ -7589,7 +7589,7 @@
         "data_size": 44,
         "slot_size": 44,
         "texte_orig": "Rumored[SP]legendary[SP]fist",
-        "texte_fr": "Rumeur : legendary fis"
+        "texte_fr": "Gants légendaires"
     },
     {
         "id": 3949,
@@ -7597,7 +7597,7 @@
         "data_size": 44,
         "slot_size": 44,
         "texte_orig": "Rumored[SP]legendary[SP]fist",
-        "texte_fr": "Rumeur : legendary fis"
+        "texte_fr": "Gants légendaires"
     },
     {
         "id": 3950,
@@ -7605,7 +7605,7 @@
         "data_size": 44,
         "slot_size": 44,
         "texte_orig": "Rumored[SP]legendary[SP]fist",
-        "texte_fr": "Rumeur : legendary fis"
+        "texte_fr": "Gants légendaires"
     },
     {
         "id": 3951,
@@ -7613,7 +7613,7 @@
         "data_size": 44,
         "slot_size": 44,
         "texte_orig": "Rumored[SP]legendary[SP]fist",
-        "texte_fr": "Rumeur : legendary fis"
+        "texte_fr": "Gants légendaires"
     },
     {
         "id": 3952,
@@ -7621,7 +7621,7 @@
         "data_size": 44,
         "slot_size": 44,
         "texte_orig": "Rumored[SP]legendary[SP]fist",
-        "texte_fr": "Rumeur : legendary fis"
+        "texte_fr": "Gants légendaires"
     },
     {
         "id": 3953,
@@ -7629,7 +7629,7 @@
         "data_size": 44,
         "slot_size": 44,
         "texte_orig": "Rumored[SP]legendary[SP]fist",
-        "texte_fr": "Rumeur : legendary fis"
+        "texte_fr": "Gants légendaires"
     },
     {
         "id": 3954,
@@ -7637,7 +7637,7 @@
         "data_size": 44,
         "slot_size": 44,
         "texte_orig": "Rumored[SP]legendary[SP]case",
-        "texte_fr": "Rumeur : legendary cas"
+        "texte_fr": "Étui légendaire"
     },
     {
         "id": 3955,
@@ -7645,7 +7645,7 @@
         "data_size": 44,
         "slot_size": 44,
         "texte_orig": "Rumored[SP]legendary[SP]case",
-        "texte_fr": "Rumeur : legendary cas"
+        "texte_fr": "Étui légendaire"
     },
     {
         "id": 3956,
@@ -7653,7 +7653,7 @@
         "data_size": 44,
         "slot_size": 44,
         "texte_orig": "Rumored[SP]legendary[SP]case",
-        "texte_fr": "Rumeur : legendary cas"
+        "texte_fr": "Étui légendaire"
     },
     {
         "id": 3957,
@@ -7661,7 +7661,7 @@
         "data_size": 44,
         "slot_size": 44,
         "texte_orig": "Rumored[SP]legendary[SP]case",
-        "texte_fr": "Rumeur : legendary cas"
+        "texte_fr": "Étui légendaire"
     },
     {
         "id": 3958,
@@ -7669,7 +7669,7 @@
         "data_size": 44,
         "slot_size": 44,
         "texte_orig": "Rumored[SP]legendary[SP]case",
-        "texte_fr": "Rumeur : legendary cas"
+        "texte_fr": "Étui légendaire"
     },
     {
         "id": 3959,
@@ -7677,7 +7677,7 @@
         "data_size": 44,
         "slot_size": 44,
         "texte_orig": "Rumored[SP]legendary[SP]case",
-        "texte_fr": "Rumeur : legendary cas"
+        "texte_fr": "Étui légendaire"
     },
     {
         "id": 3960,
@@ -7685,7 +7685,7 @@
         "data_size": 44,
         "slot_size": 44,
         "texte_orig": "Rumored[SP]legendary[SP]case",
-        "texte_fr": "Rumeur : legendary cas"
+        "texte_fr": "Étui légendaire"
     },
     {
         "id": 3961,
@@ -7693,7 +7693,7 @@
         "data_size": 42,
         "slot_size": 42,
         "texte_orig": "Rumored[SP]legendary[SP]gun",
-        "texte_fr": "Rumeur : legendary gu"
+        "texte_fr": "Pistolet légendaire"
     },
     {
         "id": 3962,
@@ -7701,7 +7701,7 @@
         "data_size": 42,
         "slot_size": 42,
         "texte_orig": "Rumored[SP]legendary[SP]gun",
-        "texte_fr": "Rumeur : legendary gu"
+        "texte_fr": "Pistolet légendaire"
     },
     {
         "id": 3963,
@@ -7709,7 +7709,7 @@
         "data_size": 42,
         "slot_size": 42,
         "texte_orig": "Rumored[SP]legendary[SP]gun",
-        "texte_fr": "Rumeur : legendary gu"
+        "texte_fr": "Pistolet légendaire"
     },
     {
         "id": 3964,
@@ -7717,7 +7717,7 @@
         "data_size": 42,
         "slot_size": 42,
         "texte_orig": "Rumored[SP]legendary[SP]gun",
-        "texte_fr": "Rumeur : legendary gu"
+        "texte_fr": "Pistolet légendaire"
     },
     {
         "id": 3965,
@@ -7725,7 +7725,7 @@
         "data_size": 42,
         "slot_size": 42,
         "texte_orig": "Rumored[SP]legendary[SP]gun",
-        "texte_fr": "Rumeur : legendary gu"
+        "texte_fr": "Pistolet légendaire"
     },
     {
         "id": 3966,
@@ -7733,7 +7733,7 @@
         "data_size": 42,
         "slot_size": 42,
         "texte_orig": "Rumored[SP]legendary[SP]gun",
-        "texte_fr": "Rumeur : legendary gu"
+        "texte_fr": "Pistolet légendaire"
     },
     {
         "id": 3967,
@@ -7741,7 +7741,7 @@
         "data_size": 42,
         "slot_size": 42,
         "texte_orig": "Rumored[SP]legendary[SP]gun",
-        "texte_fr": "Rumeur : legendary gu"
+        "texte_fr": "Pistolet légendaire"
     },
     {
         "id": 3968,
@@ -7749,7 +7749,7 @@
         "data_size": 48,
         "slot_size": 48,
         "texte_orig": "Rumored[SP]legendary[SP]katana",
-        "texte_fr": "Rumeur : legendary katan"
+        "texte_fr": "Katana légendaire"
     },
     {
         "id": 3969,
@@ -7757,7 +7757,7 @@
         "data_size": 48,
         "slot_size": 48,
         "texte_orig": "Rumored[SP]legendary[SP]katana",
-        "texte_fr": "Rumeur : legendary katan"
+        "texte_fr": "Katana légendaire"
     },
     {
         "id": 3970,
@@ -7765,7 +7765,7 @@
         "data_size": 48,
         "slot_size": 48,
         "texte_orig": "Rumored[SP]legendary[SP]katana",
-        "texte_fr": "Rumeur : legendary katan"
+        "texte_fr": "Katana légendaire"
     },
     {
         "id": 3971,
@@ -7773,7 +7773,7 @@
         "data_size": 48,
         "slot_size": 48,
         "texte_orig": "Rumored[SP]legendary[SP]katana",
-        "texte_fr": "Rumeur : legendary katan"
+        "texte_fr": "Katana légendaire"
     },
     {
         "id": 3972,
@@ -7781,7 +7781,7 @@
         "data_size": 48,
         "slot_size": 48,
         "texte_orig": "Rumored[SP]legendary[SP]katana",
-        "texte_fr": "Rumeur : legendary katan"
+        "texte_fr": "Katana légendaire"
     },
     {
         "id": 3973,
@@ -7789,7 +7789,7 @@
         "data_size": 48,
         "slot_size": 48,
         "texte_orig": "Rumored[SP]legendary[SP]katana",
-        "texte_fr": "Rumeur : legendary katan"
+        "texte_fr": "Katana légendaire"
     },
     {
         "id": 3974,
@@ -7797,7 +7797,7 @@
         "data_size": 48,
         "slot_size": 48,
         "texte_orig": "Rumored[SP]legendary[SP]katana",
-        "texte_fr": "Rumeur : legendary katan"
+        "texte_fr": "Katana légendaire"
     },
     {
         "id": 3975,
@@ -7829,7 +7829,7 @@
         "data_size": 66,
         "slot_size": 66,
         "texte_orig": "Succubus[SP]can[SP]use[SP]an[SP]amazing[SP]skill",
-        "texte_fr": "Succubus[SP]peut[SP]utiliser[SP]an[SP]amazing"
+        "texte_fr": "Succubus a une super compétence"
     },
     {
         "id": 3979,
@@ -7861,7 +7861,7 @@
         "data_size": 64,
         "slot_size": 64,
         "texte_orig": "Demeter[SP]can[SP]use[SP]an[SP]amazing[SP]skill",
-        "texte_fr": "Demeter[SP]peut[SP]utiliser[SP]an[SP]amazing"
+        "texte_fr": "Demeter a une super compétence"
     },
     {
         "id": 3983,
@@ -7893,7 +7893,7 @@
         "data_size": 64,
         "slot_size": 64,
         "texte_orig": "Kanaloa[SP]can[SP]use[SP]an[SP]amazing[SP]skill",
-        "texte_fr": "Kanaloa[SP]peut[SP]utiliser[SP]an[SP]amazing"
+        "texte_fr": "Kanaloa a une super compétence"
     },
     {
         "id": 3987,
@@ -7925,7 +7925,7 @@
         "data_size": 60,
         "slot_size": 60,
         "texte_orig": "Ankou[SP]can[SP]use[SP]an[SP]amazing[SP]skill",
-        "texte_fr": "Ankou[SP]peut[SP]utiliser[SP]an[SP]amazing"
+        "texte_fr": "Ankou a une super compétence"
     },
     {
         "id": 3991,
@@ -7957,7 +7957,7 @@
         "data_size": 66,
         "slot_size": 66,
         "texte_orig": "Barbatos[SP]can[SP]use[SP]an[SP]amazing[SP]skill",
-        "texte_fr": "Barbatos[SP]peut[SP]utiliser[SP]an[SP]amazing"
+        "texte_fr": "Barbatos a une super compétence"
     },
     {
         "id": 3995,
@@ -7989,7 +7989,7 @@
         "data_size": 74,
         "slot_size": 74,
         "texte_orig": "Stymphalides[SP]can[SP]use[SP]an[SP]amazing[SP]skill",
-        "texte_fr": "Stymphalides[SP]peut[SP]utiliser[SP]an[SP]amazing"
+        "texte_fr": "Stymphalides a une super compétence"
     },
     {
         "id": 3999,

@@ -6,6 +6,10 @@ Un message contient une ou plusieurs bulles :
     [codes] [E4][NULL][NULL] "Nom \\n  texte  \\n [E1][E2][E3] ...
 (sans nom pour la narration). Seul le texte est traduit ; tout le reste est
 recopié tel quel à l'encodage.
+
+Un message peut aussi finir par un menu ([1208][n] puis une réponse par ligne,
+jusqu'à [1109]) ou n'être qu'un libellé (nom d'une action de contact, terminé
+par [E3]) : voir `zones_menu`.
 """
 import json
 import struct
@@ -13,6 +17,7 @@ from pathlib import Path
 
 from p2is.core.bnp_blocs import lire_blocs, table_messages
 from p2is.core.text import decode_text, text_to_bytes
+from p2is.parsers.eboot_tables import texte_hexa
 
 NL, E1, GUILL, E4 = 0x1101, 0x1106, 0x0022, 0x1431
 
@@ -51,6 +56,63 @@ def bulles(m: bytes) -> list:
     return res
 
 
+# Commandes placées devant une réponse (condition, valeur, icône) et leurs arguments
+_AVANT_REPONSE = {0x1210: 1, 0x1211: 1, 0x1433: 3}
+
+
+def zones_menu(m: bytes) -> list:
+    """Textes d'un message situés après sa dernière bulle : (début, fin) en unités u16.
+
+    Question d'un menu, réponses au choix, ou libellé seul. Les commandes placées
+    devant une réponse ne font pas partie du texte.
+    """
+    if len(m) % 2:
+        return []
+    u = _unites(m)
+    i = len(u) - u[::-1].index(E1) if E1 in u else 0
+    while i and i < len(u) and u[i] in (0x1102, 0x1103):
+        i += 1
+    reste = u[i:]
+    if 0x1109 in reste:
+        fins = [k for k in range(i, len(u)) if u[k] == 0x1109]
+        fin = fins[-1]
+        if len(fins) > 1:  # nom seul, clos par [1109], avant la question
+            i = fins[-2] + 1
+            while u[i] in (0x1102, 0x1103):
+                i += 1
+    elif 0x1103 in reste:
+        fin = u.index(0x1103, i)
+    else:
+        return []
+    for k in range(i, fin - 3):
+        if u[k] == E4 and u[k + 1] == 0 and u[k + 2] == 0 and u[k + 3] == GUILL and NL in u[k + 4:fin]:
+            i = u.index(NL, k + 4) + 1
+    brut = []
+    if 0x1208 in u[i:fin]:
+        j = u.index(0x1208, i)
+        brut.append((i, j - 1 if j > i and u[j - 1] == NL else j))
+        i = j + 2
+    while i < fin:
+        e = u.index(NL, i) if NL in u[i:fin] else fin
+        brut.append((i, e))
+        i = e + 1
+    res = []
+    for a, e in brut:
+        while a < e and u[a] in _AVANT_REPONSE:
+            a += 1 + _AVANT_REPONSE[u[a]]
+        if any(0x41 <= v < 0x7B for v in u[a:e]):
+            res.append((a, e))
+    return res
+
+
+def _texte(corps: bytes):
+    """Texte d'une zone, ou None s'il ne se réencode pas à l'identique."""
+    for t in (decode_text(corps), texte_hexa(corps)):
+        if text_to_bytes(t) == corps:
+            return t
+    return None
+
+
 def messages_tm_eve(d: bytes):
     """Pour chaque bloc de messages : (bloc, positions triées des messages)."""
     res = []
@@ -73,8 +135,8 @@ def extraire_tm_eve(d: bytes) -> list:
             m = x[p:q]
             for n, (deb, fin, nom) in enumerate(bulles(m)):
                 corps = m[deb * 2:fin * 2]
-                texte = decode_text(corps)
-                if text_to_bytes(texte) != corps:
+                texte = _texte(corps)
+                if texte is None:
                     continue  # pas représentable à l'identique : on n'y touche pas
                 sortie.append({
                     "id": f"{b['pos']:x}:{p:x}:{n}",
@@ -82,6 +144,16 @@ def extraire_tm_eve(d: bytes) -> list:
                     "texte_orig": texte,
                     "texte_fr": "",
                 })
+            for n, (deb, fin) in enumerate(zones_menu(m)):
+                corps = m[deb * 2:fin * 2]
+                texte = _texte(corps)
+                if texte is not None:
+                    sortie.append({
+                        "id": f"{b['pos']:x}:{p:x}:m{n}",
+                        "nom": "",
+                        "texte_orig": texte,
+                        "texte_fr": "",
+                    })
     return sortie
 
 

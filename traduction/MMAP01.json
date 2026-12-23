@@ -5623,5 +5623,21 @@
     "texte_orig": "H-Hold[SP]the[SP]phone,[SP]man.[1205][000F][SP]We're[SP]still[SP]not[SP]done\nwith[SP]Scorpio[SP]Temple.[1205][000F][SP]Let's[SP]go[SP]grab[SP]the[SP]skull\nfrom[SP]there[SP]first.",
     "nom_fr": "Eikichi",
     "texte_fr": "Minute, papillon ![1205][000F] On n'a pas fini avec le\nTemple du Scorpion.[1205][000F] Allons d'abord y\nrécupérer le crâne."
+  },
+  {
+    "id": 375,
+    "message": true,
+    "offset": 489350,
+    "taille": 101,
+    "texte_orig": "Should[SP]we[SP]search[SP]through[SP]here?\n[1208][0002][1432][NULL][NULL][0014]Yeah,[SP]let's[SP]check[SP]it[SP]out.[1432][NULL][NULL][0014]\n[1432][NULL][NULL][0014]No,[SP]this[SP]isn't[SP]the[SP]place.[1432][NULL][NULL][0014]\n",
+    "texte_fr": "On fouille ici?[SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP]\n[1208][0002][1432][NULL][NULL][0014]Oui, allons voir.[1432][NULL][NULL][0014]\n[1432][NULL][NULL][0014]Non, ce n'est pas ici.[1432][NULL][NULL][0014]\n"
+  },
+  {
+    "id": 376,
+    "message": true,
+    "offset": 492384,
+    "taille": 101,
+    "texte_orig": "Should[SP]we[SP]search[SP]through[SP]here?\n[1208][0002][1432][NULL][NULL][0014]Yeah,[SP]let's[SP]check[SP]it[SP]out.[1432][NULL][NULL][0014]\n[1432][NULL][NULL][0014]No,[SP]this[SP]isn't[SP]the[SP]place.[1432][NULL][NULL][0014]\n",
+    "texte_fr": "On fouille ici?[SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP]\n[1208][0002][1432][NULL][NULL][0014]Oui, allons voir.[1432][NULL][NULL][0014]\n[1432][NULL][NULL][0014]Non, ce n'est pas ici.[1432][NULL][NULL][0014]\n"
   }
 ]
