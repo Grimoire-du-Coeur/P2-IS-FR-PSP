@@ -21,6 +21,7 @@ jobs:
   tests:
     name: tests (Python ${{ matrix.python-version }})
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
@@ -72,6 +73,7 @@ jobs:
     if: always()
     needs: [tests]
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - name: Resultat de la matrice
         run: test "${{ needs.tests.result }}" = "success"
