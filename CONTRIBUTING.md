@@ -43,10 +43,10 @@
 | `event.bin` | 399 scripts d'histoire | 100% | ![](https://img.shields.io/badge/-Terminé-2ea043?style=flat-square) |
 | `MMAP01` à `MMAP06` | Dialogues sur les cartes | 100% | ![](https://img.shields.io/badge/-Terminé-2ea043?style=flat-square) |
 | `CD_SHOP.BNP` | Boutique de CD / musique | 100% | ![](https://img.shields.io/badge/-Terminé-2ea043?style=flat-square) |
-| `DNGSCN.BNP` | PNJ du lycée et des donjons | ~97% | ![](https://img.shields.io/badge/-En%20cours-0366d6?style=flat-square) |
+| `DNGSCN.BNP` | PNJ du lycée et des donjons | 481/495 | ![](https://img.shields.io/badge/-En%20cours-0366d6?style=flat-square) |
 | `P_DEMO.BNP` | Textes de démonstration | 100% | ![](https://img.shields.io/badge/-Terminé-2ea043?style=flat-square) |
-| `F_BE.BNP` | Répliques de combat | 159/160 | ![](https://img.shields.io/badge/-En%20cours-0366d6?style=flat-square) |
-| `TM_EVE.BNP` | Réponses des démons (Contacts) | ~85% | ![](https://img.shields.io/badge/-En%20cours-0366d6?style=flat-square) |
+| `F_BE.BNP` | Répliques de combat | 163/163 | ![](https://img.shields.io/badge/-Terminé-2ea043?style=flat-square) |
+| `TM_EVE.BNP` | Réponses des démons (Contacts) | 9517/9532 | ![](https://img.shields.io/badge/-En%20cours-0366d6?style=flat-square) |
 | Cinématiques (`.pmf`) | Cinématique doublée (F0157) sous-titrée ; poème de F0142 et générique de F0141 à faire | 1/3 | ![](https://img.shields.io/badge/-En%20cours-0366d6?style=flat-square) |
 | `q00.bin` | Climax Theater (mode Quête) | 0% | ![](https://img.shields.io/badge/-Prévu%20avec%20les%20DLC-lightgrey?style=flat-square) |
 
@@ -62,8 +62,8 @@ Le fichier est découpé en 7 parties (~1 000 entrées chacune) dans le dossier 
 | `Part4` | 1000 | 1000 | **100 %** | ![](https://img.shields.io/badge/-Terminé-2ea043?style=flat-square) |
 | `Part5` | 1000 | 1000 | **100 %** | ![](https://img.shields.io/badge/-Terminé-2ea043?style=flat-square) |
 | `Part6` | 1000 | 1000 | **100 %** | ![](https://img.shields.io/badge/-Terminé-2ea043?style=flat-square) |
-| `Part7` | 574 | 574 | **100 %** | ![](https://img.shields.io/badge/-Terminé-2ea043?style=flat-square) |
-| **Total EBOOT** | **6574** | **6570** | **99,9 %** | |
+| `Part7` | 576 | 576 | **100 %** | ![](https://img.shields.io/badge/-Terminé-2ea043?style=flat-square) |
+| **Total EBOOT** | **6576** | **6572** | **99,9 %** | |
 
 > Les quatre entrées non traduites de `Part1` (IDs 139 à 142) sont des faux positifs
 > de l'extracteur : des octets binaires qui contenaient par hasard les lettres `NPC`.
@@ -80,10 +80,10 @@ Le fichier est découpé en 7 parties (~1 000 entrées chacune) dans le dossier 
 
 | Composant | Intégration | Accents supportés | Progression | Statut |
 |:---|:---:|:---|:---:|:---|
-| Pack HD (PPSSPP) | Oui | - | beta 0.3 | ![](https://img.shields.io/badge/-En%20cours-0366d6?style=flat-square) |
+| Pack HD (PPSSPP, facultatif) | Oui | - | v1.0 | ![](https://img.shields.io/badge/-Terminé-2ea043?style=flat-square) |
 | Police HD (Accents FR) | Oui | é à ê è ç î ï ù ô + majuscules | 100% | ![](https://img.shields.io/badge/-Terminé%20(Bugs)-e1ad01?style=flat-square) |
 | Images natives (ISO) | Oui | - | 31 images | ![](https://img.shields.io/badge/-Terminé-2ea043?style=flat-square) |
-| Police native (vraie PSP) | Non | aucun : les accents ne s'affichent qu'avec le Pack HD | 0% | ![](https://img.shields.io/badge/-Non%20démarré-critical?style=flat-square) |
+| Police native (PSP, PS Vita, PPSSPP) | Oui | les mêmes, dessinés dans la police de l'ISO : le Pack HD n'est plus nécessaire | 100% | ![](https://img.shields.io/badge/-Terminé-2ea043?style=flat-square) |
 
 <br/>
 
