@@ -59,8 +59,8 @@ dans Obsidian comme sur GitHub, et la vue graphe relie toutes les notes. Le doss
 
 - **Jamais plus long que l'original** dans `EBOOT.BIN`, `F_BE` et `TM_EVE` : le jeu plante.
   Voir [la contrainte de longueur](../CONTRIBUTING.md#la-contrainte-critique-de-longueur).
-- **Les accents ne s'affichent qu'avec le Pack HD** (PPSSPP). Sur vraie PSP, la police
-  d'origine n'a pas de glyphes accentués.
+- **Les accents sont dans la police de l'ISO** (`syscg.bin`), dessinés à la place de kana
+  inutilisés. Ils s'affichent sur PSP, PS Vita et PPSSPP, sans le Pack HD.
 - **Les noms suivent le [Dictionnaire](Dictionnaire.md)**, sans exception.
 - Avant une PR : `py -m pytest -q`, `py -m ruff check p2is labs tests`,
   `py -m p2is.outils.verify_json`.

@@ -48,9 +48,8 @@ Tous les noms sont dans les [crédits](docs/CREDITS.md).
 <br clear="right">
 
 > [!IMPORTANT]
-> **Le scénario, les menus, les objets et les combats sont traduits.** Le
-> patch reste en bêta : il s'agit maintenant de relire en jeu, pas de
-> traduire. Une coquille, un texte coupé, un plantage ?
+> **Le jeu est jouable en français du début à la fin** depuis la v1.0. Il
+> s'agit maintenant de relire en jeu, pas de traduire. Une coquille, un texte coupé, un plantage ?
 > [Ouvre une issue](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP/issues/new/choose).
 
 <img src="docs/assets/separateur.svg" width="100%" alt="">

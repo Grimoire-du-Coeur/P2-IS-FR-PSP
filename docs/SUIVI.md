@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Version_Actuelle-BÊTA_v0.3.4-e0391a?style=for-the-badge" alt="Version actuelle" />
+<img src="https://img.shields.io/badge/Version_Actuelle-v1.2.1-e0391a?style=for-the-badge" alt="Version actuelle" />
 <img src="https://img.shields.io/badge/Statut-Relecture_en_cours-e0391a?style=for-the-badge" alt="Statut" />
 
 </div>
@@ -32,15 +32,15 @@
 |:---|:---|:---:|
 | `event.bin` | 399 scripts d'histoire | **100 %** |
 | `MMAP01` à `MMAP06` | Dialogues des PNJ sur les cartes | **100 %** |
-| `DNGSCN.BNP` | PNJ du lycée et des donjons | **~97 %** |
+| `DNGSCN.BNP` | PNJ du lycée et des donjons | **481 / 495** |
 | `P_DEMO.BNP` | Textes de démonstration | **100 %** |
 | `CD_SHOP.BNP` | Boutique de CD | **100 %** |
-| `F_BE.BNP` | Répliques de combat | **159 / 160** |
-| `TM_EVE.BNP` | Réponses des démons (Contacts) | **~85 %** (format complexe pour le reste) |
-| `EBOOT.BIN` | Menus, noms, descriptions (6 574 entrées) | **~100 %** |
+| `F_BE.BNP` | Répliques de combat | **163 / 163** |
+| `TM_EVE.BNP` | Réponses des démons (Contacts) | **9 517 / 9 532** |
+| `EBOOT.BIN` | Menus, noms, descriptions (6 576 entrées) | **~100 %** |
 | Images natives (ISO) | Menus, combat, boutiques | **31 images** |
 | Cinématiques (`.pmf`) | La seule cinématique doublée (F0157) | **sous-titrée** |
-| Pack HD (PPSSPP) | Interface haute définition | **beta 0.3** |
+| Pack HD (PPSSPP) | Interface haute définition, facultative | **v1.0** |
 | `q00.bin` | Climax Theater (mode Quête) | **Prévu avec les quêtes DLC** |
 
 <br/>
@@ -67,7 +67,9 @@ timeline
     Octobre 2026 : v0.2.8 (0 dépassement mémoire)
     Novembre 2026 : v0.3.0 (images natives, combats, Contacts)
                   : v0.3.1 (PNJ des donjons) et v0.3.2 (correctifs de plantage)
-    Décembre 2026 : v0.3.3 (plantage au Ramen Shiraishi)
+    Décembre 2026 : v0.3.3 (plantage au Ramen Shiraishi) et v0.3.4 (cinématique sous-titrée)
+                  : v1.0 (jouable en français du début à la fin)
+                  : v1.1, v1.2 et v1.2.1 (textes, plantages, affichage)
 ```
 
 <br/>
@@ -75,6 +77,18 @@ timeline
 ---
 
 ## Historique des Versions
+
+### v1.2.1 - *22 Décembre 2026*
+Les sous-titres de la cinématique de fin s'affichent en entier. Descriptions des rumeurs de l'agence Kuzunoha et derniers menus traduits. Espaces manquants, noms et descriptions coupés corrigés.
+
+### v1.2 - *17 Décembre 2026*
+Plantages pendant certains contacts avec les démons corrigés (dont l'interview de Maya), menus de choix abîmés réparés (CD, Tony, vêtements). Dernières répliques en anglais traduites. Les bulles tiennent toutes sur 3 lignes.
+
+### v1.1 - *14 Décembre 2026*
+Descriptions des compétences et des objets réécrites pour tenir en entier. Menus de la carte, des objets clés et des rumeurs traduits. Caractères bizarres retirés des dialogues.
+
+### v1.0 - *12 Décembre 2026*
+**Première version complète, jouable en français du début à la fin.** Profils de personnages, écran du nom, menu Config, avertissement de démarrage et écrans de chargement traduits, directement dans l'ISO. Le Pack HD devient facultatif.
 
 ### BÊTA v0.3.4 - *Décembre 2026*
 La seule cinématique doublée du jeu est sous-titrée en français (sous-titres incrustés, visibles sur PSP). 75 descriptions de démons et de Personae restées à moitié en anglais sont retraduites. Outils de vérification réparés.
