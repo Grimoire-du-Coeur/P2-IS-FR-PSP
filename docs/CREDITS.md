@@ -48,8 +48,8 @@ Merci à toutes les personnes qui ont contribué à la traduction, à la relectu
 
 | Contributeur | Commits | Lignes ajoutées | Lignes supprimées |
 |:---|:---:|:---:|:---:|
-| **[@CodeByHaamza](https://github.com/CodeByHaamza)** | 441 | +299135 | -75812 |
-| **[@chenetulipe](https://github.com/chenetulipe)** | 437 | +2558265 | -2432371 |
+| **[@CodeByHaamza](https://github.com/CodeByHaamza)** | 442 | +299143 | -75812 |
+| **[@chenetulipe](https://github.com/chenetulipe)** | 439 | +2598488 | -2447715 |
 | **[@Garloulou](https://github.com/Garloulou)** | 50 | +769 | -517 |
 | **[@Bicyclarv](https://github.com/Bicyclarv)** | 46 | +3311 | -3311 |
 | **[@gc-ultimate117](https://github.com/gc-ultimate117)** | 26 | +1503 | -1503 |
@@ -89,8 +89,8 @@ Merci à toutes les personnes qui ont contribué à la traduction, à la relectu
 | **[@zelldinchtsl](https://github.com/zelldinchtsl)** | 2 | +185 | -185 |
 | **[@RimuruLeThug](https://github.com/RimuruLeThug)** | 2 | +1342 | -1071 |
 | **[@Xeriam](https://github.com/Xeriam)** | 2 | +56 | -56 |
-| **[@Lomac29](https://github.com/Lomac29)** | 1 | +20 | -20 |
 | **[@MaelMinhAnh](https://github.com/MaelMinhAnh)** | 1 | +77 | -77 |
+| **[@Lomac29](https://github.com/Lomac29)** | 1 | +20 | -20 |
 | **[@Desseday](https://github.com/Desseday)** | 1 | +123 | -123 |
 | **[@aud6](https://github.com/aud6)** | 1 | +59 | -59 |
 | **[@mae7interludes](https://github.com/mae7interludes)** | 1 | +109 | -109 |
@@ -105,8 +105,8 @@ Merci à toutes les personnes qui ont contribué à la traduction, à la relectu
 #### Volume de Commits
 ```mermaid
 pie title Top 10 - Commits
-    "CodeByHaamza" : 441
-    "chenetulipe" : 437
+    "CodeByHaamza" : 442
+    "chenetulipe" : 439
     "Garloulou" : 50
     "Bicyclarv" : 46
     "gc-ultimate117" : 26
@@ -120,8 +120,8 @@ pie title Top 10 - Commits
 #### Lignes Ajoutées
 ```mermaid
 pie title Top 10 - Lignes Ajoutées
-    "chenetulipe" : 2558265
-    "CodeByHaamza" : 299135
+    "chenetulipe" : 2598488
+    "CodeByHaamza" : 299143
     "ArsenetheIV" : 10059
     "Bicyclarv" : 3311
     "gc-ultimate117" : 1503
@@ -135,7 +135,7 @@ pie title Top 10 - Lignes Ajoutées
 #### Lignes Supprimées
 ```mermaid
 pie title Top 10 - Lignes Supprimées
-    "chenetulipe" : 2432371
+    "chenetulipe" : 2447715
     "CodeByHaamza" : 75812
     "ArsenetheIV" : 11358
     "Bicyclarv" : 3311
